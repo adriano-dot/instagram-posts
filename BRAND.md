@@ -1,24 +1,68 @@
 # Sales Elevator — guia para os posts diários (@saleselevatoroficial)
 
+Fontes: site saleselevator.com.br e perfil @saleselevatoroficial (dez/2026).
+
+## Quem é a marca
+Aceleradora comercial que estrutura, automatiza e acelera a operação comercial das empresas, da prospecção ao fechamento,
+para vender mais "sem depender de heroísmo individual" nem de um "vendedor estrela".
+Promessa central: transformar o comercial em uma **máquina de vendas previsível e escalável**.
+Assinatura: "Eleve. Automatize. Escale." / "Elevando o comercial da sua empresa".
+Crença: vendas é ciência, processo e método, não sorte, talento ou improviso. Processo acima de talento.
+
+## Público
+Donos, sócios e gestores de empresas B2B e de serviços que já vendem, mas:
+- não têm processo claro e a receita é imprevisível mês a mês;
+- dependem de um vendedor estrela ou do próprio dono para vender;
+- perdem leads por demora no primeiro contato e falta de follow-up;
+- têm time comercial, mas querem converter mais e ganhar produtividade;
+- querem resultado sem o custo e o risco de montar time interno.
+Segmentos já atendidos: serviços e consultoria, educação e treinamentos, saúde e clínicas, mercado imobiliário,
+contabilidade e finanças, beleza e estética, moda e lifestyle, empreendedorismo digital. Base em Sorocaba (SP).
+Fale a língua do empresário: crescimento, previsibilidade, gestão, time, delegar, clareza, resultado.
+
+## Soluções (para conectar o conteúdo à oferta)
+- **Diagnóstico Estratégico (gratuito, 60 min):** mapeia o funil e mostra os 3 maiores gargalos + plano de ação. É o CTA padrão.
+- **Arquitetura Comercial:** funil, playbook, CRM com automações, metas e dashboard, papéis (SDR, Closer, Gestor), remuneração variável.
+- **Terceirização Comercial:** time de SDRs e closers da Sales Elevator operando com gestão diária e relatórios.
+- **SDR IA:** pré-vendedor com IA no WhatsApp 24/7 que responde, qualifica e agenda, sem deixar lead esfriar.
+- **Treinamento Comercial:** trilhas por função, role-plays, objeções, onboarding de vendedores, in company ou online.
+- **Método ACP** e **TAV** (texto, áudio e vídeo na prospecção) são marcas de conteúdo do perfil.
+
+## Pilares de conteúdo (alternar entre eles)
+1. Processo comercial e funil (gargalos, etapas, playbook, "vendas é processo").
+2. Prospecção e pré-vendas (SDR, cadência multicanal, TAV, qualificação, tempo de resposta, IA no WhatsApp).
+3. Fechamento (closer, objeções, proposta, follow-up pós-reunião).
+4. CRM, dados e gestão (indicadores, forecast, rituais, dashboard que gera decisão e não relatório).
+5. Time comercial (contratar, treinar, remunerar/OTE, não depender do vendedor estrela, delegar x delargar).
+6. Erros do empresário no crescimento e mentalidade de dono.
+Temas do blog do site que podem inspirar: taxa de conversão, automação do processo comercial, funil de vendas,
+escalar vendas sem contratar, follow-up, KPIs comerciais, CRM B2B, playbook, prospecção automatizada.
+
+## Frases oficiais (pode citar com atribuição exata)
+- "Pessoas mentem. Números não. Confie no processo e treine as pessoas." — Geovane Araújo, CEO e fundador
+- "Vendas é processo, não talento." — Geovane Araújo
+- "Venda não é improviso. É método, processo e execução." — Janderson Santos, sócio e estrategista de vendas
+Não invente outras falas atribuídas a pessoas.
+
+## Números
+Só use os números oficiais da marca, e de preferência no último slide como prova social:
++320 empresas atendidas, +R$47 milhões em receita gerada, 1.800+ vendedores capacitados.
+Não invente estatísticas, percentuais, cases ou clientes. Não cite clientes pelo nome.
+
 ## Identidade visual (não mudar)
-- Logo da Sales Elevator no topo de TODOS os slides (o render.py já desenha: chevrons + SALES / ELEVATOR + ACELERADORA COMERCIAL).
+- Logo da Sales Elevator no topo de TODOS os slides (o render.py já desenha: setas + SALES / ELEVATOR + ACELERADORA COMERCIAL).
 - Cores: laranja #F96500, preto #0D0D0D, fundo claro #F7F9FC, texto #33373D. Nada de vermelho, verde ou outras cores.
-- Tipografia Montserrat pesada, texto centralizado, títulos curtos em frase (não tudo em caixa alta).
+- Montserrat pesada, texto centralizado, títulos curtos em frase (não tudo em caixa alta).
 - Destaques: [palavra] em laranja; linha com "!" vira tarja laranja inclinada com texto branco em itálico maiúsculo.
 - Fundos: alterne light e dark; o último slide é "orange" (gradiente preto → laranja) com CTA.
 - Selo (kicker) acima do título, com o assunto do slide.
 
-## Público
-Donos e sócios de pequenas e médias empresas (muitas da região de Sorocaba) que querem vender mais e crescer com previsibilidade.
-Falam a língua do empresário, não a do vendedor: crescimento, gestão, time, delegar, processos, clareza, resultado.
-
-## Temas da marca
-Processos comerciais, gestão comercial, time de vendas, CRM, prospecção (incluindo TAV — texto, áudio e vídeo na prospecção),
-Método ACP, diagnóstico comercial, erros do empresário no crescimento, liderança, delegar x delargar, previsibilidade.
-
 ## Tom
-Direto, provocador e prático. Frases curtas. Opinião clara. Sem promessas financeiras e sem números, cases ou clientes inventados.
+Direto, provocador e prático. Frases curtas. Opinião clara. Contrastes fortes ("sorte x ciência", "improviso x método",
+"vendedor estrela x sistema"). Sem promessas de resultado financeiro.
 
 ## CTA
-Leve: salvar, compartilhar com o sócio, ou "fale com a gente pelo link da bio" / "agende seu Diagnóstico Comercial".
-Sempre terminar a legenda com #saleselevator e #vendas, mais 2 a 3 hashtags do tema (#gestaocomercial, #vendasb2b, #processocomercial...).
+Padrão: "Agende seu Diagnóstico Estratégico gratuito pelo link da bio" (60 minutos, sem compromisso).
+Variações: salvar o post, mandar para o sócio, comentar uma palavra. Quando o tema bater com uma solução
+(ex.: tempo de resposta → SDR IA; time fraco → Treinamento), cite a solução no último slide.
+Legenda termina com #saleselevator #vendas + 2 a 3 hashtags do tema (#gestaocomercial, #vendasb2b, #processocomercial...).

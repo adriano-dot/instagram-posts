@@ -1,34 +1,71 @@
 {
   "slides": [
-    {"bg": "light",
-     "kicker": "Processo comercial",
-     "title": ["Você não precisa", "de mais leads.", "!Precisa de processo."],
-     "body": "Antes de aumentar o investimento em tráfego, olhe para o que acontece [depois] que o lead chega."},
-    {"bg": "dark",
-     "kicker": "O cenário mais comum",
-     "title": ["O lead chega.", "E [morre] no", "WhatsApp."],
-     "body": "O empresário investe em anúncio, o formulário enche e, no fim do mês, a conclusão é a mesma: “os leads estão ruins”.\nNa maioria das vezes, o lead era bom. Faltou uma operação pronta para recebê-lo."},
-    {"bg": "light",
-     "kicker": "Onde a venda vaza",
-     "title": ["4 furos no", "[seu funil]"],
-     "items": ["Ninguém sabe em quanto tempo o lead deve ser [respondido]",
-               "Cada vendedor [qualifica] do seu jeito",
-               "Depois do “vou pensar”, ninguém [volta a chamar]",
-               "O [CRM] não mostra o que acontece de verdade"]},
-    {"bg": "dark",
-     "kicker": "A conta que ninguém faz",
-     "title": ["Mais verba em", "balde furado é", "!Mais vazamento."],
-     "body": "Dobrar a mídia sem arrumar o comercial não dobra as vendas. [Dobra o custo] de cada venda."},
-    {"bg": "light",
-     "kicker": "Antes de escalar",
-     "title": ["Arrume a casa", "[nesta ordem]"],
-     "items": ["Defina um [prazo máximo] de resposta e cumpra",
-               "Padronize as perguntas de [qualificação]",
-               "Crie uma [cadência de follow-up] com dias e canais",
-               "Meça a conversão de [cada etapa] no CRM"]},
-    {"bg": "orange",
-     "kicker": "Método ACP",
-     "title": ["Processo primeiro.", "!Escala depois."],
-     "body": "Quer descobrir onde a sua operação está vazando?\nFale com a gente pelo [link da bio] e agende seu Diagnóstico Comercial."}
+    {
+      "bg": "light",
+      "kicker": "Processo comercial",
+      "title": [
+        "Você não precisa",
+        "de mais leads.",
+        "!Precisa de processo."
+      ],
+      "body": "Antes de aumentar o investimento em tráfego, olhe para o que acontece [depois] que o lead chega."
+    },
+    {
+      "bg": "dark",
+      "kicker": "O cenário mais comum",
+      "title": [
+        "O lead chega.",
+        "E [morre] no",
+        "WhatsApp."
+      ],
+      "body": "O empresário investe em anúncio, o formulário enche e, no fim do mês, a conclusão é a mesma: “os leads estão ruins”.\nNa maioria das vezes, o lead era bom. Faltou uma operação pronta para recebê-lo."
+    },
+    {
+      "bg": "light",
+      "kicker": "Onde a venda vaza",
+      "title": [
+        "4 furos no",
+        "[seu funil]"
+      ],
+      "items": [
+        "Ninguém sabe em quanto tempo o lead deve ser [respondido]",
+        "Cada vendedor [qualifica] do seu jeito",
+        "Depois do “vou pensar”, ninguém [volta a chamar]",
+        "O [CRM] não mostra o que acontece de verdade"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "A conta que ninguém faz",
+      "title": [
+        "Mais verba em",
+        "balde furado é",
+        "!Mais vazamento."
+      ],
+      "body": "Dobrar a mídia sem arrumar o comercial não dobra as vendas. [Dobra o custo] de cada venda."
+    },
+    {
+      "bg": "light",
+      "kicker": "Antes de escalar",
+      "title": [
+        "Arrume a casa",
+        "[nesta ordem]"
+      ],
+      "items": [
+        "Defina um [prazo máximo] de resposta e cumpra",
+        "Padronize as perguntas de [qualificação]",
+        "Crie uma [cadência de follow-up] com dias e canais",
+        "Meça a conversão de [cada etapa] no CRM"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Método ACP",
+      "title": [
+        "Processo primeiro.",
+        "!Escala depois."
+      ],
+      "body": "Descubra onde a sua operação está vazando no [Diagnóstico Estratégico gratuito]: 60 minutos, sem compromisso.\nAgende pelo [link da bio]."
+    }
   ]
 }
