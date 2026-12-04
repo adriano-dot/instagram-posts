@@ -1,44 +1,75 @@
 #!/usr/bin/env python3
-"""Renderiza um carrossel 1080x1350 a partir de um slides.json.
+"""Renderiza um carrossel 1080x1350 na identidade visual da Sales Elevator.
 
 Uso: python3 render.py posts/AAAA-MM-DD_tema/slides.json
 
+Identidade (extraida do @saleselevatoroficial e do site saleselevator.com.br):
+- Logo no topo de TODOS os slides: chevrons laranja + "SALES / ELEVATOR" + "ACELERADORA COMERCIAL"
+- Laranja #F96500 (sombra #C25200), preto #0D0D0D, cinza texto #33373D, fundo claro #F7F9FC
+- Tipografia Montserrat pesada, texto centralizado
+- Destaque em laranja: [palavra] dentro da linha
+- Tarja laranja com texto branco em italico maiusculo: linha comecando com "!"
+
 Formato do JSON:
 {
-  "brand": "SALES ELEVATOR",
   "slides": [
-    {"bg": "dark|light|gradient",
-     "kicker": "texto pequeno acima do titulo (opcional)",
-     "title": ["LINHA 1", "!LINHA EM TARJA VERMELHA", "LINHA 3"],
-     "body": "paragrafo (opcional)",
-     "items": ["item 1", "item 2"]  (opcional, lista numerada)
+    {"bg": "light|dark|orange",
+     "kicker": "selo pequeno acima do titulo (opcional)",
+     "title": ["Linha com [destaque]", "!LINHA EM TARJA"],
+     "body": "paragrafo (opcional; [destaque] tambem funciona)",
+     "items": ["item 1", "item 2"]   (opcional, lista numerada)
     }
   ]
 }
 Os PNGs saem na mesma pasta do JSON: 01.png, 02.png ...
 """
 import json
+import re
 import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1350
-M = 80
-BLACK, WHITE, RED, GRAY = (9, 9, 9), (255, 255, 255), (229, 9, 20), (245, 245, 245)
-ANTON = "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
-INTER = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
+M = 90
+ORANGE, ORANGE_D = (249, 101, 0), (194, 82, 0)
+BLACK, INK, LIGHT, WHITE = (13, 13, 13), (51, 55, 61), (247, 249, 252), (255, 255, 255)
+FDIR = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/"
 
 
-def font(path, size):
-    return ImageFont.truetype(path, size)
+def mfont(size, weight="ExtraBold", italic=False):
+    f = ImageFont.truetype(FDIR + ("Montserrat-Italic[wght].ttf" if italic else "Montserrat[wght].ttf"), size)
+    f.set_variation_by_name((weight + " Italic") if italic else weight)
+    return f
 
 
-def wrap(draw, text, fnt, width):
+def segments(text):
+    """'a [b] c' -> [('a ', False), ('b', True), (' c', False)]"""
+    out = []
+    for part in re.split(r"(\[[^\]]+\])", text):
+        if part:
+            out.append((part[1:-1], True) if part.startswith("[") else (part, False))
+    return out
+
+
+def plain(text):
+    return text.replace("[", "").replace("]", "")
+
+
+def draw_rich_centered(d, y, text, fnt, color, hl=ORANGE):
+    segs = segments(text)
+    total = sum(d.textlength(s, font=fnt) for s, _ in segs)
+    x = (W - total) / 2
+    for s, h in segs:
+        d.text((x, y), s, font=fnt, fill=hl if h else color)
+        x += d.textlength(s, font=fnt)
+
+
+def wrap(d, text, fnt, width):
     lines, cur = [], ""
     for word in text.split():
         test = (cur + " " + word).strip()
-        if draw.textlength(test, font=fnt) <= width:
+        if d.textlength(plain(test), font=fnt) <= width:
             cur = test
         else:
             if cur:
@@ -46,111 +77,154 @@ def wrap(draw, text, fnt, width):
             cur = word
     if cur:
         lines.append(cur)
-    return lines
+    # mantem colchetes balanceados em cada linha
+    fixed, open_ = [], False
+    for ln in lines:
+        if open_:
+            ln = "[" + ln
+        open_ = ln.count("[") > ln.count("]")
+        if open_:
+            ln = ln + "]"
+        fixed.append(ln)
+    return fixed
+
+
+def draw_logo(d, dark_bg):
+    """Logo centralizado no topo."""
+    s = 2.0  # escala do viewBox 38x38 do logo.svg do site
+    word_col = WHITE if dark_bg else BLACK
+    f1 = mfont(34, "Black")
+    f2 = mfont(11, "SemiBold")
+    tw = max(d.textlength("ELEVATOR", font=f1), d.textlength("ACELERADORA COMERCIAL", font=f2))
+    total = 38 * s + 14 + tw
+    x0, y0 = (W - total) / 2, 58
+    for pts, col in (([(5, 28), (19, 14), (33, 28), (29, 28), (19, 18), (9, 28)], ORANGE_D),
+                     ([(5, 20), (19, 6), (33, 20), (29, 20), (19, 10), (9, 20)], ORANGE)):
+        d.polygon([(x0 + px * s, y0 + py * s) for px, py in pts], fill=col)
+    tx = x0 + 38 * s + 14
+    d.text((tx, y0 + 4), "SALES", font=f1, fill=word_col)
+    d.text((tx, y0 + 36), "ELEVATOR", font=f1, fill=ORANGE)
+    d.text((tx + 1, y0 + 76), "ACELERADORA COMERCIAL", font=f2,
+           fill=(190, 190, 190) if dark_bg else (150, 150, 150))
 
 
 def background(bg):
-    if bg == "gradient":
+    if bg == "orange":
         img = Image.new("RGB", (W, H), BLACK)
-        px = img.load()
+        d = ImageDraw.Draw(img)
         for y in range(H):
-            t = max(0.0, (y - H * 0.35) / (H * 0.65))
-            c = tuple(int(BLACK[i] + (RED[i] - BLACK[i]) * t) for i in range(3))
-            for x in range(W):
-                px[x, y] = c
-        return img, WHITE
-    if bg == "light":
-        return Image.new("RGB", (W, H), GRAY), BLACK
-    return Image.new("RGB", (W, H), BLACK), WHITE
+            t = max(0.0, (y - H * 0.30) / (H * 0.70)) ** 1.2
+            c = tuple(int(BLACK[i] + (ORANGE[i] - BLACK[i]) * t) for i in range(3))
+            d.line([(0, y), (W, y)], fill=c)
+        return img, WHITE, True
+    if bg == "dark":
+        return Image.new("RGB", (W, H), BLACK), WHITE, True
+    return Image.new("RGB", (W, H), LIGHT), BLACK, False
 
 
-def render_slide(s, idx, total, brand):
-    img, fg = background(s.get("bg", "dark"))
+def render_slide(s, idx, total):
+    img, fg, dark = background(s.get("bg", "light"))
     d = ImageDraw.Draw(img)
-    muted = (120, 120, 120) if fg == BLACK else (170, 170, 170)
-
-    # topo: marca + paginacao
-    f_top = font(INTER.format("Bold"), 26)
-    d.text((M, 70), brand, font=f_top, fill=fg)
-    pg = f"{idx:02d}/{total:02d}"
-    d.text((W - M - d.textlength(pg, font=f_top), 70), pg, font=f_top, fill=muted)
-    d.rectangle([M, 112, M + 60, 118], fill=RED)
-
+    body_col = (215, 215, 215) if dark else INK
+    draw_logo(d, dark)
     maxw = W - 2 * M
-    blocks = []  # (altura, funcao de desenho)
+    blocks = []
 
     kicker = s.get("kicker")
     if kicker:
-        fk = font(INTER.format("SemiBold"), 34)
-        blocks.append((60, lambda y, fk=fk: d.text((M, y), kicker.upper(), font=fk, fill=RED if fg == BLACK or s.get("bg") == "dark" else RED)))
+        fk = mfont(24, "Bold")
+        txt = kicker.upper()
+        kw = d.textlength(txt, font=fk)
+
+        def draw_k(y, fk=fk, txt=txt, kw=kw):
+            x = (W - kw - 26) / 2 + 26
+            d.rounded_rectangle([x - 52, y - 10, x + kw + 26, y + 40], radius=25, outline=ORANGE, width=2)
+            d.ellipse([x - 32, y + 8, x - 18, y + 22], fill=ORANGE)
+            d.text((x, y), txt, font=fk, fill=ORANGE)
+        blocks.append((90, draw_k))
 
     title = s.get("title", [])
     if title:
-        size = 150
-        while size > 60:
-            ft = font(ANTON, size)
-            widest = max(d.textlength(t.lstrip("!"), font=ft) + (40 if t.startswith("!") else 0) for t in title)
+        size = 112
+        while size > 54:
+            ft, fti = mfont(size, "Black"), mfont(size, "Black", italic=True)
+            widest = max((d.textlength(plain(t[1:]).upper(), font=fti) + 80) if t.startswith("!")
+                         else d.textlength(plain(t), font=ft) for t in title)
             if widest <= maxw:
                 break
             size -= 4
-        ft = font(ANTON, size)
+        ft, fti = mfont(size, "Black"), mfont(size, "Black", italic=True)
         lh = int(size * 1.24)
 
-        def draw_title(y, ft=ft, lh=lh, size=size):
+        def draw_t(y, ft=ft, fti=fti, lh=lh, size=size):
             for t in title:
-                tag = t.startswith("!")
-                txt = t.lstrip("!")
-                if tag:
-                    bb = d.textbbox((M + 20, y), txt, font=ft)
-                    pad = int(size * 0.09)
-                    d.rectangle([M, bb[1] - pad, bb[2] + 20, bb[3] + pad], fill=RED)
-                    d.text((M + 20, y), txt, font=ft, fill=WHITE)
+                if t.startswith("!"):
+                    txt = plain(t[1:]).upper()
+                    tw = d.textlength(txt, font=fti)
+                    x = (W - tw) / 2
+                    bb = d.textbbox((x, y), txt, font=fti)
+                    pad = int(size * 0.12)
+                    sk = int(size * 0.12)  # tarja inclinada, como nos posts da marca
+                    d.polygon([(bb[0] - 28 + sk, bb[1] - pad), (bb[2] + 28 + sk, bb[1] - pad),
+                               (bb[2] + 28 - sk, bb[3] + pad), (bb[0] - 28 - sk, bb[3] + pad)], fill=ORANGE)
+                    d.text((x, y), txt, font=fti, fill=WHITE)
                 else:
-                    d.text((M, y), txt, font=ft, fill=fg)
+                    draw_rich_centered(d, y, t, ft, fg)
                 y += lh
-        blocks.append((lh * len(title) + 40, draw_title))
+        blocks.append((lh * len(title) + 30, draw_t))
 
     body = s.get("body")
     if body:
-        fb = font(INTER.format("Regular"), 40)
+        fb = mfont(36, "Medium")
         lines = []
         for para in body.split("\n"):
-            lines += wrap(d, para, fb, maxw) + [""]
+            lines += wrap(d, para, fb, maxw - 40) + [""]
         lines = lines[:-1]
 
-        def draw_body(y, fb=fb, lines=lines):
+        def draw_b(y, fb=fb, lines=lines):
             for ln in lines:
-                d.text((M, y), ln, font=fb, fill=fg)
-                y += 56
-        blocks.append((56 * len(lines) + 30, draw_body))
+                draw_rich_centered(d, y, ln, fb, body_col, hl=WHITE if s.get("bg") == "orange" else ORANGE)
+                y += 52
+        blocks.append((52 * len(lines) + 30, draw_b))
 
     items = s.get("items")
     if items:
-        fi = font(INTER.format("SemiBold"), 40)
-        fn = font(ANTON, 56)
-        rows = [wrap(d, it, fi, maxw - 100) for it in items]
+        fi = mfont(34, "SemiBold")
+        fn = mfont(30, "Black")
+        rows = [wrap(d, it, fi, maxw - 150) for it in items]
+        card_col = (32, 32, 32) if dark else WHITE
 
-        def draw_items(y, rows=rows):
+        def draw_i(y, rows=rows):
             for n, r in enumerate(rows, 1):
-                d.text((M, y - 8), f"{n:02d}", font=fn, fill=RED)
-                yy = y
+                h = 48 * len(r) + 44
+                d.rounded_rectangle([M, y, W - M, y + h], radius=22, fill=card_col,
+                                    outline=None if dark else (226, 230, 236), width=2)
+                cy = y + h / 2
+                d.ellipse([M + 28, cy - 30, M + 88, cy + 30], fill=ORANGE)
+                num = str(n)
+                d.text((M + 58 - d.textlength(num, font=fn) / 2, cy - 20), num, font=fn, fill=WHITE)
+                yy = y + 22
                 for ln in r:
-                    d.text((M + 100, yy), ln, font=fi, fill=fg)
-                    yy += 54
-                y = yy + 34
-        blocks.append((sum(54 * len(r) + 34 for r in rows), draw_items))
+                    x = M + 115
+                    for sg, hl in segments(ln):
+                        d.text((x, yy), sg, font=fi, fill=ORANGE if hl else fg)
+                        x += d.textlength(sg, font=fi)
+                    yy += 48
+                y += h + 18
+        blocks.append((sum(48 * len(r) + 44 + 18 for r in rows), draw_i))
 
+    top, bottom = 210, H - 140
     total_h = sum(h for h, _ in blocks)
-    y = max(180, (H - total_h) // 2 - 20)
+    y = max(top, top + (bottom - top - total_h) // 2)
     for h, fn_draw in blocks:
         fn_draw(y)
         y += h
 
     # rodape
-    fbot = font(INTER.format("Bold"), 28)
-    if idx < total:
-        t = "ARRASTA  →"
-        d.text((W - M - d.textlength(t, font=fbot), H - 110), t, font=fbot, fill=fg)
+    ff = mfont(22, "Bold")
+    d.rectangle([(W - 60) / 2, H - 96, (W + 60) / 2, H - 91], fill=ORANGE)
+    t = "ARRASTA PARA O LADO  →" if idx < total else "saleselevator.com.br"
+    d.text(((W - d.textlength(t, font=ff)) / 2, H - 74), t, font=ff, fill=WHITE if dark else INK)
     return img
 
 
@@ -158,10 +232,9 @@ def main(spec_path):
     spec_path = Path(spec_path)
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     slides = spec["slides"]
-    brand = spec.get("brand", "")
     for i, s in enumerate(slides, 1):
         out = spec_path.parent / f"{i:02d}.png"
-        render_slide(s, i, len(slides), brand).save(out, "PNG")
+        render_slide(s, i, len(slides)).save(out, "PNG")
         print(out)
 
 
