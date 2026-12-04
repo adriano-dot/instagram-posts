@@ -57,6 +57,13 @@ Não invente estatísticas, percentuais, cases ou clientes. Não cite clientes p
 - Fundos: alterne light e dark; o último slide é "orange" (gradiente preto → laranja) com CTA.
 - Selo (kicker) acima do título, com o assunto do slide.
 
+## Fotos
+Alterne posts só gráficos com slides de FOTO (campo "photo" no slides.json: foto de fundo com gradiente escuro, texto no terço inferior).
+Use foto em pelo menos 2 ou 3 posts por semana, de preferência na capa ou no slide de CTA.
+Fotos disponíveis ficam em assets/fotos/ (use só essas; nunca invente quem aparece nem diga que a pessoa esteve num evento).
+- geovane-araujo-ceo.jpg — Geovane Araújo, CEO e fundador (combina com as frases dele e com temas de liderança/processo).
+Se a pasta tiver fotos ilustrativas de banco (equipes, reuniões, escritório), use-as em capas de temas gerais.
+
 ## Tom
 Direto, provocador e prático. Frases curtas. Opinião clara. Contrastes fortes ("sorte x ciência", "improviso x método",
 "vendedor estrela x sistema"). Sem promessas de resultado financeiro.

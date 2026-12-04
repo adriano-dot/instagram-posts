@@ -14,6 +14,7 @@ Formato do JSON:
 {
   "slides": [
     {"bg": "light|dark|orange",
+     "photo": "foto.jpg (opcional: foto de fundo com gradiente escuro; caminho relativo à pasta do post)",
      "kicker": "selo pequeno acima do titulo (opcional)",
      "title": ["Linha com [destaque]", "!LINHA EM TARJA"],
      "body": "paragrafo (opcional; [destaque] tambem funciona)",
@@ -108,7 +109,22 @@ def draw_logo(d, dark_bg):
            fill=(190, 190, 190) if dark_bg else (150, 150, 150))
 
 
-def background(bg):
+def background(bg, photo=None, base_dir=None):
+    if photo:
+        # foto de fundo (cover) com gradiente escuro para leitura
+        src = Path(photo) if Path(photo).is_absolute() else Path(base_dir) / photo
+        im = Image.open(src).convert("RGB")
+        sc = max(W / im.width, H / im.height)
+        im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
+        l, t = (im.width - W) // 2, (im.height - H) // 3
+        im = im.crop((l, t, l + W, t + H))
+        ov = Image.new("L", (W, H))
+        od = ImageDraw.Draw(ov)
+        for y in range(H):
+            k = 0.35 + 0.55 * max(0.0, (y - H * 0.25) / (H * 0.75))
+            od.line([(0, y), (W, y)], fill=int(255 * min(0.92, k)))
+        im = Image.composite(Image.new("RGB", (W, H), BLACK), im, ov)
+        return im, WHITE, True
     if bg == "orange":
         img = Image.new("RGB", (W, H), BLACK)
         d = ImageDraw.Draw(img)
@@ -123,7 +139,7 @@ def background(bg):
 
 
 def render_slide(s, idx, total):
-    img, fg, dark = background(s.get("bg", "light"))
+    img, fg, dark = background(s.get("bg", "light"), s.get("photo"), BASE_DIR)
     d = ImageDraw.Draw(img)
     body_col = (215, 215, 215) if dark else INK
     draw_logo(d, dark)
@@ -216,6 +232,8 @@ def render_slide(s, idx, total):
     top, bottom = 210, H - 140
     total_h = sum(h for h, _ in blocks)
     y = max(top, top + (bottom - top - total_h) // 2)
+    if s.get("photo"):  # texto no terço inferior, sobre a parte mais escura
+        y = max(top, bottom - total_h - 20)
     for h, fn_draw in blocks:
         fn_draw(y)
         y += h
@@ -228,8 +246,13 @@ def render_slide(s, idx, total):
     return img
 
 
+BASE_DIR = "."
+
+
 def main(spec_path):
+    global BASE_DIR
     spec_path = Path(spec_path)
+    BASE_DIR = str(spec_path.parent)
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
     slides = spec["slides"]
     for i, s in enumerate(slides, 1):
