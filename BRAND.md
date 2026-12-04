@@ -62,6 +62,8 @@ Direto, provocador e prático. Frases curtas. Opinião clara. Contrastes fortes 
 "vendedor estrela x sistema"). Sem promessas de resultado financeiro.
 
 ## CTA
+Veja também APRENDIZADOS.md (desempenho real do perfil): CTA de comentário com palavra-chave tem o melhor alcance.
+Em pelo menos metade dos posts use "Comente [PALAVRA] que te mandamos..." ligado ao tema/solução.
 Padrão: "Agende seu Diagnóstico Estratégico gratuito pelo link da bio" (60 minutos, sem compromisso).
 Variações: salvar o post, mandar para o sócio, comentar uma palavra. Quando o tema bater com uma solução
 (ex.: tempo de resposta → SDR IA; time fraco → Treinamento), cite a solução no último slide.
