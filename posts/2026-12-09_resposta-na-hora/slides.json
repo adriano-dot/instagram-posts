@@ -1,13 +1,14 @@
 {
   "slides": [
     {
-      "bg": "light",
       "kicker": "Antes x depois",
       "title": [
         "Lead na hora",
         "x lead",
         "!No dia seguinte."
-      ]
+      ],
+      "photo": "../../assets/fotos/banco/business-phone-call_2.jpg",
+      "style": "condensed"
     },
     {
       "bg": "dark",
@@ -36,13 +37,13 @@
       ]
     },
     {
-      "bg": "dark",
       "kicker": "O problema real",
       "title": [
         "Seu time não",
         "[vive no WhatsApp]"
       ],
-      "body": "Fora do horário, no fim de semana ou no meio de outra reunião, o lead espera. E lead que espera, esfria."
+      "body": "Fora do horário, no fim de semana ou no meio de outra reunião, o lead espera. E lead que espera, esfria.",
+      "photo": "../../assets/fotos/banco/entrepreneur-laptop_3.jpg"
     },
     {
       "bg": "light",

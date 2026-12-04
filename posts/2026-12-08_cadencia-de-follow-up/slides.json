@@ -1,13 +1,14 @@
 {
   "slides": [
     {
-      "bg": "dark",
       "kicker": "Prospecção",
       "title": [
         "Follow-up não é",
         "!Insistência."
       ],
-      "body": "É método. E quase toda venda B2B precisa de mais de um contato para acontecer."
+      "body": "É método. E quase toda venda B2B precisa de mais de um contato para acontecer.",
+      "photo": "../../assets/fotos/banco/business-phone-call_3.jpg",
+      "style": "condensed"
     },
     {
       "bg": "light",
@@ -56,13 +57,13 @@
       ]
     },
     {
-      "bg": "orange",
       "kicker": "Método TAV",
       "title": [
         "Quem some",
         "!Não vende."
       ],
-      "body": "Quer o modelo de cadência pronto para o seu time?\nComente [CADÊNCIA]."
+      "body": "Quer o modelo de cadência pronto para o seu time?\nComente [CADÊNCIA].",
+      "photo": "../../assets/fotos/banco/sales-team_2.jpg"
     }
   ]
 }

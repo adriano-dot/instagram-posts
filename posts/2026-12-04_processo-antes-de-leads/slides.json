@@ -1,14 +1,15 @@
 {
   "slides": [
     {
-      "bg": "light",
       "kicker": "Processo comercial",
       "title": [
         "Você não precisa",
         "de mais leads.",
         "!Precisa de processo."
       ],
-      "body": "Antes de aumentar o investimento em tráfego, olhe para o que acontece [depois] que o lead chega."
+      "body": "Antes de aumentar o investimento em tráfego, olhe para o que acontece [depois] que o lead chega.",
+      "photo": "../../assets/fotos/banco/business-team-meeting_2.jpg",
+      "style": "condensed"
     },
     {
       "bg": "dark",
@@ -59,13 +60,13 @@
       ]
     },
     {
-      "bg": "orange",
       "kicker": "Método ACP",
       "title": [
         "Processo primeiro.",
         "!Escala depois."
       ],
-      "body": "Descubra onde a sua operação está vazando no [Diagnóstico Estratégico gratuito]: 60 minutos, sem compromisso.\nAgende pelo [link da bio]."
+      "body": "Descubra onde a sua operação está vazando no [Diagnóstico Estratégico gratuito]: 60 minutos, sem compromisso.\nAgende pelo [link da bio].",
+      "photo": "../../assets/fotos/banco/business-team-meeting_3.jpg"
     }
   ]
 }

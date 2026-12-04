@@ -1,14 +1,15 @@
 {
   "slides": [
     {
-      "bg": "dark",
       "kicker": "Pergunta honesta",
       "title": [
         "Se você tirasse",
         "30 dias de férias,",
         "!Suas vendas",
         "!continuariam?"
-      ]
+      ],
+      "photo": "../../assets/fotos/banco/businessman-thinking_2.jpg",
+      "style": "condensed"
     },
     {
       "bg": "light",
@@ -49,13 +50,13 @@
       ]
     },
     {
-      "bg": "orange",
       "kicker": "Eleve. Automatize. Escale.",
       "title": [
         "Venda não é improviso.",
         "!É método."
       ],
-      "body": "Quer uma operação que vende sem depender de você?\nComente [FÉRIAS] que a gente te chama."
+      "body": "Quer uma operação que vende sem depender de você?\nComente [FÉRIAS] que a gente te chama.",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_3.jpg"
     }
   ]
 }

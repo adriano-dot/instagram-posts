@@ -1,0 +1,26 @@
+# Fotos de banco (Unsplash, licença gratuita para uso comercial)
+
+- business-team-meeting_1.jpg | 1400x2100 | pessoa sentada em uma cadeira na frente de um homem | https://unsplash.com/pt-br/fotografias/pessoa-sentada-em-uma-cadeira-na-frente-de-um-homem-rRWiVQzLm7k
+- business-team-meeting_2.jpg | 1400x2100 | duas pessoas sentadas em uma mesa com laptops | https://unsplash.com/pt-br/fotografias/duas-pessoas-sentadas-em-uma-mesa-com-laptops-nNMBa7Y1Ymk
+- business-team-meeting_3.jpg | 1400x2099 | um grupo de pessoas sentadas ao redor de uma mesa branca | https://unsplash.com/pt-br/fotografias/um-grupo-de-pessoas-sentadas-ao-redor-de-uma-mesa-branca-T74mVg__F_k
+- office-teamwork_2.jpg | 1400x2099 | Quatro pessoas olhando documentos e amostras coloridas em uma mesa branca | https://unsplash.com/pt-br/fotografias/pessoas-revisando-documentos-no-espaco-de-trabalho-8Jw2WhafOOg
+- sales-team_2.jpg | 1400x2099 | homem sentado na cadeira e olhando computador portátil | https://unsplash.com/pt-br/fotografias/homem-sentado-na-cadeira-e-olhando-computador-portatil-vGgn0xLdy8s
+- sales-team_3.jpg | 1400x2100 | Duas mulheres sentadas em cadeiras de veludo rosa com um laptop em uma mesinha | https://unsplash.com/pt-br/fotografias/mulheres-colaborando-no-laptop-no-espaco-de-trabalho-hNiNxhUfCfQ
+- business-presentation_3.jpg | 1400x1867 | Jovem fazendo uma apresentação em sala de aula | https://unsplash.com/pt-br/fotografias/jovem-fazendo-uma-apresentacao-em-sala-de-aula-nqyDjSTwCTo
+- business-handshake_1.jpg | 1400x2100 | fotografia de baixo ângulo de quatro arranha-céus | https://unsplash.com/pt-br/fotografias/fotografia-de-baixo-angulo-de-quatro-arranha-ceus-Nl_FMFpXo2g
+- business-handshake_2.jpg | 1400x2100 | Membros da equipe segurando os pulsos em gesto de união | https://unsplash.com/pt-br/fotografias/membros-da-equipe-segurando-os-pulsos-em-gesto-de-uniao-Y5bvRlcCx8k
+- business-handshake_3.jpg | 1400x1750 | vista de duas pessoas mãos | https://unsplash.com/pt-br/fotografias/vista-de-duas-pessoas-maos-lyiKExA4zQA
+- businessman-thinking_1.jpg | 1400x2100 | homem na camisa cinza do botão para cima | https://unsplash.com/pt-br/fotografias/homem-na-camisa-cinza-do-botao-para-cima-B9YbNbaemMI
+- businessman-thinking_2.jpg | 1400x2100 | Um homem adulto com barba grisalha, usando camisa branca e gravata listrada | https://unsplash.com/pt-br/fotografias/homem-de-barba-grisalha-e-gravata-ONC6-4wMz6k
+- businessman-thinking_3.jpg | 1400x2800 | Um homem mais velho de terno acendendo um cigarro ao lado de uma máquina de vend | https://unsplash.com/pt-br/fotografias/homem-de-terno-acendendo-o-cigarro-3PIEFTlc1Rw
+- whiteboard-strategy_1.jpg | 1400x2099 | homem na camisa preta escrevendo no quadro branco | https://unsplash.com/pt-br/fotografias/homem-na-camisa-preta-escrevendo-no-quadro-branco--68PdYVLh3U
+- whiteboard-strategy_2.jpg | 1400x2100 | Um homem escrevendo em uma parede com um marcador | https://unsplash.com/pt-br/fotografias/um-homem-escrevendo-em-uma-parede-com-um-marcador-DJb2MdMuzbU
+- whiteboard-strategy_3.jpg | 1400x2098 | mulher na camisa azul da manga comprida segurando notas adesivas amarelas | https://unsplash.com/pt-br/fotografias/mulher-na-camisa-azul-da-manga-comprida-segurando-notas-adesivas-amarelas--00U7K5eRA8
+- business-phone-call_1.jpg | 1400x2097 | uma mulher sentada em frente a um computador falando em um celular | https://unsplash.com/pt-br/fotografias/uma-mulher-sentada-em-frente-a-um-computador-falando-em-um-celular-wIrTa_D3uNU
+- business-phone-call_2.jpg | 1400x2100 | mulher na camisa social branca | https://unsplash.com/pt-br/fotografias/mulher-na-camisa-social-branca-L9U5UUScnHY
+- business-phone-call_3.jpg | 1400x1824 | mulher na camisa branca da manga comprida que usa óculos | https://unsplash.com/pt-br/fotografias/mulher-na-camisa-branca-da-manga-comprida-que-usa-oculos-vtk0wcWBhPE
+- entrepreneur-laptop_1.jpg | 1400x2100 | Abra o MacBook Air em uma mesa de madeira | https://unsplash.com/pt-br/fotografias/abra-o-macbook-air-em-uma-mesa-de-madeira-RSCirJ70NDM
+- entrepreneur-laptop_3.jpg | 1400x1750 | MacBook Pro | https://unsplash.com/pt-br/fotografias/macbook-pro-JO_S6ewBqAk
+- coworkers-office_1.jpg | 1400x2100 | homem na camisa preta sentado na cadeira na frente do monitor do computador | https://unsplash.com/pt-br/fotografias/homem-na-camisa-preta-sentado-na-cadeira-na-frente-do-monitor-do-computador-psXNymQI7Pk
+- coworkers-office_2.jpg | 1400x2100 | um homem e uma mulher sentados em uma mesa com um laptop | https://unsplash.com/pt-br/fotografias/um-homem-e-uma-mulher-sentados-em-uma-mesa-com-um-laptop-BzBAX-Kvjek
+- coworkers-office_3.jpg | 1400x2100 | um homem ao lado de uma mulher sentada em uma mesa | https://unsplash.com/pt-br/fotografias/um-homem-ao-lado-de-uma-mulher-sentada-em-uma-mesa-JGFQyPNRglk

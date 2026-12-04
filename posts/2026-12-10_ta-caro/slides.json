@@ -1,13 +1,14 @@
 {
   "slides": [
     {
-      "bg": "dark",
       "kicker": "Fechamento",
       "title": [
         "“Tá caro”",
         "quase nunca é",
         "!Sobre preço."
-      ]
+      ],
+      "photo": "../../assets/fotos/banco/businessman-thinking_1.jpg",
+      "style": "condensed"
     },
     {
       "bg": "light",
@@ -56,13 +57,13 @@
       "body": "Quem baixa o preço na primeira objeção ensina que o preço nunca foi sério. E aperta a sua margem em toda venda."
     },
     {
-      "bg": "orange",
       "kicker": "Treinamento comercial",
       "title": [
         "Valor percebido",
         "!Vence preço."
       ],
-      "body": "Seu time trava nas objeções? Agende o Diagnóstico Estratégico gratuito pelo [link da bio]."
+      "body": "Seu time trava nas objeções? Agende o Diagnóstico Estratégico gratuito pelo [link da bio].",
+      "photo": "../../assets/fotos/banco/business-handshake_2.jpg"
     }
   ]
 }

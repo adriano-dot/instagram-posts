@@ -1,13 +1,14 @@
 {
   "slides": [
     {
-      "bg": "light",
       "kicker": "Mito x verdade",
       "title": [
         "Vendedor bom",
         "[nasce pronto]?"
       ],
-      "body": "Muita empresa ainda contrata esperando encontrar um talento que resolva tudo sozinho. Vamos aos mitos."
+      "body": "Muita empresa ainda contrata esperando encontrar um talento que resolva tudo sozinho. Vamos aos mitos.",
+      "photo": "../../assets/fotos/banco/business-presentation_3.jpg",
+      "style": "condensed"
     },
     {
       "bg": "dark",

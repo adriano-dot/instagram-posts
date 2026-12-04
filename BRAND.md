@@ -59,8 +59,13 @@ Não invente estatísticas, percentuais, cases ou clientes. Não cite clientes p
 
 ## Fotos
 Alterne posts só gráficos com slides de FOTO (campo "photo" no slides.json: foto de fundo com gradiente escuro, texto no terço inferior).
-Use foto em pelo menos 2 ou 3 posts por semana, de preferência na capa ou no slide de CTA.
-Fotos disponíveis ficam em assets/fotos/ (use só essas; nunca invente quem aparece nem diga que a pessoa esteve num evento).
+O perfil real usa imagem em quase todos os posts (pessoas, time, reuniões, eventos, fotos conceituais). Por isso:
+- TODA capa usa foto ("photo") com "style": "condensed" (título condensado caixa alta, como nas capas do perfil), salvo no máximo 1 post por semana só tipográfico.
+- Em cada carrossel, mais 1 slide com foto (de preferência o CTA final ou um slide de virada), alternando com os slides gráficos.
+- Não repita a mesma foto de capa em menos de 10 dias (confira os slides.json dos posts anteriores).
+- Escolha a foto pelo assunto: telefone/WhatsApp → business-phone-call_*; reunião/time → business-team-meeting_*, whiteboard-strategy_*, coworkers-office_*; dono preocupado/pensando → businessman-thinking_*; fechamento/acordo → business-handshake_*; apresentação/treinamento → business-presentation_3; trabalho no computador → entrepreneur-laptop_*, sales-team_2.
+- Biblioteca de banco: assets/fotos/banco/ (Unsplash, uso comercial livre; créditos em CREDITOS.md). Pode acrescentar fotos novas quando tiver acesso.
+Fotos reais da marca ficam em assets/fotos/ (use só essas para pessoas reais; nunca invente quem aparece nem diga que a pessoa esteve num evento).
 - geovane-araujo-ceo.jpg — Geovane Araújo, CEO e fundador (combina com as frases dele e com temas de liderança/processo).
 Se a pasta tiver fotos ilustrativas de banco (equipes, reuniões, escritório), use-as em capas de temas gerais.
 

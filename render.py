@@ -14,6 +14,7 @@ Formato do JSON:
 {
   "slides": [
     {"bg": "light|dark|orange",
+     "style": "condensed (opcional: título em fonte condensada caixa alta, como nas capas com foto do perfil)",
      "photo": "foto.jpg (opcional: foto de fundo com gradiente escuro; caminho relativo à pasta do post)",
      "kicker": "selo pequeno acima do titulo (opcional)",
      "title": ["Linha com [destaque]", "!LINHA EM TARJA"],
@@ -36,6 +37,7 @@ M = 90
 ORANGE, ORANGE_D = (249, 101, 0), (194, 82, 0)
 BLACK, INK, LIGHT, WHITE = (13, 13, 13), (51, 55, 61), (247, 249, 252), (255, 255, 255)
 FDIR = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/"
+ANTON = "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
 
 
 def mfont(size, weight="ExtraBold", italic=False):
@@ -160,17 +162,20 @@ def render_slide(s, idx, total):
         blocks.append((90, draw_k))
 
     title = s.get("title", [])
+    cond = s.get("style") == "condensed"
+    if cond:
+        title = [("!" + plain(t[1:]).upper()) if t.startswith("!") else t.upper() for t in title]
     if title:
-        size = 112
+        size = 150 if cond else 112
         while size > 54:
-            ft, fti = mfont(size, "Black"), mfont(size, "Black", italic=True)
+            ft, fti = (ImageFont.truetype(ANTON, size),) * 2 if cond else (mfont(size, "Black"), mfont(size, "Black", italic=True))
             widest = max((d.textlength(plain(t[1:]).upper(), font=fti) + 80) if t.startswith("!")
                          else d.textlength(plain(t), font=ft) for t in title)
             if widest <= maxw:
                 break
             size -= 4
-        ft, fti = mfont(size, "Black"), mfont(size, "Black", italic=True)
-        lh = int(size * 1.24)
+        ft, fti = (ImageFont.truetype(ANTON, size),) * 2 if cond else (mfont(size, "Black"), mfont(size, "Black", italic=True))
+        lh = int(size * (1.12 if cond else 1.24))
 
         def draw_t(y, ft=ft, fti=fti, lh=lh, size=size):
             for t in title:

@@ -1,13 +1,14 @@
 {
   "slides": [
     {
-      "bg": "light",
       "kicker": "Checklist do dono",
       "title": [
         "Os números que",
         "você deveria olhar",
         "!Toda segunda."
-      ]
+      ],
+      "photo": "../../assets/fotos/banco/business-team-meeting_1.jpg",
+      "style": "condensed"
     },
     {
       "bg": "dark",
@@ -46,13 +47,13 @@
       ]
     },
     {
-      "bg": "light",
       "kicker": "O que fazer com isso",
       "title": [
         "Um número ruim",
         "[aponta o lugar]"
       ],
-      "body": "Muito lead e pouca reunião? O problema está na pré-venda.\nMuita proposta e pouco fechamento? Está na negociação.\nO número mostra onde agir primeiro."
+      "body": "Muito lead e pouca reunião? O problema está na pré-venda.\nMuita proposta e pouco fechamento? Está na negociação.\nO número mostra onde agir primeiro.",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_1.jpg"
     },
     {
       "bg": "orange",
