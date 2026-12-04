@@ -1,0 +1,70 @@
+{
+  "slides": [
+    {
+      "bg": "light",
+      "kicker": "Antes x depois",
+      "title": [
+        "Lead na hora",
+        "x lead",
+        "!No dia seguinte."
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Cenário A: dia seguinte",
+      "title": [
+        "O lead já",
+        "[esfriou]"
+      ],
+      "items": [
+        "Ele pediu orçamento em mais de um lugar",
+        "Já conversou com o concorrente que respondeu primeiro",
+        "Agora compara só preço"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Cenário B: na hora",
+      "title": [
+        "O interesse",
+        "[ainda está quente]"
+      ],
+      "items": [
+        "Você conversa enquanto ele ainda pensa no problema",
+        "Qualifica e entende a dor antes do concorrente",
+        "Agenda a reunião no mesmo contato"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "O problema real",
+      "title": [
+        "Seu time não",
+        "[vive no WhatsApp]"
+      ],
+      "body": "Fora do horário, no fim de semana ou no meio de outra reunião, o lead espera. E lead que espera, esfria."
+    },
+    {
+      "bg": "light",
+      "kicker": "A solução",
+      "title": [
+        "SDR IA",
+        "[24 horas por dia]"
+      ],
+      "items": [
+        "Responde o lead no WhatsApp na hora",
+        "Faz as perguntas de qualificação",
+        "Agenda a reunião direto na agenda do vendedor"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "SDR IA Sales Elevator",
+      "title": [
+        "Lead que espera,",
+        "!Esfria."
+      ],
+      "body": "Quer ver o SDR IA funcionando na sua operação?\nComente [SDR]."
+    }
+  ]
+}

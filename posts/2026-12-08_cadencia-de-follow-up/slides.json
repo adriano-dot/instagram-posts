@@ -1,0 +1,68 @@
+{
+  "slides": [
+    {
+      "bg": "dark",
+      "kicker": "Prospecção",
+      "title": [
+        "Follow-up não é",
+        "!Insistência."
+      ],
+      "body": "É método. E quase toda venda B2B precisa de mais de um contato para acontecer."
+    },
+    {
+      "bg": "light",
+      "kicker": "O erro comum",
+      "title": [
+        "Mandou a proposta",
+        "e [ficou esperando]"
+      ],
+      "body": "O cliente não respondeu, o vendedor não voltou a chamar e a venda morreu em silêncio. Ninguém perdeu o negócio. Ele só foi esquecido."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Cadência de 7 dias",
+      "title": [
+        "Um exemplo",
+        "[para começar]"
+      ],
+      "items": [
+        "Dia 1: [ligação] + mensagem de WhatsApp",
+        "Dia 2: [áudio] curto retomando a dor do cliente",
+        "Dia 4: [e-mail] com um conteúdo útil",
+        "Dia 5: [vídeo] personalizado de 30 segundos",
+        "Dia 7: mensagem de [encerramento] educado"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Por que funciona",
+      "title": [
+        "Canal diferente,",
+        "[atenção diferente]"
+      ],
+      "body": "Texto, áudio e vídeo: o TAV na prospecção. Cada formato chega de um jeito e aumenta a chance de ser visto, sem parecer cobrança."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Regras de ouro",
+      "title": [
+        "Para não",
+        "[virar spam]"
+      ],
+      "items": [
+        "Cada contato traz algo novo, não só “e aí?”",
+        "Registre tudo no CRM",
+        "Encerre com elegância e deixe a porta aberta"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Método TAV",
+      "title": [
+        "Quem some",
+        "!Não vende."
+      ],
+      "body": "Quer o modelo de cadência pronto para o seu time?\nComente [CADÊNCIA]."
+    }
+  ]
+}

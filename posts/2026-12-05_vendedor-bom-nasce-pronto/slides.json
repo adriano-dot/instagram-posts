@@ -1,0 +1,62 @@
+{
+  "slides": [
+    {
+      "bg": "light",
+      "kicker": "Mito x verdade",
+      "title": [
+        "Vendedor bom",
+        "[nasce pronto]?"
+      ],
+      "body": "Muita empresa ainda contrata esperando encontrar um talento que resolva tudo sozinho. Vamos aos mitos."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 1",
+      "title": [
+        "“É só contratar",
+        "um [vendedor estrela]”"
+      ],
+      "body": "Verdade: o vendedor estrela vende bem até ir embora. Quando ele sai, leva junto os clientes, o jeito de vender e a sua previsibilidade."
+    },
+    {
+      "bg": "light",
+      "kicker": "Mito 2",
+      "title": [
+        "“Quem é bom",
+        "[não precisa] de roteiro”"
+      ],
+      "body": "Verdade: roteiro não engessa, organiza. É ele que permite comparar, corrigir e treinar o time inteiro no mesmo padrão."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 3",
+      "title": [
+        "“Treinamento",
+        "é [custo]”"
+      ],
+      "body": "Verdade: custo é o lead bom que o vendedor despreparado deixa escapar todos os dias, sem que ninguém perceba."
+    },
+    {
+      "bg": "light",
+      "kicker": "A verdade",
+      "title": [
+        "Vendedor bom",
+        "!é formado."
+      ],
+      "items": [
+        "Processo claro, do primeiro contato ao fechamento",
+        "Treinamento contínuo por função",
+        "Acompanhamento com números, não com achismo"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Processo acima de talento",
+      "title": [
+        "Pessoas mentem.",
+        "!Números não."
+      ],
+      "body": "“Confie no processo e treine as pessoas.” — Geovane Araújo, CEO da Sales Elevator\nSalve e mande para o seu sócio."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slides": [
+    {
+      "bg": "light",
+      "kicker": "Checklist do dono",
+      "title": [
+        "Os números que",
+        "você deveria olhar",
+        "!Toda segunda."
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Por que isso importa",
+      "title": [
+        "Sem número,",
+        "a reunião vira [opinião]."
+      ],
+      "body": "Quem decide pelo achismo descobre o problema quando ele já virou queda no faturamento."
+    },
+    {
+      "bg": "light",
+      "kicker": "Topo do funil",
+      "title": [
+        "Entrada e",
+        "[resposta]"
+      ],
+      "items": [
+        "Quantos leads entraram na semana, e de onde",
+        "Em quanto tempo eles foram respondidos",
+        "Quantos foram qualificados de verdade"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Meio e fundo",
+      "title": [
+        "Conversão e",
+        "[fechamento]"
+      ],
+      "items": [
+        "Quantas reuniões aconteceram",
+        "Quantas propostas foram enviadas",
+        "Quantas viraram venda, e o ticket médio",
+        "Onde os negócios mais travaram"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "O que fazer com isso",
+      "title": [
+        "Um número ruim",
+        "[aponta o lugar]"
+      ],
+      "body": "Muito lead e pouca reunião? O problema está na pré-venda.\nMuita proposta e pouco fechamento? Está na negociação.\nO número mostra onde agir primeiro."
+    },
+    {
+      "bg": "orange",
+      "kicker": "CRM e gestão",
+      "title": [
+        "Dashboard bom",
+        "!Gera decisão."
+      ],
+      "body": "Salve este checklist para usar na reunião de segunda.\nPrecisa montar o seu? Agende o Diagnóstico Estratégico pelo [link da bio]."
+    }
+  ]
+}

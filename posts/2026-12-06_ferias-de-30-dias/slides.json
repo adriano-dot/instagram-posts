@@ -1,0 +1,61 @@
+{
+  "slides": [
+    {
+      "bg": "dark",
+      "kicker": "Pergunta honesta",
+      "title": [
+        "Se você tirasse",
+        "30 dias de férias,",
+        "!Suas vendas",
+        "!continuariam?"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Se a resposta é não",
+      "title": [
+        "Você não tem",
+        "um comercial.",
+        "[Você é o comercial.]"
+      ],
+      "body": "E uma empresa que depende do dono para vender cresce só até onde a agenda do dono deixa."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Sinais de dependência",
+      "title": [
+        "Você se",
+        "[reconhece]?"
+      ],
+      "items": [
+        "Os melhores clientes só fecham com você",
+        "Ninguém mais sabe fazer a proposta",
+        "O time espera você para dar o preço final",
+        "Quando você para, o caixa sente"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "O caminho",
+      "title": [
+        "Tire a venda",
+        "da [sua cabeça]"
+      ],
+      "items": [
+        "Escreva o processo: etapas, perguntas e critérios",
+        "Separe papéis: quem prospecta e quem fecha",
+        "Defina metas e indicadores por etapa",
+        "Acompanhe com rituais semanais, não no improviso"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Eleve. Automatize. Escale.",
+      "title": [
+        "Venda não é improviso.",
+        "!É método."
+      ],
+      "body": "Quer uma operação que vende sem depender de você?\nComente [FÉRIAS] que a gente te chama."
+    }
+  ]
+}

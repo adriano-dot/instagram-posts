@@ -1,0 +1,68 @@
+{
+  "slides": [
+    {
+      "bg": "dark",
+      "kicker": "Fechamento",
+      "title": [
+        "“Tá caro”",
+        "quase nunca é",
+        "!Sobre preço."
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "O que ele quer dizer",
+      "title": [
+        "“Tá caro” quase",
+        "sempre significa",
+        "[“não vi valor”]"
+      ],
+      "body": "Quando o cliente não enxerga o tamanho do problema, qualquer preço parece alto."
+    },
+    {
+      "bg": "dark",
+      "kicker": "De onde vem",
+      "title": [
+        "A objeção nasce",
+        "[antes da proposta]"
+      ],
+      "items": [
+        "Diagnóstico raso: o vendedor não entendeu a dor",
+        "Proposta enviada sem reunião de apresentação",
+        "Falou do produto, não do resultado para o cliente"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Como responder",
+      "title": [
+        "Antes de",
+        "[dar desconto]"
+      ],
+      "items": [
+        "Pergunte: “caro em relação a quê?”",
+        "Retome a dor e o custo de não resolver",
+        "Compare com o resultado, não com o concorrente",
+        "Só então fale de condições"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "O alerta",
+      "title": [
+        "Desconto rápido",
+        "[ensina o cliente]"
+      ],
+      "body": "Quem baixa o preço na primeira objeção ensina que o preço nunca foi sério. E aperta a sua margem em toda venda."
+    },
+    {
+      "bg": "orange",
+      "kicker": "Treinamento comercial",
+      "title": [
+        "Valor percebido",
+        "!Vence preço."
+      ],
+      "body": "Seu time trava nas objeções? Agende o Diagnóstico Estratégico gratuito pelo [link da bio]."
+    }
+  ]
+}
