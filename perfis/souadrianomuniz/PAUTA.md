@@ -3,13 +3,7 @@ Prioridade do dia: 1) e-mail da Muse (remetente adriano@v4company.com, assunto "
 2) linha desta tabela para a data; 3) tema novo dentro da linha editorial do BRAND.md.
 Entrega: pasta "Instagram souadrianomuniz - Posts prontos" no Drive às 15h (horário de referência de postagem: 18h).
 
-## Semana 06 a 12/12/2026 (enviada pela Muse em 05/12)
-| Data | Tema (assunto do e-mail) | Thread Gmail | Status |
-|---|---|---|---|
-| Dom 06/12 | Gestor que custa funcionários | 1a2488853e198241 | entregue 05/12 |
-| Seg 07/12 | Delegar sem largar na mão | 1a24888622fdad74 | |
-| Ter 08/12 | Cobrar resultado é fácil | 1a24888772edf8f4 | |
-| Qua 09/12 | Ex-cliente não existe | 1a24888860370158 | |
-| Qui 10/12 | Garantia do fracasso | 1a248888ecef0f66 | |
-| Sex 11/12 | Netflix, Coca-Cola e iFood | 1a248889e2a42034 | |
-| Sáb 12/12 | 7 lições de quem abriu a conta | 1a24888b28ffd88c | |
+## Semana 06 a 12/12/2026
+Em 05/12 o Adriano pediu para REFAZER: os 7 e-mails enviados pela Muse em 05/12 foram descartados (marcados "Muse/Usado")
+e a versão antiga do post de 06/12 foi renomeada para "DESCARTADO" no Drive. Aguardar os NOVOS e-mails da Muse; nenhum dia desta semana está entregue.
+Se não chegar e-mail para o dia, criar o post pela linha editorial do BRAND.md.
