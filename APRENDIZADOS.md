@@ -18,3 +18,4 @@ Amostra pequena e com picos isolados: usar como direção, não como regra fixa.
 
 ## Registro diário
 (a rotina acrescenta abaixo uma linha por análise: data, posts analisados, o que funcionou, ajuste feito)
+- 05/12/2026 (sáb): 30 posts enviados analisados (29 com métricas; o de 04/12 ainda sem dados). Mediana de alcance 229, média 427 (puxada pelos picos de 2.704 e 2.431). Destaque: os posts acima de 1.000 de alcance usam pergunta direta ao dono ou CTA de comentário; o único "Fato ou mito?" anterior ficou levemente acima da mediana (258). Ajuste: mantido o post aprovado de hoje (mito x verdade, CTA salvar/mandar ao sócio) às 17h40; reforçar CTA de comentário amanhã (Comente FÉRIAS) para compensar o fim de semana fraco.
