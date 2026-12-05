@@ -1,8 +1,8 @@
-# Acervo de fotos — Drive (conta conectada: adrianomunizdossantos2023@gmail.com, pasta compartilhada por adriano@souadrianomuniz.com.br)
+# Acervo de fotos — Google Drive (conta conectada: adriano@souadrianomuniz.com.br)
 
 Pasta raiz: "marketing@souadrianomuniz.com.br …" — id 1MEp05BE10qwPmn93pRD-NNNb9q7E2Nb6
-Pasta extra para novas fotos: "Instagram souadrianomuniz/Fotos" — id 1Sdq5PlkJGIHE5tEU8UUXj9gNth9di-79
-Entrega dos posts prontos: "Instagram souadrianomuniz/Posts prontos" — id 1uQzxVLPi3CEw4mrB3WRu_WYvhwpVfXt0
+Pasta para fotos novas (o Adriano adiciona aqui; olhar primeiro): "Instagram souadrianomuniz - Fotos novas" — id 1wZDMGN2gboEzXTgJ0Aro50oU3uuRcAud
+Entrega dos posts prontos: "Instagram souadrianomuniz - Posts prontos" — id 1ZIoTjTJI07j9Uz5KvB7YiW09HmXFYN9U (uma subpasta por post: "AAAA-MM-DD tema" com 01.png… e legenda.txt)
 
 Para listar: mcp__Google_Drive__search_files com query "parentId = '<id>' and mimeType contains 'image/'".
 Para ver/usar: mcp__Google_Drive__download_file_content (a imagem aparece e fica salva em /tmp/claude-tool-results/...).
