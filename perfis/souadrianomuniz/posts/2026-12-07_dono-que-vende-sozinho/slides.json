@@ -1,0 +1,69 @@
+{
+ "linha": "Gestão de pessoas",
+ "fotos_drive": [
+  "Fotos Eventos/G4 Traction/v2_ce3874d8-7e36-4e71-90eb-9ffc68cd28f6.jpg",
+  "Fotos Trajetória/Fotos TBT/Fotos V4 Company/IMG-20250913-WA0013(2).jpg"
+ ],
+ "slides": [
+  {
+   "photo": "../../assets/fotos/g4-traction-retrato.jpg",
+   "focus": 0.1,
+   "kicker": "Gestão de pessoas",
+   "title": [
+    "O dono que vende",
+    "[tudo sozinho]",
+    "!não tem empresa"
+   ]
+  },
+  {
+   "bg": "dark",
+   "kicker": "A armadilha",
+   "title": [
+    "Ser o melhor",
+    "vendedor [da casa]"
+   ],
+   "body": "No começo é você quem fecha, e funciona. Até o dia em que a agenda lota e a empresa para de crescer junto com você."
+  },
+  {
+   "bg": "light",
+   "kicker": "O teste",
+   "title": [
+    "Se você sai,",
+    "[as vendas caem?]"
+   ],
+   "body": "Então você ainda não tem um time comercial. Tem uma operação que depende de [uma pessoa]."
+  },
+  {
+   "bg": "dark",
+   "kicker": "O que muda o jogo",
+   "title": [
+    "3 viradas"
+   ],
+   "items": [
+    "Escrever como você vende: abordagem, perguntas e [objeções]",
+    "Treinar o time no mesmo padrão, [toda semana]",
+    "Acompanhar por [números], não por sensação"
+   ]
+  },
+  {
+   "photo": "../../assets/fotos/tbt-v4-time.jpg",
+   "focus": 0.3,
+   "kicker": "Time",
+   "title": [
+    "Crescer é",
+    "!formar gente"
+   ],
+   "body": "Resultado que depende só de você tem teto. Resultado que vem do time escala.",
+   "focus_x": 0.3
+  },
+  {
+   "bg": "red",
+   "kicker": "Sua vez",
+   "title": [
+    "Hoje, quem vende",
+    "na sua [empresa]?"
+   ],
+   "body": "Comenta aqui: VOCÊ ou O TIME.\nSalva para reler antes da próxima reunião."
+  }
+ ]
+}
