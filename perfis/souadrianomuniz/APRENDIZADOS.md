@@ -17,3 +17,4 @@
 (a rotina acrescenta uma linha por dia: data, origem do post (Muse ou pauta), linha editorial, fotos usadas, ajuste)
 - 05/12/2026: perfil configurado. Muse enviou a semana 06–12/12 por e-mail (adriano@v4company.com). Post de 06/12 (Gestão de pessoas, "O gestor que você protege custa caro") entregue no Drive com retrato G4 Traction na capa e foto de conversa no slide 5. Ajuste: em slide com foto o título fica menor (132 px) para não cobrir o rosto; capa sem parágrafo.
 - 05/12/2026 (refeito): Muse reenviou a série 06–24/12 como V2 com DIREÇÃO VISUAL completa (templates A, B, C, D). Criado render_v2.py (fontes Playfair Display e Oswald em fonts/). Post de 06/12 refeito no Template C (5 slides, sem foto) e entregue. V1 e o post antigo foram descartados.
+- 05/12/2026: o Adriano reprovou o post V2 de 06/12 porque não tinha foto dele ("Vc não usou imagens minhas"). Regra nova no BRAND.md: todo post tem foto real dele. Ele vai ajustar a Muse e reenviar os e-mails.

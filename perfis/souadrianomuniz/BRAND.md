@@ -56,7 +56,12 @@ Política: só como analogia para negócios, sem tomar partido.
 Varie: comentar uma palavra ("Comenta TIME"), salvar, mandar para o sócio, responder uma pergunta.
 Legenda: até 150 palavras (gancho, desenvolvimento, CTA) + hashtags: #adrianomuniz #gestao #vendas + 2 do tema.
 
-## E-mails da Muse (V2 — vale mais que todo o resto deste guia)
+## REGRA DO ADRIANO (05/12, acima de qualquer e-mail): todo post usa foto real dele
+Todo post precisa ter pelo menos uma foto real do Adriano (de preferência na capa). Se a DIREÇÃO VISUAL disser "sem foto",
+mantenha o resto da direção mas coloque uma foto dele que combine com o tema (capa no estilo do Template A, ou um slide D_photo),
+e avise no aviso final que fez isso.
+
+## E-mails da Muse (V2 — vale mais que o resto deste guia, exceto a regra acima)
 Remetente: adriano@v4company.com → adriano@souadrianomuniz.com.br. Assunto "[POST @souadrianomuniz] AAAA-MM-DD - tema".
 Os e-mails "V2 — DIREÇÃO VISUAL COMPLETA" mandam executar EXATAMENTE a DIREÇÃO VISUAL: não inventar cor, fonte, layout ou imagem.
 Nesses posts NÃO use render.py nem a identidade da seção acima (assinatura, faixa lateral, @ no rodapé): use render_v2.py,
