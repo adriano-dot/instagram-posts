@@ -55,3 +55,11 @@ Política: só como analogia para negócios, sem tomar partido.
 ## CTA
 Varie: comentar uma palavra ("Comenta TIME"), salvar, mandar para o sócio, responder uma pergunta.
 Legenda: até 150 palavras (gancho, desenvolvimento, CTA) + hashtags: #adrianomuniz #gestao #vendas + 2 do tema.
+
+## E-mails da Muse
+Remetente: adriano@v4company.com → adriano@souadrianomuniz.com.br. Assunto "[POST @souadrianomuniz] AAAA-MM-DD - tema".
+Campos: LINHA, TEMA, GANCHO, FORMATO, CONTEÚDO (Slide 1…N), FOTOS, CONTEXTO DAS FOTOS, CTA, DATA, OBS (OBS costuma trazer a base da legenda).
+Siga o conteúdo da Muse (é a voz do Adriano); você pode enxugar frases para caberem no slide e dividir em 6 a 7 slides.
+Fatos e números que vierem no e-mail podem ser usados (foi ele quem mandou); não acrescente outros.
+Se FOTOS = "anexo" mas não houver anexo, escolha no Drive. Se houver anexo, use-o (download_gmail_attachment).
+Depois de entregar, marque a thread com o marcador Gmail "Muse/Usado" (labelId Label_2).

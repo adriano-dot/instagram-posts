@@ -15,3 +15,4 @@
 
 ## Registro diário
 (a rotina acrescenta uma linha por dia: data, origem do post (Muse ou pauta), linha editorial, fotos usadas, ajuste)
+- 05/12/2026: perfil configurado. Muse enviou a semana 06–12/12 por e-mail (adriano@v4company.com). Post de 06/12 (Gestão de pessoas, "O gestor que você protege custa caro") entregue no Drive com retrato G4 Traction na capa e foto de conversa no slide 5. Ajuste: em slide com foto o título fica menor (132 px) para não cobrir o rosto; capa sem parágrafo.

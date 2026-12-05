@@ -1,0 +1,68 @@
+{
+ "linha": "Gestão de pessoas",
+ "origem": "e-mail Muse 1a2488853e198241",
+ "fotos_drive": [
+  "G4 Traction/v2_b9d950c3-692a-4f79-9803-2b397d1cc5fe.jpg (1W_nNCHNDFI4Ctfun8CVJujAanwsKNHmG)",
+  "G4 Traction/v2_f825d27d-3cb9-4340-ad02-d20f797a21de.jpg (1OD0C70hghmJuKHzR2TpLLME_KsHUqJPP)"
+ ],
+ "slides": [
+  {
+   "photo": "../../assets/fotos/1W_nNCHNDFI4Ctfun8CVJujAanwsKNHmG.jpg",
+   "focus": 0.12,
+   "kicker": "Gestão de pessoas",
+   "title": [
+    "O gestor que",
+    "você protege",
+    "!custa caro"
+   ]
+  },
+  {
+   "bg": "dark",
+   "kicker": "Sinal 1",
+   "title": [
+    "O time bom",
+    "[evita] o gestor"
+   ],
+   "body": "Você pode estar perdendo seus [melhores funcionários] por isso. Sinal 1: em vez de procurar o gestor, o time desvia dele."
+  },
+  {
+   "bg": "light",
+   "kicker": "Sinal 2",
+   "title": [
+    "“Deixa comigo”",
+    "e [nada muda]"
+   ],
+   "body": "Toda conversa difícil termina na mesma frase. E o mesmo problema volta na semana seguinte."
+  },
+  {
+   "bg": "dark",
+   "kicker": "Sinal 3",
+   "title": [
+    "Quem entrega mais",
+    "[reclama em silêncio]"
+   ],
+   "body": "O melhor do time raramente faz barulho. Quando você percebe, ele já está de saída."
+  },
+  {
+   "photo": "../../assets/fotos/1OD0C70hghmJuKHzR2TpLLME_KsHUqJPP.jpg",
+   "focus": 0.2,
+   "focus_x": 0.12,
+   "kicker": "O que fazer",
+   "title": [
+    "Conversa em 48h",
+    "!Prazo e decisão"
+   ],
+   "body": "Proteger cargo não é proteger time."
+  },
+  {
+   "bg": "red",
+   "kicker": "Sua vez",
+   "title": [
+    "Qual desses",
+    "sinais você",
+    "[já viu]?"
+   ],
+   "body": "Comenta aqui: 1, 2 ou 3."
+  }
+ ]
+}

@@ -192,7 +192,7 @@ def render_slide(s, idx, total, base_dir):
 
     title = [("!" + plain(t[1:]).upper()) if t.startswith("!") else t.upper() for t in s.get("title", [])]
     if title:
-        size = 168
+        size = 132 if s.get("photo") else 168  # em foto, título menor para não cobrir o rosto
         while size > 60:
             ft = anton(size)
             widest = max((d.textlength(plain(t[1:]), font=ft) + 70) if t.startswith("!")
