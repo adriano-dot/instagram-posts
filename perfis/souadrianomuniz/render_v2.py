@@ -16,14 +16,17 @@ post.json:
  "slides": [ {"t": "<tipo>", ...}, ... ]}
 
 Tipos de slide
-- C_cover  (Template C, capa editorial): label, counter ("01/05"), title [linhas; "!linha" = sobre bloco vermelho vivo],
+- C_cover  (Template C, capa editorial; "photo" opcional na metade de baixo): label, counter ("01/05"), title [linhas; "!linha" = sobre bloco vermelho vivo],
            subtitle, arrow (true = "arrasta →" no canto inferior direito). Alinhado à esquerda, margem 90.
 - C_point  (Template C, slide interno): num ("01", grande em vermelho vivo) OU label (etiqueta vermelha), title (texto;
            quebra automática; aceita lista de linhas), text (apoio), bg (padrão preto).
 - C_close  (Template C, fecho): bg (#A6192E), num (opcional, branco), title, text, align ("center"|"left").
-- A        (foto + frase): photo, focus/focus_x (recorte), grad (0.6–0.8), handle ("@souadrianomuniz" no topo + linha fina),
-           lines: lista; "[palavra]" = itálico sobre bloco vinho; "---" = traço vinho de 90 px. Texto a partir de 25% da altura.
-- B        (frase editorial, fundo preto): lines (CAIXA ALTA serifada, centralizada; "!linha" sobre bloco vinho),
+- A        (foto + frase, o padrão do feed): photo, focus/focus_x, dark (escurece tudo, 0.38), grad (gradiente preto à esquerda, 0.85),
+           zoom (aproxima a foto para empurrar o Adriano para a direita), blur (opcional, foto desfocada como em "Disciplina é aparecer"), handle (true: "@souadrianomuniz" + linha fina no topo),
+           size (fonte serifada, padrão 104, reduz sozinha para caber em text_width=56% da largura), top (0.25),
+           lines: "[palavra]" = itálico semibold sobre bloco vinho; "*palavra*" = itálico; "---" = traço vinho 90 px;
+           linha terminada em "~" = sublinhado vinho.
+- B        (frase editorial; fundo preto ou "photo" escurecida/blur): lines (CAIXA ALTA serifada, centralizada; "!linha" sobre bloco vinho),
            secondary (itálico menor, abaixo de um traço vinho curto).
 - D_photo  (foto crua): photo, focus/focus_x; mode "cover" (recorte 4:5) ou "asis" (só redimensiona, para capa pronta).
            Nenhum elemento por cima.
@@ -133,12 +136,12 @@ def fit_size(d, lines, maker, maxw, start, minimum=40):
     return minimum
 
 
-def load_photo(path, base, focus=0.35, focus_x=0.5, mode="cover"):
+def load_photo(path, base, focus=0.35, focus_x=0.5, mode="cover", zoom=1.0):
     src = Path(path) if Path(path).is_absolute() else Path(base) / path
     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
     if mode == "asis":
         return im.resize((W, H), Image.LANCZOS)
-    sc = max(W / im.width, H / im.height)
+    sc = max(W / im.width, H / im.height) * zoom
     im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
     l = int((im.width - W) * focus_x)
     t = int((im.height - H) * focus)
@@ -154,6 +157,14 @@ def arrow(d, color=WHITE):
 # ---------- Template C ----------
 def c_cover(s, base):
     img = Image.new("RGB", (W, H), hexc(s.get("bg"), BLACK))
+    if s.get("photo"):  # foto na metade de baixo, sumindo no preto (como "ANOTEI 7 LIÇÕES")
+        ph = load_photo(s["photo"], base, s.get("focus", 0.4), s.get("focus_x", 0.5))
+        top = int(H * s.get("photo_from", 0.45))
+        mask = Image.new("L", (W, H))
+        md = ImageDraw.Draw(mask)
+        for y in range(top, H):
+            md.line([(0, y), (W, y)], fill=int(255 * min(1.0, (y - top) / (H * 0.18))))
+        img = Image.composite(darken(ph, 0.15), img, mask)
     d = ImageDraw.Draw(img)
     fl = mont(26, "Bold")
     if s.get("label"):
@@ -172,6 +183,8 @@ def c_cover(s, base):
     sub = wrap(d, s.get("subtitle", ""), mont(38, "Light"), W - 2 * M) if s.get("subtitle") else []
     total = lh * len(title) + (40 + 54 * len(sub) if sub else 0)
     y = max(260, (H - total) // 2 + 40)
+    if s.get("photo"):
+        y = 230
     for t in title:
         if t.startswith("!"):
             txt = t[1:]
@@ -281,56 +294,107 @@ def c_close(s, base):
 
 
 # ---------- Template A ----------
-def rich_line(d, x, y, line, f, fi, col=WHITE, block=WINE):
-    """'Difícil é dar [processo.]' -> trecho entre colchetes em itálico sobre bloco vinho."""
-    for part in re.split(r"(\[[^\]]+\])", line):
+def rich_line(d, x, y, line, f, fi, col=WHITE, block=WINE, fib=None):
+    """Marcação: [palavra] = itálico (semibold) sobre bloco vinho; *palavra* = itálico solto.
+    Linha terminando em "~" ganha sublinhado vinho (como no post "Disciplina é aparecer")."""
+    under = line.endswith("~")
+    line = line.rstrip("~")
+    x0 = x
+    fib = fib or fi
+    for part in re.split(r"(\[[^\]]+\]|\*[^*]+\*)", line):
         if not part:
             continue
         if part.startswith("["):
             t = part[1:-1]
-            bb = d.textbbox((x, y), t, font=fi)
-            d.rectangle([bb[0] - 14, bb[1] - 12, bb[2] + 14, bb[3] + 14], fill=block)
+            bb = d.textbbox((x, y), t, font=fib)
+            d.rectangle([bb[0] - 12, bb[1] - int(f.size * 0.16), bb[2] + 14, bb[3] + int(f.size * 0.14)], fill=block)
+            d.text((x, y), t, font=fib, fill=col)
+            x += d.textlength(t, font=fib)
+        elif part.startswith("*"):
+            t = part[1:-1]
             d.text((x, y), t, font=fi, fill=col)
             x += d.textlength(t, font=fi)
         else:
             d.text((x, y), part, font=f, fill=col)
             x += d.textlength(part, font=f)
+    if under:
+        yy = y + int(f.size * 1.12)
+        d.rectangle([x0, yy, x, yy + 4], fill=block)
+    return x
+
+
+def line_w(d, line, f, fi, fib):
+    w = 0
+    for part in re.split(r"(\[[^\]]+\]|\*[^*]+\*)", line.rstrip("~")):
+        if part.startswith("["):
+            w += d.textlength(part[1:-1], font=fib)
+        elif part.startswith("*"):
+            w += d.textlength(part[1:-1], font=fi)
+        elif part:
+            w += d.textlength(part, font=f)
+    return w
+
+
+def darken(img, k):
+    return Image.blend(img, Image.new("RGB", img.size, BLACK), k)
+
+
+def handle_bar(d, text="@souadrianomuniz"):
+    fh = mont(22, "Medium")
+    d.text((50, 64), text, font=fh, fill=(215, 215, 215))
+    x0 = 50 + d.textlength(text, font=fh) + 22
+    d.line([(x0, 78), (W - 50, 78)], fill=(170, 170, 170), width=1)
 
 
 def template_a(s, base):
-    img = load_photo(s["photo"], base, s.get("focus", 0.3), s.get("focus_x", 0.5))
-    g = s.get("grad", 0.75)
+    """Foto real + frase serifada grande à esquerda (padrão do feed: "O problema não é vender pouco.")."""
+    from PIL import ImageFilter
+    img = load_photo(s["photo"], base, s.get("focus", 0.3), s.get("focus_x", 0.5), zoom=s.get("zoom", 1.0))
+    if s.get("blur"):
+        img = img.filter(ImageFilter.GaussianBlur(s["blur"]))
+    img = darken(img, s.get("dark", 0.38))
+    g = s.get("grad", 0.85)
     ov = Image.new("L", (W, H))
     od = ImageDraw.Draw(ov)
-    half = W * 0.62
-    for x in range(W):  # preto forte à esquerda, some até ~62% da largura
-        a = g * max(0.0, 1 - x / half) ** 0.9
+    reach = W * s.get("grad_reach", 0.68)
+    for x in range(W):
+        a = g * max(0.0, 1 - x / reach) ** 0.8
         od.line([(x, 0), (x, H)], fill=int(255 * a))
     img = Image.composite(Image.new("RGB", (W, H), BLACK), img, ov)
     d = ImageDraw.Draw(img)
-    if s.get("handle", "@souadrianomuniz"):
-        fh = mont(26, "Medium")
-        h = s.get("handle", "@souadrianomuniz")
-        d.text((M, 80), h, font=fh, fill=WHITE)
-        x0 = M + d.textlength(h, font=fh) + 24
-        d.line([(x0, 96), (W - M, 96)], fill=WHITE, width=1)
-    size = s.get("size", 78)
-    f, fi = serif(size), serif_i(size)
-    y = int(H * 0.25)
+    if s.get("handle", True):
+        handle_bar(d)
+    size = s.get("size", 104)
+    maxw = W * s.get("text_width", 0.56)
+    while size > 50:
+        f, fi, fib = serif(size), serif_i(size), serif_i(size, "SemiBold Italic")
+        if max(line_w(d, l, f, fi, fib) for l in s["lines"] if l != "---") <= maxw:
+            break
+        size -= 2
+    x = s.get("x", 60)
+    y = int(H * s.get("top", 0.25))
+    lh = int(size * 1.08)
     for ln in s["lines"]:
         if ln == "---":
-            y += 14
-            d.rectangle([M, y, M + 90, y + 5], fill=WINE)
-            y += 50
+            y += int(size * 0.25)
+            d.rectangle([x, y, x + 90, y + 4], fill=WINE)
+            y += int(size * 0.45)
             continue
-        rich_line(d, M, y, ln, f, fi)
-        y += int(size * 1.3)
+        rich_line(d, x, y, ln, f, fi, fib=fib)
+        y += lh
     return img
 
 
 # ---------- Template B ----------
 def template_b(s, base):
-    img = Image.new("RGB", (W, H), hexc(s.get("bg"), BLACK))
+    from PIL import ImageFilter
+    if s.get("photo"):
+        img = load_photo(s["photo"], base, s.get("focus", 0.4), s.get("focus_x", 0.5))
+        if s.get("blur"):
+            img = img.filter(ImageFilter.GaussianBlur(s["blur"]))
+        img = darken(img, s.get("dark", 0.6))
+    else:
+        img = Image.new("RGB", (W, H), hexc(s.get("bg"), BLACK))
     d = ImageDraw.Draw(img)
     lines = [l.upper() for l in s["lines"]]
     plain = [l[1:] if l.startswith("!") else l for l in lines]
@@ -361,7 +425,7 @@ def template_b(s, base):
 
 # ---------- Template D ----------
 def d_photo(s, base):
-    return load_photo(s["photo"], base, s.get("focus", 0.35), s.get("focus_x", 0.5), s.get("mode", "cover"))
+    return load_photo(s["photo"], base, s.get("focus", 0.35), s.get("focus_x", 0.5), s.get("mode", "cover"), s.get("zoom", 1.0))
 
 
 def d_text(s, base):

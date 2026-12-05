@@ -56,9 +56,13 @@ Política: só como analogia para negócios, sem tomar partido.
 Varie: comentar uma palavra ("Comenta TIME"), salvar, mandar para o sócio, responder uma pergunta.
 Legenda: até 150 palavras (gancho, desenvolvimento, CTA) + hashtags: #adrianomuniz #gestao #vendas + 2 do tema.
 
+## ESTILO DO FEED (prints de 05/12) — ler referencias/ESTILO-FEED.md antes de criar qualquer post
+O padrão visual é o do feed real: foto do Adriano escurecida + frase serifada Playfair (bloco vinho na palavra-chave),
+ou carrossel condensado com foto do evento. Os próximos e-mails da Muse vão seguir essa linha.
+
 ## REGRA DO ADRIANO (05/12, acima de qualquer e-mail): todo post usa foto real dele
 Todo post precisa ter pelo menos uma foto real do Adriano (de preferência na capa). Se a DIREÇÃO VISUAL disser "sem foto",
-mantenha o resto da direção mas coloque uma foto dele que combine com o tema (capa no estilo do Template A, ou um slide D_photo),
+mantenha o resto da direção mas coloque uma foto dele que combine com o tema (capa tipo "A", ou "C_cover" com "photo"),
 e avise no aviso final que fez isso.
 
 ## E-mails da Muse (V2 — vale mais que o resto deste guia, exceto a regra acima)
