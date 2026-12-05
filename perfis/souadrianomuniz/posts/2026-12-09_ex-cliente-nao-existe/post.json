@@ -1,0 +1,50 @@
+{
+ "origem": "Muse V3, thread 1a2489daa463226e",
+ "template": "C",
+ "fotos": [
+  "tbt-v4_IMG-20251014-WA0103.jpg (anexo)"
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "TRABALHO",
+   "counter": "01/05",
+   "title": [
+    "EX-CLIENTE",
+    "NÃO EXISTE.",
+    "!EXISTE CLIENTE PARADO."
+   ],
+   "subtitle": "Antes de colocar mais dinheiro em tráfego, liga para quem já comprou de você.",
+   "photo": "../../assets/fotos/tbt-v4_IMG-20251014-WA0103.jpg",
+   "focus": 0.3,
+   "focus_x": 0.5
+  },
+  {
+   "t": "C_point",
+   "num": "01",
+   "title": "LISTA QUEM SUMIU",
+   "text": "Quem comprou e sumiu há mais de 90 dias. Nome, telefone, última compra."
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "title": "UMA LIGAÇÃO, NÃO UM DISPARO",
+   "text": "Pergunte o que mudou. Ouça antes de oferecer."
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "title": "OFERTA COM MOTIVO",
+   "text": "Oferta de retorno com motivo, não desconto."
+  },
+  {
+   "t": "C_close",
+   "title": "REATIVAR CUSTA MENOS QUE CONQUISTAR.",
+   "text": "Quem já confiou em você uma vez confia mais rápido de novo."
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}

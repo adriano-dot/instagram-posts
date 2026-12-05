@@ -1,0 +1,52 @@
+{
+ "origem": "Muse V3, thread 1a2489dc46d91e4d",
+ "template": "C",
+ "fotos": [
+  "tbt-v4_IMG_20230327_085516_589.jpg (anexo)"
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "CASES",
+   "counter": "01/05",
+   "title": [
+    "3 EMPRESAS",
+    "GIGANTES.",
+    "!3 LIÇÕES QUE CABEM NA SUA EMPRESA."
+   ],
+   "subtitle": "Você não precisa do tamanho deles. Precisa do método deles.",
+   "photo": "../../assets/fotos/tbt-v4_IMG_20230327_085516_589.jpg",
+   "focus": 0.5,
+   "focus_x": 0.6
+  },
+  {
+   "t": "C_point",
+   "label": "NETFLIX",
+   "title": "O CLIENTE NÃO COMPRA O PRODUTO",
+   "text": "Compra a constância."
+  },
+  {
+   "t": "C_point",
+   "label": "COCA-COLA",
+   "title": [
+    "MARCA FORTE VENDE ANTES",
+    "DO VENDEDOR FALAR."
+   ],
+   "text": "Marca forte vende antes do vendedor falar."
+  },
+  {
+   "t": "C_point",
+   "label": "IFOOD",
+   "title": "PROCESSO BOM FAZ O CLIENTE VOLTAR",
+   "text": "Sem você pedir."
+  },
+  {
+   "t": "C_close",
+   "title": "EMPRESA GRANDE NÃO TEM SORTE. TEM MÉTODO."
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}

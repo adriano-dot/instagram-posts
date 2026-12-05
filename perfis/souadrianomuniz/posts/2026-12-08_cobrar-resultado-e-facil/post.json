@@ -1,28 +1,27 @@
 {
- "origem": "Muse V2, thread 1a24891f143091a3",
- "linha": "Gestão de empresas",
+ "origem": "Muse V3, thread 1a2489d9a65acd3e",
  "template": "A",
- "fotos_drive": [
-  "G4 Traction/v2_2995d531-432e-4d67-8717-09d5f6e7b7dd.jpg (1Zp7v-009r4nR8rfoxasG9t9K9OgjmMvO) — Adriano com microfone, de perfil"
- ],
- "size": [
-  1080,
-  1350
+ "fotos": [
+  "Drive G4 Traction v2_2995d531… (1Zp7v-009r4nR8rfoxasG9t9K9OgjmMvO) — Adriano de perfil com microfone, blazer claro"
  ],
  "slides": [
   {
    "t": "A",
    "photo": "../../assets/fotos/1Zp7v-009r4nR8rfoxasG9t9K9OgjmMvO.jpg",
-   "focus": 0.15,
+   "zoom": 1.35,
    "focus_x": 0.0,
+   "focus": 0.15,
    "lines": [
     "Cobrar resultado",
     "é fácil.",
     "---",
     "Difícil é dar",
     "[processo.]"
-   ],
-   "zoom": 1.35
+   ]
   }
+ ],
+ "size": [
+  1080,
+  1350
  ]
 }

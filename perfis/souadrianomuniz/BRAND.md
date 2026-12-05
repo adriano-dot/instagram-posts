@@ -65,7 +65,10 @@ Todo post precisa ter pelo menos uma foto real do Adriano (de preferência na ca
 mantenha o resto da direção mas coloque uma foto dele que combine com o tema (capa tipo "A", ou "C_cover" com "photo"),
 e avise no aviso final que fez isso.
 
-## E-mails da Muse (V2 — vale mais que o resto deste guia, exceto a regra acima)
+## E-mails da Muse (V3 em diante — vale mais que o resto deste guia, exceto a regra acima)
+V3 (05/12): foto real em todos os posts; fontes SOMENTE Playfair Display e Oswald/Anton (o render_v2 já usa só essas);
+Template C com foto = texto na metade de cima, foto inteira na metade de baixo, sem texto por cima, "arrasta →" sobre a foto.
+Se a Muse disser que uma foto "não existe no Drive", procure mesmo assim (ex.: 08/12 — havia foto dele com microfone em G4 Traction).
 Remetente: adriano@v4company.com → adriano@souadrianomuniz.com.br. Assunto "[POST @souadrianomuniz] AAAA-MM-DD - tema".
 Os e-mails "V2 — DIREÇÃO VISUAL COMPLETA" mandam executar EXATAMENTE a DIREÇÃO VISUAL: não inventar cor, fonte, layout ou imagem.
 Nesses posts NÃO use render.py nem a identidade da seção acima (assinatura, faixa lateral, @ no rodapé): use render_v2.py,

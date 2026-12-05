@@ -9,14 +9,14 @@ Este renderizador não acrescenta nada por conta própria (sem assinatura, sem @
 só desenha os elementos que o post.json pedir.
 
 Cores padrão da Muse: preto #0A0A0A, branco #FFFFFF, vermelho vivo #E30613, vermelho-vinho #A6192E, cinza #9CA3AF.
-Fontes: Anton (sans condensada extra-bold), Oswald, Montserrat (sans de apoio), Playfair Display (serifada) em fonts/.
+Fontes (regra V3 da Muse): SOMENTE Playfair Display (serifada) e Oswald/Anton (sans). Oswald e Playfair ficam em fonts/.
 
 post.json:
 {"size": [1080, 1350],          (1080x1080 para 1:1)
  "slides": [ {"t": "<tipo>", ...}, ... ]}
 
 Tipos de slide
-- C_cover  (Template C, capa editorial; "photo" opcional na metade de baixo): label, counter ("01/05"), title [linhas; "!linha" = sobre bloco vermelho vivo],
+- C_cover  (Template C, capa editorial; com "photo": texto na metade de cima, foto inteira na metade de baixo — "split" 0.5): label, counter ("01/05"), title [linhas; "!linha" = sobre bloco vermelho vivo],
            subtitle, arrow (true = "arrasta →" no canto inferior direito). Alinhado à esquerda, margem 90.
 - C_point  (Template C, slide interno): num ("01", grande em vermelho vivo) OU label (etiqueta vermelha), title (texto;
            quebra automática; aceita lista de linhas), text (apoio), bg (padrão preto).
@@ -79,7 +79,9 @@ def anton(s):
 
 
 def mont(s, w="Regular"):
-    return var(MONT, s, w)
+    """Sans de apoio = Oswald (a Muse V3 só permite Playfair Display e Oswald/Anton)."""
+    m = {"Bold": "SemiBold", "Medium": "Regular", "ExtraBold": "Bold", "Black": "Bold"}
+    return var(FD / "Oswald.ttf", s, m.get(w, w))
 
 
 def serif(s, w="Regular"):
@@ -148,43 +150,66 @@ def load_photo(path, base, focus=0.35, focus_x=0.5, mode="cover", zoom=1.0):
     return im.crop((l, t, l + W, t + H))
 
 
+def load_box(path, base, bw, bh, focus=0.4, focus_x=0.5, zoom=1.0):
+    src = Path(path) if Path(path).is_absolute() else Path(base) / path
+    im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    sc = max(bw / im.width, bh / im.height) * zoom
+    im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    l = int((im.width - bw) * focus_x)
+    t = int((im.height - bh) * focus)
+    return im.crop((l, t, l + bw, t + bh))
+
+
 def arrow(d, color=WHITE):
-    f = mont(26, "Regular")
-    t = "arrasta →"
-    d.text((W - M - d.textlength(t, font=f), H - 90), t, font=f, fill=color)
+    """"arrasta →" (a seta é desenhada: Oswald não tem o caractere →)."""
+    f = mont(30, "Light")
+    t = "arrasta"
+    aw = 34
+    x = W - M - aw - 12 - d.textlength(t, font=f)
+    y = H - 92
+    d.text((x, y), t, font=f, fill=color)
+    bb = d.textbbox((x, y), t, font=f)
+    cy = (bb[1] + bb[3]) // 2 + 1
+    x1 = W - M - aw
+    d.line([(x1, cy), (W - M, cy)], fill=color, width=2)
+    d.line([(W - M - 10, cy - 8), (W - M, cy)], fill=color, width=2)
+    d.line([(W - M - 10, cy + 8), (W - M, cy)], fill=color, width=2)
 
 
 # ---------- Template C ----------
 def c_cover(s, base):
+    """Capa editorial. Com "photo": metade de cima preta com o texto, metade de baixo a foto inteira (sem texto por cima)."""
     img = Image.new("RGB", (W, H), hexc(s.get("bg"), BLACK))
-    if s.get("photo"):  # foto na metade de baixo, sumindo no preto (como "ANOTEI 7 LIÇÕES")
-        ph = load_photo(s["photo"], base, s.get("focus", 0.4), s.get("focus_x", 0.5))
-        top = int(H * s.get("photo_from", 0.45))
-        mask = Image.new("L", (W, H))
-        md = ImageDraw.Draw(mask)
-        for y in range(top, H):
-            md.line([(0, y), (W, y)], fill=int(255 * min(1.0, (y - top) / (H * 0.18))))
-        img = Image.composite(darken(ph, 0.15), img, mask)
+    split = int(H * s.get("split", 0.5)) if s.get("photo") else H
+    if s.get("photo"):
+        ph = load_box(s["photo"], base, W, H - split, s.get("focus", 0.4), s.get("focus_x", 0.5), s.get("zoom", 1.0))
+        img.paste(ph, (0, split))
     d = ImageDraw.Draw(img)
-    fl = mont(26, "Bold")
+    fl = mont(28, "SemiBold")
     if s.get("label"):
         x = M
         for ch in s["label"].upper():
-            d.text((x, 90), ch, font=fl, fill=RED)
+            d.text((x, 70), ch, font=fl, fill=RED)
             x += d.textlength(ch, font=fl) + 3
     if s.get("counter"):
-        fc = mont(26, "Medium")
-        d.text((W - M - d.textlength(s["counter"], font=fc), 90), s["counter"], font=fc, fill=GREY)
+        fc = mont(28, "Regular")
+        d.text((W - M - d.textlength(s["counter"], font=fc), 70), s["counter"], font=fc, fill=GREY)
     title = [t.upper() for t in s["title"]]
     plain = [t[1:] if t.startswith("!") else t for t in title]
+    fsub = mont(34, "Light")
+    sub = wrap(d, s.get("subtitle", ""), fsub, W - 2 * M) if s.get("subtitle") else []
+    top, bottom = 150, split - 40
     size = fit_size(d, plain, anton, W - 2 * M + 10, 150)
+    while size > 40:
+        lh = int(size * 1.25)
+        total = lh * len(title) + (24 + 46 * len(sub) if sub else 0)
+        if total <= bottom - top:
+            break
+        size -= 2
     ft = anton(size)
-    lh = int(size * 1.28)
-    sub = wrap(d, s.get("subtitle", ""), mont(38, "Light"), W - 2 * M) if s.get("subtitle") else []
-    total = lh * len(title) + (40 + 54 * len(sub) if sub else 0)
-    y = max(260, (H - total) // 2 + 40)
-    if s.get("photo"):
-        y = 230
+    lh = int(size * 1.25)
+    total = lh * len(title) + (24 + 46 * len(sub) if sub else 0)
+    y = top + (bottom - top - total) // 2 if not s.get("photo") else bottom - total
     for t in title:
         if t.startswith("!"):
             txt = t[1:]
@@ -195,10 +220,10 @@ def c_cover(s, base):
         else:
             d.text((M, y), t, font=ft, fill=WHITE)
         y += lh
-    y += 40
+    y += 24
     for ln in sub:
-        d.text((M, y), ln, font=mont(38, "Light"), fill=WHITE)
-        y += 54
+        d.text((M, y), ln, font=fsub, fill=WHITE)
+        y += 46
     if s.get("arrow", True):
         arrow(d)
     return img
@@ -224,9 +249,9 @@ def c_point(s, base):
     ft = anton(size)
     blocks.append(("title", title, ft, int(size * 1.18) * len(title) + 30))
     if s.get("text"):
-        fx = mont(40, "Regular")
+        fx = mont(46, "Light")
         tx = wrap(d, s["text"], fx, W - 2 * M)
-        blocks.append(("text", tx, fx, 58 * len(tx)))
+        blocks.append(("text", tx, fx, 64 * len(tx)))
     total = sum(b[3] for b in blocks)
     y = max(170, (H - total) // 2)
     numcol = WHITE if s.get("bg") and hexc(s.get("bg"), BLACK) != BLACK else RED
@@ -247,7 +272,7 @@ def c_point(s, base):
             yy = y
             for ln in val:
                 d.text((M, yy), ln, font=f, fill=WHITE)
-                yy += 58
+                yy += 64
         y += h
     if s.get("arrow"):
         arrow(d)
@@ -271,7 +296,7 @@ def c_close(s, base):
     size = fit_size(d, title, anton, W - 2 * M, 104, 60)
     ft = anton(size)
     lh = int(size * 1.18)
-    fx = mont(40, "Regular")
+    fx = mont(46, "Light")
     tx = wrap(d, s.get("text", ""), fx, W - 2 * M) if s.get("text") else []
     fn = anton(200)
     total = (240 if s.get("num") else 0) + lh * len(title) + (40 + 58 * len(tx) if tx else 0)
@@ -340,7 +365,7 @@ def darken(img, k):
 
 
 def handle_bar(d, text="@souadrianomuniz"):
-    fh = mont(22, "Medium")
+    fh = mont(24, "Regular")
     d.text((50, 64), text, font=fh, fill=(215, 215, 215))
     x0 = 50 + d.textlength(text, font=fh) + 22
     d.line([(x0, 78), (W - 50, 78)], fill=(170, 170, 170), width=1)

@@ -1,0 +1,68 @@
+{
+ "origem": "Muse V3, thread 1a2489dccbe876c4",
+ "template": "C",
+ "fotos": [
+  "tbt-brf_IMG_20160514_101824.jpg (anexo)"
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "JORNADA",
+   "counter": "01/08",
+   "title": [
+    "7 LIÇÕES",
+    "DE QUEM ABRIU",
+    "!A CONTA."
+   ],
+   "subtitle": "A última foi a que mais doeu.",
+   "photo": "../../assets/fotos/tbt-brf_IMG_20160514_101824.jpg",
+   "focus": 0.45,
+   "focus_x": 0.5
+  },
+  {
+   "t": "C_point",
+   "num": "01",
+   "title": "COMECE ANTES DE ESTAR PRONTO",
+   "text": "Quem espera o momento certo nunca começa."
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "title": "ERRAR FAZ PARTE",
+   "text": "O erro é o preço de quem executa."
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "title": "O AMBIENTE DECIDE",
+   "text": "Mude de ambiente antes de mudar de meta."
+  },
+  {
+   "t": "C_point",
+   "num": "04",
+   "title": "DISCIPLINA ANTES DA MOTIVAÇÃO",
+   "text": "Motivação começa. Disciplina sustenta."
+  },
+  {
+   "t": "C_point",
+   "num": "05",
+   "title": "TIME CERTO, RÉGUA ALTA",
+   "text": "Gente boa perto de gente boa aumenta a régua."
+  },
+  {
+   "t": "C_point",
+   "num": "06",
+   "title": "RECOMEÇAR NÃO É VOLTAR AO ZERO",
+   "text": "O zero com experiência nunca mais é zero."
+  },
+  {
+   "t": "C_close",
+   "title": "A QUE MAIS DOEU: ESPERAR O RESULTADO APARECER PARA ACREDITAR.",
+   "text": "Acreditar antes é o trabalho."
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}

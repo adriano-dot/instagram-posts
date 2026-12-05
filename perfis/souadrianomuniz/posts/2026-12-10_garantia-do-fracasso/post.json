@@ -1,0 +1,30 @@
+{
+ "origem": "Muse V3, thread 1a2489db8111e276",
+ "template": "A",
+ "fotos": [
+  "ia_ALLI8633.jpg (anexo)"
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/ia_ALLI8633.jpg",
+   "zoom": 1.45,
+   "focus_x": 0.3,
+   "focus": 0.02,
+   "dark": 0.15,
+   "grad": 0.75,
+   "lines": [
+    "A garantia",
+    "do fracasso",
+    "---",
+    "é o conforto da",
+    "[omissão.]"
+   ],
+   "text_width": 0.44
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "origem": "Muse V3, thread 1a2489d9e62654f3",
+ "template": "C",
+ "fotos": [
+  "tbt-v4_IMG-20250918-WA0036.jpg (anexo)"
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "GESTÃO DE EMPRESAS",
+   "counter": "01/05",
+   "title": [
+    "MEU CADERNO",
+    "DE DELEGAÇÃO.",
+    "!O PASSO A PASSO QUE USO HÁ ANOS."
+   ],
+   "subtitle": "Delegar não é largar na mão de ninguém.",
+   "photo": "../../assets/fotos/tbt-v4_IMG-20250918-WA0036.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5
+  },
+  {
+   "t": "C_point",
+   "num": "01",
+   "title": "O QUE É O RESULTADO",
+   "text": "Não a tarefa. Resultado tem dono, prazo e padrão."
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "title": "QUEM É O DONO",
+   "text": "Uma pessoa, não o time. Se é de todo mundo, não é de ninguém."
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "title": "QUANDO ESTÁ PRONTO",
+   "text": "Data e padrão de entrega. Sem isso, não existe cobrança."
+  },
+  {
+   "t": "C_close",
+   "num": "04",
+   "title": "COMO EU ACOMPANHO",
+   "text": "Sem microgerenciar. Acompanhar é rotina, não vigilância."
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}

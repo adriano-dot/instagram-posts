@@ -1,21 +1,50 @@
 {
- "origem": "Muse V2, thread 1a24891dddb3173d",
- "linha": "Gestão de pessoas",
+ "origem": "Muse V3, thread 1a2489d8f447a29c",
  "template": "C",
- "fotos_drive": [],
- "size": [1080, 1350],
+ "fotos": [
+  "tbt-vivo_20191106_122302.jpg (anexo)"
+ ],
  "slides": [
-  {"t": "C_cover", "label": "GESTÃO DE PESSOAS", "counter": "01/05",
-   "title": ["O GESTOR QUE VOCÊ PROTEGE", "ESTÁ CUSTANDO", "!SEUS MELHORES FUNCIONÁRIOS."],
-   "subtitle": "Você pode estar perdendo quem mais entrega — e nem percebeu.", "arrow": true},
-  {"t": "C_point", "num": "01", "title": "O TIME BOM EVITA O GESTOR",
-   "text": "Não o procura. Desvia, cala, espera passar."},
-  {"t": "C_point", "num": "02", "title": "TODA CONVERSA VIRA 'DEIXA COMIGO'",
-   "text": "E nada muda. O problema volta na semana seguinte."},
-  {"t": "C_point", "num": "03", "title": "QUEM ENTREGA MAIS RECLAMA EM SILÊNCIO",
-   "text": "É quem mais entrega que desiste primeiro — em silêncio."},
-  {"t": "C_close", "bg": "#A6192E", "align": "center",
+  {
+   "t": "C_cover",
+   "label": "GESTÃO DE PESSOAS",
+   "counter": "01/05",
+   "title": [
+    "O GESTOR QUE VOCÊ PROTEGE",
+    "ESTÁ CUSTANDO",
+    "!SEUS MELHORES FUNCIONÁRIOS."
+   ],
+   "subtitle": "Você pode estar perdendo quem mais entrega — e nem percebeu.",
+   "photo": "../../assets/fotos/tbt-vivo_20191106_122302.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5
+  },
+  {
+   "t": "C_point",
+   "num": "01",
+   "title": "O TIME BOM EVITA O GESTOR",
+   "text": "Não o procura. Desvia, cala, espera passar."
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "title": "TODA CONVERSA VIRA 'DEIXA COMIGO'",
+   "text": "E nada muda. O problema volta na semana seguinte."
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "title": "QUEM ENTREGA MAIS RECLAMA EM SILÊNCIO",
+   "text": "É quem mais entrega que desiste primeiro — em silêncio."
+  },
+  {
+   "t": "C_close",
    "title": "CONVERSA EM 48H. PRAZO CLARO. UMA DECISÃO.",
-   "text": "Proteger cargo não é proteger time."}
+   "text": "Proteger cargo não é proteger time."
+  }
+ ],
+ "size": [
+  1080,
+  1350
  ]
 }

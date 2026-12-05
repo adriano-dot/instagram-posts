@@ -4,25 +4,25 @@ Desde 05/12 os e-mails são "V2 — DIREÇÃO VISUAL COMPLETA": executar exatame
 Se houver mais de um e-mail para a mesma data, vale o mais recente. E-mails já usados ou substituídos levam o marcador "Muse/Usado".
 Entrega: subpasta "AAAA-MM-DD slug" em "Instagram souadrianomuniz - Posts prontos" no Drive (tarefa diária às 14h51; postagem de referência 18h).
 
-## Série V2 recebida em 05/12/2026 (06 a 24/12)
-| Data | Tema | Template | Thread Gmail (V2) | Status |
+## Série V3 recebida em 05/12/2026 (06 a 24/12) — "FOTO REAL EM TODOS OS POSTS"; V1 e V2 descartadas (Muse/Usado)
+| Data | Tema | Template | Thread Gmail (V3) | Status |
 |---|---|---|---|---|
-| Dom 06/12 | Gestor que custa funcionários | C | 1a24891dddb3173d | DESCARTADO (sem foto) — aguardando novo e-mail |
-| Seg 07/12 | Delegar sem largar na mão | C | 1a24891e5ebc2b0a | |
-| Ter 08/12 | Cobrar resultado é fácil | A (foto com microfone, do Drive) | 1a24891f143091a3 | |
-| Qua 09/12 | Ex-cliente não existe | C | 1a24891f745864ed | |
-| Qui 10/12 | Garantia do fracasso | B (1:1) | 1a248920196db746 | |
-| Sex 11/12 | Netflix, Coca-Cola e iFood | C | 1a24892081d85498 | |
-| Sáb 12/12 | 7 lições de quem abriu a conta | C (8 slides) | 1a248920f2700b63 | |
-| Dom 13/12 | Ser sócio é responsabilidade | A (anexo) | 1a248921d2913770 | |
-| Seg 14/12 | Vender é estar onde o cliente está | ver e-mail | 1a248922b731e57a | |
-| Ter 15/12 | Ninguém vende sozinho | ver e-mail | 1a248922d1ddd814 | |
-| Qua 16/12 | A base em casa | D (anexo, foto com a esposa) | 1a2489239b7a2adc | |
-| Qui 17/12 | Comecei no chão de loja | ver e-mail | 1a2489240e6f1ed6 | |
-| Sex 18/12 | Celebrar a primeira venda | ver e-mail | 1a248924b898e9de | |
-| Sáb 19/12 | Quem não aparece, não aprende | ver e-mail | 1a2489257ac18165 | |
-| Dom 20/12 | Um dia na matriz da V4 | D (capa pronta anexa + frames de vídeo) | 1a248928863c38be | |
-| Seg 21/12 | IA não substitui quem decide | ver e-mail | 1a248929a7e12c8b | |
-| Ter 22/12 | Líder que não forma, não lidera | ver e-mail | 1a248929e0c3990b | |
-| Qua 23/12 | É por ele que eu trabalho | ver e-mail | 1a24892b137ca51c | |
-| Qui 24/12 | Mentalidade é igual a sucesso | ver e-mail | 1a24892c016e5bfb | |
+| Dom 06/12 | Gestor que custa funcionários | C + foto | 1a2489d8f447a29c | entregue 05/12 |
+| Seg 07/12 | Delegar sem largar na mão | C + foto | 1a2489d9e62654f3 | entregue 05/12 |
+| Ter 08/12 | Cobrar resultado é fácil | A (foto do Drive com microfone) | 1a2489d9a65acd3e | entregue 05/12 |
+| Qua 09/12 | Ex-cliente não existe | C + foto | 1a2489daa463226e | entregue 05/12 |
+| Qui 10/12 | Garantia do fracasso | A | 1a2489db8111e276 | entregue 05/12 |
+| Sex 11/12 | Netflix, Coca-Cola e iFood | C + foto | 1a2489dc46d91e4d | entregue 05/12 |
+| Sáb 12/12 | 7 lições de quem abriu a conta | C + foto (8 slides) | 1a2489dccbe876c4 | entregue 05/12 |
+| Dom 13/12 | Ser sócio é responsabilidade | | 1a2489dd9fd410dd | |
+| Seg 14/12 | Vender é estar onde o cliente está | | 1a2489de5be2a09d | |
+| Ter 15/12 | Ninguém vende sozinho | | 1a2489dec531c594 | |
+| Qua 16/12 | A base em casa | | 1a2489df52c1974a | |
+| Qui 17/12 | Comecei no chão de loja | | 1a2489e016382039 | |
+| Sex 18/12 | Celebrar a primeira venda | | 1a2489e0b926f179 | |
+| Sáb 19/12 | Quem não aparece, não aprende | | 1a2489e16fcbd3c7 | |
+| Dom 20/12 | Um dia na matriz da V4 | | 1a2489e2648e3a3c | |
+| Seg 21/12 | IA não substitui quem decide | | 1a2489e32f6c16b0 | |
+| Ter 22/12 | Líder que não forma, não lidera | | 1a2489e3a41f5657 | |
+| Qua 23/12 | É por ele que eu trabalho | | 1a2489e43c7cc448 | |
+| Qui 24/12 | Mentalidade é igual a sucesso | | 1a2489e57f341f63 | |
