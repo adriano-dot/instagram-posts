@@ -56,10 +56,21 @@ Política: só como analogia para negócios, sem tomar partido.
 Varie: comentar uma palavra ("Comenta TIME"), salvar, mandar para o sócio, responder uma pergunta.
 Legenda: até 150 palavras (gancho, desenvolvimento, CTA) + hashtags: #adrianomuniz #gestao #vendas + 2 do tema.
 
-## E-mails da Muse
+## E-mails da Muse (V2 — vale mais que todo o resto deste guia)
 Remetente: adriano@v4company.com → adriano@souadrianomuniz.com.br. Assunto "[POST @souadrianomuniz] AAAA-MM-DD - tema".
-Campos: LINHA, TEMA, GANCHO, FORMATO, CONTEÚDO (Slide 1…N), FOTOS, CONTEXTO DAS FOTOS, CTA, DATA, OBS (OBS costuma trazer a base da legenda).
-Siga o conteúdo da Muse (é a voz do Adriano); você pode enxugar frases para caberem no slide e dividir em 6 a 7 slides.
-Fatos e números que vierem no e-mail podem ser usados (foi ele quem mandou); não acrescente outros.
-Se FOTOS = "anexo" mas não houver anexo, escolha no Drive. Se houver anexo, use-o (download_gmail_attachment).
+Os e-mails "V2 — DIREÇÃO VISUAL COMPLETA" mandam executar EXATAMENTE a DIREÇÃO VISUAL: não inventar cor, fonte, layout ou imagem.
+Nesses posts NÃO use render.py nem a identidade da seção acima (assinatura, faixa lateral, @ no rodapé): use render_v2.py,
+que desenha só o que o post.json pede. Templates:
+- A — foto + frase (foto real à direita, gradiente preto à esquerda, serifada Playfair, palavra-chave itálica em bloco vinho #A6192E, @ no topo).
+- B — frase editorial em fundo preto (serifada caixa alta centralizada, bloco vinho, traço e frase em itálico). Pode ser 1:1.
+- C — carrossel editorial (fundo #0A0A0A, Anton caixa alta à esquerda, etiqueta vermelha #E30613, contador cinza #9CA3AF,
+  bloco vermelho vivo, números grandes vermelhos, fecho em vinho #A6192E, "arrasta →").
+- D — foto crua (sem nada por cima; capa pronta "asis"; frames de vídeo) + fecho em texto serifado.
+Textos: use exatamente as frases da DIREÇÃO VISUAL (CAIXA ALTA quando pedido). Na imagem nunca vai a pergunta do CTA.
+Legenda do post: OBS ("Legenda: ...") + pergunta do CTA + 3 a 4 hashtags (#adrianomuniz + tema). Se OBS não trouxer legenda,
+escreva uma curta a partir do CONTEÚDO, sem inventar fatos.
+Fotos: anexo do e-mail (download_gmail_attachment) > arquivo citado no Drive (procure pelo nome) > foto do Drive que bata
+exatamente com a descrição (ex.: "Adriano com microfone, de perfil" — olhe as candidatas antes). Nunca gere imagem.
+Vídeos (ex.: frames de V4 Campinas): baixe o vídeo do Drive, extraia frames com ffmpeg, olhe e escolha os que batem com a descrição.
+Se não for possível cumprir a direção (foto não encontrada, vídeo grande demais), entregue o que der e diga no aviso o que faltou.
 Depois de entregar, marque a thread com o marcador Gmail "Muse/Usado" (labelId Label_2).
