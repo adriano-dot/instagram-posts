@@ -4,6 +4,12 @@ Todo post novo tem que parecer que saiu desse feed: foto real dele escurecida + 
 (Template A, gabarito "O problema não é vender pouco"), frase em CAIXA ALTA serifada sobre foto escura (B com foto),
 ou carrossel condensado com foto do evento saindo do preto (C_cover com photo + fade). Antes de entregar, compare a
 folha de contato com os prints: se destoar (fonte, peso, margem, cor, posição), ajuste até ficar igual.
+FORMATO: não é sempre imagem única — use carrossel sempre que a Muse mandar carrossel (ou o conteúdo tiver passos/lista).
+Carrossel na linha dos prints, duas famílias (escolha a que combina com o texto):
+  1) Carrossel serifado: capa tipo "A" (foto + frase Playfair, bloco vinho) e slides internos em Playfair sobre a
+     mesma foto bem escurecida/desfocada (tipo "A" com "blur": 18, "dark": 0.6, ou "B" com "photo"), fecho com CTA.
+  2) Carrossel condensado (como "ANOTEI 7 LIÇÕES"): capa "C_cover" com "photo" (foto saindo do preto), etiqueta
+     vermelha e contador, slides internos "C_point" e fecho "C_close".
 Da Muse vêm o TEXTO, a FOTO escolhida e o formato (imagem única/carrossel); se a DIREÇÃO VISUAL dela pedir algo
 que fuja dessa linha (ex.: arte sem foto, fundo claro, outra fonte), vale a linha dos prints e você avisa no aviso final.
 

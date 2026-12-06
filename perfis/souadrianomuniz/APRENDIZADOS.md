@@ -23,3 +23,4 @@
 - 05/12/2026: 08/12 refeito no gabarito exato do feed ('O problema não é vender pouco'), a pedido do Adriano.
 - 06/12/2026: Adriano reprovou todos os posts de 06 a 12/12; movidos para Posts prontos/Reprovados. Aguardar novos comandos da Muse.
 - 06/12/2026: regra do Adriano — próximos posts seguem EXATAMENTE a linha visual dos prints do feed (BRAND.md, regra nº 1). Capa C com foto ganhou fade do preto para a foto.
+- 06/12/2026: Adriano — nem sempre imagem única; carrosséis também, na linha dos prints (serifado com capa A, ou condensado com capa C + foto).
