@@ -372,38 +372,55 @@ def handle_bar(d, text="@souadrianomuniz"):
 
 
 def template_a(s, base):
-    """Foto real + frase serifada grande à esquerda (padrão do feed: "O problema não é vender pouco.")."""
+    """Foto real + frase serifada (cópia do post do feed "O problema não é vender pouco.", 1,1 mil views).
+    Medidas tiradas do post original em 1080x1350: margem 91, @ no topo em y≈80, linhas Playfair ~92 px com
+    entrelinha apertada (0,9), traço vinho 104x4, linha final "[palavra]" sozinha = itálico negrito ~1,3x sobre bloco vinho."""
     from PIL import ImageFilter
     img = load_photo(s["photo"], base, s.get("focus", 0.3), s.get("focus_x", 0.5), zoom=s.get("zoom", 1.0))
     if s.get("blur"):
         img = img.filter(ImageFilter.GaussianBlur(s["blur"]))
-    img = darken(img, s.get("dark", 0.38))
-    g = s.get("grad", 0.85)
+    img = darken(img, s.get("dark", 0.3))
+    g = s.get("grad", 0.78)
     ov = Image.new("L", (W, H))
     od = ImageDraw.Draw(ov)
-    reach = W * s.get("grad_reach", 0.68)
+    reach = W * s.get("grad_reach", 0.75)
     for x in range(W):
-        a = g * max(0.0, 1 - x / reach) ** 0.8
+        a = g * max(0.0, 1 - x / reach) ** 1.2
         od.line([(x, 0), (x, H)], fill=int(255 * a))
     img = Image.composite(Image.new("RGB", (W, H), BLACK), img, ov)
     d = ImageDraw.Draw(img)
     if s.get("handle", True):
-        handle_bar(d)
-    size = s.get("size", 104)
+        fh = var(MONT, 22, "Medium") if s.get("handle_font", "montserrat") == "montserrat" else mont(24, "Regular")
+        h = "@souadrianomuniz"
+        d.text((73, 68), h, font=fh, fill=(200, 200, 200))
+        x0 = 73 + d.textlength(h, font=fh) + 16
+        d.line([(x0, 81), (W, 81)], fill=(190, 190, 190), width=2)
+    size = s.get("size", 92)
+    x = s.get("x", 91)
     maxw = W * s.get("text_width", 0.56)
+    norm = [l for l in s["lines"] if l != "---" and not (l.startswith("[") and l.endswith("]"))]
     while size > 50:
-        f, fi, fib = serif(size), serif_i(size), serif_i(size, "SemiBold Italic")
-        if max(line_w(d, l, f, fi, fib) for l in s["lines"] if l != "---") <= maxw:
+        f, fi, fib = serif(size, s.get("weight", "SemiBold")), serif_i(size, "Medium Italic"), serif_i(size, "Bold Italic")
+        if not norm or max(line_w(d, l, f, fi, fib) for l in norm) <= maxw:
             break
         size -= 2
-    x = s.get("x", 60)
-    y = int(H * s.get("top", 0.25))
-    lh = int(size * 1.08)
+    big = int(size * s.get("big", 1.45))
+    fb = serif_i(big, "Bold Italic")
+    lh = int(size * s.get("leading", 0.9))
+    y = int(H * s.get("top", 0.215))
     for ln in s["lines"]:
         if ln == "---":
-            y += int(size * 0.25)
-            d.rectangle([x, y, x + 90, y + 4], fill=WINE)
-            y += int(size * 0.45)
+            y += int(size * 0.62)
+            d.rectangle([x, y, x + 104, y + 4], fill=WINE)
+            y += int(size * 0.55)
+            continue
+        if ln.startswith("[") and ln.endswith("]") and ln.count("[") == 1:
+            t = ln[1:-1]
+            y += int(size * 0.18)
+            bb = d.textbbox((x, y), t, font=fb)
+            d.rectangle([x - 12, bb[1] - int(big * 0.17), bb[2] + 22, bb[3] + int(big * 0.15)], fill=WINE)
+            d.text((x, y), t, font=fb, fill=WHITE)
+            y += int(big * 1.0)
             continue
         rich_line(d, x, y, ln, f, fi, fib=fib)
         y += lh

@@ -26,3 +26,9 @@ Arquivos: feed-print-1.jpg e feed-print-2.jpg. Siga ESTE padrão; os próximos e
 
 ## Lições de alcance (views dos prints)
 Foto real + frase curta de opinião > carrossel só de texto. O post mais visto é foto pura dele com o troféu da V4.
+
+## Gabarito exato do Template A (print enviado em 05/12: "O problema não é vender pouco." — 1,1 mil views)
+Arquivo: feed-post-o-problema-nao-e-vender-pouco.jpg. O tipo "A" do render_v2.py copia este layout:
+@ em sans pequena cinza no topo (x 73, y ~80) + linha fina até a borda; texto a partir de ~21% da altura, margem 91;
+Playfair SemiBold ~92 px com entrelinha 0,9; traço vinho 104x4 entre as duas frases; última linha "[palavra.]" sozinha
+em Playfair Bold Italic ~1,45x sobre bloco vinho; foto escurecida (~30%) com gradiente preto forte à esquerda.
