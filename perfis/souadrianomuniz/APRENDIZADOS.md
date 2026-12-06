@@ -22,3 +22,4 @@
 - 05/12/2026: CORREÇÃO da Muse — ela escolhe todas as fotos (tabela em MUSE-FOTOS.md); o Claude só executa. Capa de 06/12 refeita com o retrato V4 (parede vermelha, crachá SÓCIO). 07 a 12/12 aprovados como estão. Teste "dono que vende sozinho" não aprovado.
 - 05/12/2026: 08/12 refeito no gabarito exato do feed ('O problema não é vender pouco'), a pedido do Adriano.
 - 06/12/2026: Adriano reprovou todos os posts de 06 a 12/12; movidos para Posts prontos/Reprovados. Aguardar novos comandos da Muse.
+- 06/12/2026: regra do Adriano — próximos posts seguem EXATAMENTE a linha visual dos prints do feed (BRAND.md, regra nº 1). Capa C com foto ganhou fade do preto para a foto.

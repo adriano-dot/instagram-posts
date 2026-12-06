@@ -1,3 +1,12 @@
+# REGRA Nº 1 (Adriano, 06/12/2026): seguir EXATAMENTE a linha visual dos prints do Instagram dele
+Arquivos: referencias/feed-print-1.jpg, feed-print-2.jpg, feed-post-o-problema-nao-e-vender-pouco.jpg e ESTILO-FEED.md.
+Todo post novo tem que parecer que saiu desse feed: foto real dele escurecida + frase em Playfair com bloco vinho
+(Template A, gabarito "O problema não é vender pouco"), frase em CAIXA ALTA serifada sobre foto escura (B com foto),
+ou carrossel condensado com foto do evento saindo do preto (C_cover com photo + fade). Antes de entregar, compare a
+folha de contato com os prints: se destoar (fonte, peso, margem, cor, posição), ajuste até ficar igual.
+Da Muse vêm o TEXTO, a FOTO escolhida e o formato (imagem única/carrossel); se a DIREÇÃO VISUAL dela pedir algo
+que fuja dessa linha (ex.: arte sem foto, fundo claro, outra fonte), vale a linha dos prints e você avisa no aviso final.
+
 # Adriano Muniz — guia para os posts diários (@souadrianomuniz)
 
 Fontes: artes do próprio perfil no Drive (capas, postagens estáticas e destaques de out/2026) e o acervo de fotos.

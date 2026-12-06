@@ -183,7 +183,12 @@ def c_cover(s, base):
     split = int(H * s.get("split", 0.5)) if s.get("photo") else H
     if s.get("photo"):
         ph = load_box(s["photo"], base, W, H - split, s.get("focus", 0.4), s.get("focus_x", 0.5), s.get("zoom", 1.0))
-        img.paste(ph, (0, split))
+        fade = int(s.get("fade", 160))  # foto "sai" do preto, como na capa "ANOTEI 7 LIÇÕES" do feed
+        mask = Image.new("L", ph.size, 255)
+        md = ImageDraw.Draw(mask)
+        for yy in range(min(fade, ph.height)):
+            md.line([(0, yy), (W, yy)], fill=int(255 * yy / fade))
+        img.paste(ph, (0, split), mask)
     d = ImageDraw.Draw(img)
     fl = mont(28, "SemiBold")
     if s.get("label"):
