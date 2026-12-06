@@ -1,0 +1,55 @@
+{
+ "origem": "Muse TESTE do novo fluxo, thread 1a24c1a614c00029",
+ "template": "C",
+ "fotos": [
+  "IMG_20230327_085516_589.jpg (1XHRvmzZyv6ht-NQW1LjhRPJdyGlTIYLR) — anexo"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "handle_top": "@souadrianomuniz",
+   "counter": "01/05",
+   "title": [
+    "DOMINGO",
+    "DECIDE",
+    "!A SEMANA."
+   ],
+   "photo": "../../assets/fotos/tbt-v4_IMG_20230327_085516_589.jpg",
+   "focus": 0.4,
+   "focus_x": 0.6,
+   "arrow": true
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "counter": "02/05",
+   "title": "QUEM COMEÇA A SEGUNDA NO IMPROVISO",
+   "text": "passa a semana inteira reagindo."
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "counter": "03/05",
+   "title": "EU OLHO OS NÚMEROS, AS PRIORIDADES E O QUE NÃO PODE TRAVAR."
+  },
+  {
+   "t": "C_point",
+   "num": "04",
+   "counter": "04/05",
+   "title": [
+    "GESTÃO NÃO É CORRER MAIS.",
+    "É DECIDIR ANTES."
+   ]
+  },
+  {
+   "t": "C_close",
+   "counter": "05/05",
+   "align": "left",
+   "title": "A SEMANA NÃO COMEÇA NA SEGUNDA. COMEÇA NA DECISÃO."
+  }
+ ]
+}

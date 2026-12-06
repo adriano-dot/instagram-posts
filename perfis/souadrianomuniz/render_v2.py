@@ -191,6 +191,8 @@ def c_cover(s, base):
         img.paste(ph, (0, split), mask)
     d = ImageDraw.Draw(img)
     fl = mont(28, "SemiBold")
+    if s.get("handle_top"):  # "@souadrianomuniz" no topo esquerdo, Oswald pequeno branco
+        d.text((M, 68), s["handle_top"], font=mont(28, "Regular"), fill=WHITE)
     if s.get("label"):
         x = M
         for ch in s["label"].upper():
@@ -237,6 +239,9 @@ def c_cover(s, base):
 def c_point(s, base):
     img = Image.new("RGB", (W, H), hexc(s.get("bg"), BLACK))
     d = ImageDraw.Draw(img)
+    if s.get("counter"):
+        fc = mont(28, "Regular")
+        d.text((W - M - d.textlength(s["counter"], font=fc), 70), s["counter"], font=fc, fill=GREY)
     blocks = []
     if s.get("num"):
         fn = anton(230)
@@ -290,6 +295,9 @@ def c_close(s, base):
     align = s.get("align", "center")
     img = Image.new("RGB", (W, H), hexc(s["bg"], WINE))
     d = ImageDraw.Draw(img)
+    if s.get("counter"):
+        fc = mont(28, "Regular")
+        d.text((W - M - d.textlength(s["counter"], font=fc), 70), s["counter"], font=fc, fill=WHITE)
     ft0 = anton(100)
     if isinstance(s["title"], list):
         title = s["title"]
