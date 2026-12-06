@@ -1,8 +1,8 @@
 {
- "origem": "Muse V3, thread 1a2489d8f447a29c",
+ "origem": "Muse V3, thread 1a2489d8f447a29c + CORREÇÃO 1a248b03fe0da34c (capa com retrato V4)",
  "template": "C",
  "fotos": [
-  "tbt-vivo_20191106_122302.jpg (anexo)"
+  "IMG_20230327_085516_589.jpg (1XHRvmzZyv6ht-NQW1LjhRPJdyGlTIYLR) — escolhida pela Muse na correção"
  ],
  "slides": [
   {
@@ -15,9 +15,9 @@
     "!SEUS MELHORES FUNCIONÁRIOS."
    ],
    "subtitle": "Você pode estar perdendo quem mais entrega — e nem percebeu.",
-   "photo": "../../assets/fotos/tbt-vivo_20191106_122302.jpg",
-   "focus": 0.35,
-   "focus_x": 0.5
+   "photo": "../../assets/fotos/tbt-v4_IMG_20230327_085516_589.jpg",
+   "focus": 0.4,
+   "focus_x": 0.6
   },
   {
    "t": "C_point",

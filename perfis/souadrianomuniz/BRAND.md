@@ -60,10 +60,10 @@ Legenda: até 150 palavras (gancho, desenvolvimento, CTA) + hashtags: #adrianomu
 O padrão visual é o do feed real: foto do Adriano escurecida + frase serifada Playfair (bloco vinho na palavra-chave),
 ou carrossel condensado com foto do evento. Os próximos e-mails da Muse vão seguir essa linha.
 
-## REGRA DO ADRIANO (05/12, acima de qualquer e-mail): todo post usa foto real dele
-Todo post precisa ter pelo menos uma foto real do Adriano (de preferência na capa). Se a DIREÇÃO VISUAL disser "sem foto",
-mantenha o resto da direção mas coloque uma foto dele que combine com o tema (capa tipo "A", ou "C_cover" com "photo"),
-e avise no aviso final que fez isso.
+## FOTOS: QUEM ESCOLHE É A MUSE (correção mandatória de 05/12) — ver MUSE-FOTOS.md
+Todo post tem foto real do Adriano, mas a foto é sempre a que a Muse indicar (anexo do e-mail ou id do Drive em MUSE-FOTOS.md).
+O Claude nunca escolhe, troca, gera ou improvisa foto. Se a foto não abrir ou não servir: refaça com a mesma foto ou pare e avise.
+As seções antigas deste guia que falam em "escolher a foto pelo tema" NÃO valem mais.
 
 ## E-mails da Muse (V3 em diante — vale mais que o resto deste guia, exceto a regra acima)
 V3 (05/12): foto real em todos os posts; fontes SOMENTE Playfair Display e Oswald/Anton (o render_v2 já usa só essas);

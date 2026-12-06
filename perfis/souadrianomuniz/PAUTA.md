@@ -7,7 +7,7 @@ Entrega: subpasta "AAAA-MM-DD slug" em "Instagram souadrianomuniz - Posts pronto
 ## Série V3 recebida em 05/12/2026 (06 a 24/12) — "FOTO REAL EM TODOS OS POSTS"; V1 e V2 descartadas (Muse/Usado)
 | Data | Tema | Template | Thread Gmail (V3) | Status |
 |---|---|---|---|---|
-| Dom 06/12 | Gestor que custa funcionários | C + foto | 1a2489d8f447a29c | entregue 05/12 |
+| Dom 06/12 | Gestor que custa funcionários | C + foto | 1a2489d8f447a29c | entregue 05/12 (capa refeita com retrato V4 na correção) |
 | Seg 07/12 | Delegar sem largar na mão | C + foto | 1a2489d9e62654f3 | entregue 05/12 |
 | Ter 08/12 | Cobrar resultado é fácil | A (foto do Drive com microfone) | 1a2489d9a65acd3e | entregue 05/12 |
 | Qua 09/12 | Ex-cliente não existe | C + foto | 1a2489daa463226e | entregue 05/12 |
