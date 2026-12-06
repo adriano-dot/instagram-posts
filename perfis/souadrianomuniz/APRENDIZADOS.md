@@ -24,3 +24,4 @@
 - 06/12/2026: Adriano reprovou todos os posts de 06 a 12/12; movidos para Posts prontos/Reprovados. Aguardar novos comandos da Muse.
 - 06/12/2026: regra do Adriano — próximos posts seguem EXATAMENTE a linha visual dos prints do feed (BRAND.md, regra nº 1). Capa C com foto ganhou fade do preto para a foto.
 - 06/12/2026: Adriano — nem sempre imagem única; carrosséis também, na linha dos prints (serifado com capa A, ou condensado com capa C + foto).
+- 2026-12-06: rotina 12h10 — nenhum post executado. Chegou e-mail [CANCELADO] da Muse: lote 06–24/12 inteiro cancelado; registrado em PAUTA.md, threads antigas 13–24/12 marcadas Muse/Usado. Primeiro conteúdo novo previsto: 07/12.

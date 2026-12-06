@@ -4,6 +4,13 @@ Desde 05/12 os e-mails são "V2 — DIREÇÃO VISUAL COMPLETA": executar exatame
 Se houver mais de um e-mail para a mesma data, vale o mais recente. E-mails já usados ou substituídos levam o marcador "Muse/Usado".
 Entrega: subpasta "AAAA-MM-DD slug" em "Instagram souadrianomuniz - Posts prontos" no Drive (tarefa diária às 14h51; postagem de referência 18h).
 
+## ⚠️ CANCELAMENTO 06/12/2026 (e-mail "[CANCELADO @souadrianomuniz]", thread 1a2499ce10724b1c)
+TODO o primeiro lote (06 a 24/12, V1/V2/V3), a correção "Escolha das fotos" e o TESTE "dono que vende sozinho" estão CANCELADOS:
+não executar nem postar nada deles (threads marcadas Muse/Usado). A partir de agora chega UM conteúdo novo por dia, ~12h,
+com a data do dia no assunto; só esses são executados, na data do assunto. O primeiro é o de 07/12/2026 (enviado 07/12 12h).
+Foto sempre indicada pela Muse (anexo + id do Drive). Fontes só Playfair Display (imagem única) e Oswald/Anton (carrossel).
+Todo post com foto real do Adriano; nunca arte só com texto; nunca gerar imagem.
+
 ## Série V3 recebida em 05/12/2026 (06 a 24/12) — "FOTO REAL EM TODOS OS POSTS"; V1 e V2 descartadas (Muse/Usado)
 | Data | Tema | Template | Thread Gmail (V3) | Status |
 |---|---|---|---|---|
@@ -14,18 +21,18 @@ Entrega: subpasta "AAAA-MM-DD slug" em "Instagram souadrianomuniz - Posts pronto
 | Qui 10/12 | Garantia do fracasso | A | 1a2489db8111e276 | REPROVADO pelo Adriano em 06/12 (pasta Reprovados no Drive) — aguardar novo comando da Muse |
 | Sex 11/12 | Netflix, Coca-Cola e iFood | C + foto | 1a2489dc46d91e4d | REPROVADO pelo Adriano em 06/12 (pasta Reprovados no Drive) — aguardar novo comando da Muse |
 | Sáb 12/12 | 7 lições de quem abriu a conta | C + foto (8 slides) | 1a2489dccbe876c4 | REPROVADO pelo Adriano em 06/12 (pasta Reprovados no Drive) — aguardar novo comando da Muse |
-| Dom 13/12 | Ser sócio é responsabilidade | | 1a2489dd9fd410dd | |
-| Seg 14/12 | Vender é estar onde o cliente está | | 1a2489de5be2a09d | |
-| Ter 15/12 | Ninguém vende sozinho | | 1a2489dec531c594 | |
-| Qua 16/12 | A base em casa | | 1a2489df52c1974a | |
-| Qui 17/12 | Comecei no chão de loja | | 1a2489e016382039 | |
-| Sex 18/12 | Celebrar a primeira venda | | 1a2489e0b926f179 | |
-| Sáb 19/12 | Quem não aparece, não aprende | | 1a2489e16fcbd3c7 | |
-| Dom 20/12 | Um dia na matriz da V4 | | 1a2489e2648e3a3c | |
-| Seg 21/12 | IA não substitui quem decide | | 1a2489e32f6c16b0 | |
-| Ter 22/12 | Líder que não forma, não lidera | | 1a2489e3a41f5657 | |
-| Qua 23/12 | É por ele que eu trabalho | | 1a2489e43c7cc448 | |
-| Qui 24/12 | Mentalidade é igual a sucesso | | 1a2489e57f341f63 | |
+| Dom 13/12 | Ser sócio é responsabilidade | | 1a2489dd9fd410dd | CANCELADO (e-mail Muse 06/12) — não executar |
+| Seg 14/12 | Vender é estar onde o cliente está | | 1a2489de5be2a09d | CANCELADO (e-mail Muse 06/12) — não executar |
+| Ter 15/12 | Ninguém vende sozinho | | 1a2489dec531c594 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Qua 16/12 | A base em casa | | 1a2489df52c1974a | CANCELADO (e-mail Muse 06/12) — não executar |
+| Qui 17/12 | Comecei no chão de loja | | 1a2489e016382039 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Sex 18/12 | Celebrar a primeira venda | | 1a2489e0b926f179 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Sáb 19/12 | Quem não aparece, não aprende | | 1a2489e16fcbd3c7 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Dom 20/12 | Um dia na matriz da V4 | | 1a2489e2648e3a3c | CANCELADO (e-mail Muse 06/12) — não executar |
+| Seg 21/12 | IA não substitui quem decide | | 1a2489e32f6c16b0 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Ter 22/12 | Líder que não forma, não lidera | | 1a2489e3a41f5657 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Qua 23/12 | É por ele que eu trabalho | | 1a2489e43c7cc448 | CANCELADO (e-mail Muse 06/12) — não executar |
+| Qui 24/12 | Mentalidade é igual a sucesso | | 1a2489e57f341f63 | CANCELADO (e-mail Muse 06/12) — não executar |
 
 Em 06/12 (madrugada) o Adriano reprovou TODOS os posts entregues (06 a 12/12) e as pastas descartadas: foram movidos para
 "Posts prontos/Reprovados" (id 1Wy5q_90WKqEiOOJKmUzddKMD7LCIHYHf). Não reaproveitar nada deles; só gerar de novo
