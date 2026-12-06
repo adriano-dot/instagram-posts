@@ -20,3 +20,4 @@
 - 05/12/2026: o Adriano reprovou o post V2 de 06/12 porque não tinha foto dele ("Vc não usou imagens minhas"). Regra nova no BRAND.md: todo post tem foto real dele. Ele vai ajustar a Muse e reenviar os e-mails.
 - 05/12/2026: Muse mandou a V3 (foto real em todos os posts, só Playfair e Oswald/Anton). Posts 06 a 12/12 gerados e entregues no Drive de uma vez. render_v2 passou a usar Oswald no lugar de Montserrat, capa C com foto na metade de baixo, seta "arrasta" desenhada. 08/12: a Muse dizia não haver foto com microfone; usada a do G4 Traction (v2_2995d531, de perfil, blazer claro).
 - 05/12/2026: CORREÇÃO da Muse — ela escolhe todas as fotos (tabela em MUSE-FOTOS.md); o Claude só executa. Capa de 06/12 refeita com o retrato V4 (parede vermelha, crachá SÓCIO). 07 a 12/12 aprovados como estão. Teste "dono que vende sozinho" não aprovado.
+- 05/12/2026: 08/12 refeito no gabarito exato do feed ('O problema não é vender pouco'), a pedido do Adriano.
