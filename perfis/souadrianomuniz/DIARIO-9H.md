@@ -45,3 +45,4 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 - Aviso ao Adriano (notificação): tema, formato, foto usada, link da pasta e a legenda pronta para copiar.
 
 ## Registro (uma linha por dia: data | formato | linha | tema | foto (id) | última execução em UTC)
+2026-12-07 | carrossel 6 slides | Rotina/gestão da semana (segunda) | Agenda cheia não é direção | 1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y (acervo G4 Traction; pasta 9h vazia) | 2026-12-07T11:49Z

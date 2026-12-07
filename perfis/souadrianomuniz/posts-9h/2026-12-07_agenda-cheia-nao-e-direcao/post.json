@@ -1,0 +1,129 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-07",
+ "formato": "carrossel (6 slides)",
+ "linha": "Rotina / gestão da semana (segunda = direção da semana)",
+ "tema": "Agenda cheia não é direção",
+ "fotos": [
+  "G4 Traction v2_94c5fee6… (1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y) — Adriano de perfil, camisa branca, mãos juntas, pensativo (acervo FOTOS.md; pasta do 9h vazia)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y.jpg",
+   "handle": true,
+   "zoom": 1.9,
+   "focus_x": 0.0,
+   "focus": 0.3,
+   "text_width": 0.56,
+   "lines": [
+    "Agenda cheia",
+    "não é direção.",
+    "---",
+    "Direção é",
+    "saber o que",
+    "[importa.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y.jpg",
+   "handle": true,
+   "zoom": 1.8,
+   "focus_x": 0.0,
+   "focus": 0.3,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Antes de abrir",
+    "o e-mail hoje,",
+    "responda:",
+    "---",
+    "*o que precisa estar*",
+    "*pronto até sexta?*"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y.jpg",
+   "handle": true,
+   "zoom": 1.8,
+   "focus_x": 0.0,
+   "focus": 0.3,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Escolha [três]",
+    "prioridades.",
+    "Não dez.",
+    "*Três.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y.jpg",
+   "handle": true,
+   "zoom": 1.8,
+   "focus_x": 0.0,
+   "focus": 0.3,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "O resto da agenda",
+    "*trabalha* para",
+    "essas três.",
+    "---",
+    "Ou espera."
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y.jpg",
+   "handle": true,
+   "zoom": 1.8,
+   "focus_x": 0.0,
+   "focus": 0.3,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Diga um [não]",
+    "antes de quarta.",
+    "---",
+    "Proteger o foco",
+    "também é *gestão.*"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y.jpg",
+   "handle": true,
+   "zoom": 1.8,
+   "focus_x": 0.0,
+   "focus": 0.3,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Na sexta, não conte",
+    "o quanto correu.",
+    "---",
+    "Conte o que",
+    "ficou",
+    "[pronto.]"
+   ]
+  }
+ ]
+}
