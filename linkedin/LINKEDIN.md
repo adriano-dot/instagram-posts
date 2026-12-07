@@ -28,12 +28,13 @@ Leitura mais longa e reflexiva que no Instagram. Linguagem de negócio, não de 
 
 ## Tom e regras
 - Voz da empresa, em primeira pessoa do plural ("vemos", "na Sales Elevator"), firme e analítica.
-- Sem "comente a palavra" (isso é do Instagram). CTA do LinkedIn: pergunta para debate no fim, e o link do Diagnóstico Estratégico (https://saleselevator.com.br) no PRIMEIRO COMENTÁRIO (metadata.linkedin.firstComment), não no texto.
+- Sem "comente a palavra" (isso é do Instagram). CTA do LinkedIn: pergunta para debate no fim. Link do Diagnóstico Estratégico (saleselevator.com.br) só em 1 dos 3 posts da semana, numa linha curta antes das hashtags.
+- NÃO usar primeiro comentário (metadata.linkedin.firstComment): o plano gratuito do Buffer recusa.
 - 3 a 5 hashtags no fim: #vendasB2B #gestaocomercial #liderança #saleselevator + 1 do tema.
 - Nada de números, cases ou clientes inventados. Só os oficiais: +320 empresas, +R$47 milhões gerados, 1.800+ vendedores capacitados.
 - A página tem alcance orgânico baixo; recomenda-se que Geovane e o time repostem/comentem nas primeiras horas.
 
 ## Técnico
-- Pasta: linkedin/posts/AAAA-MM-DD_slug/ com post.txt (texto), primeiro_comentario.txt e, se houver, slides.json + PNGs + documento.pdf.
+- Pasta: linkedin/posts/AAAA-MM-DD_slug/ com post.txt (texto) e, se houver, slides.json + PNGs + documento.pdf.
 - Documento: PNGs do render.py juntados num PDF (Pillow, save_all). No Buffer: assets [{"document": {"url": <pdf raw com SHA>, "title": <título>, "thumbnailUrl": <01.png raw com SHA>}}].
 - Canal Buffer LinkedIn: 69d1d5e4031bfa423ccee02f (organização 69d1d4c5ad39170ebb426745).
