@@ -1,0 +1,47 @@
+# Post do dia das 9h — @souadrianomuniz (pedido do Adriano em 06/12/2026)
+Automação separada do fluxo da Muse. Todo dia às 9h o Adriano recebe UM post completo (artes + legenda) para ele mesmo postar.
+Objetivo: ABRIR O DIA — energia, direção e reflexão curta para quem acorda empreendendo/gerindo. Nada é publicado por você.
+
+## Fotos — quem escolhe aqui é você (Claude), a partir da pasta do Adriano
+Pasta raiz: "Instagram souadrianomuniz - Fotos para o post das 9h" (id 1InGRllOICZRWIbX4kzpZp5A70R85i1RI), com subpastas:
+| Subpasta | id | Linhas que combinam |
+|---|---|---|
+| Rotina | 1llzJw6ujl0ltfMoBEgoxAW8_7KDm-TYa | rotina, produtividade, disciplina, começo de dia |
+| Trabalho | 17ncdTlXrZ99HNMywESV-dkOJfD2JrAiF | gestão, vendas, liderança, time |
+| Pessoal | 1drWUJSiHzA7pUyyqM0eYXks3v6Q1-ylu | mentalidade, propósito, reflexão |
+| Família | 1qYD0vXUuQeoCO9WMySabqzabf2YPhjnF | família, propósito, equilíbrio |
+| Saúde e bem-estar | 1cMNFithJoBQYQJE-iExzAG-EQk59yzaL | treino, energia, saúde mental, sono |
+| Eventos e palestras | 12J4JWt1MraZ6n6-ArSZ7ZeZhi-MSrbUh | aprendizado, autoridade, networking |
+| Trajetória (TBT) | 1rmPSlZbjY9zoyBzeor0uKIoFBnjbqV5X | jornada, começo, virada |
+| Outros | 1arwU8F2lnNO6Z658uQIWq_58c23Dp6Wa | livre |
+O Adriano pode criar novas subpastas: liste tudo que estiver dentro da pasta raiz (search_files com `'1InGRllOICZRWIbX4kzpZp5A70R85i1RI' in ancestors`).
+
+Regra de escolha, todo dia:
+1. Veja primeiro se há FOTOS NOVAS (createdTime/modifiedTime depois da última execução, ver "Registro" abaixo). Foto nova tem prioridade.
+2. Sem foto nova, use fotos da pasta que ainda não foram usadas nos últimos 30 dias (veja "fotos" nos post.json de posts-9h/).
+3. Se a pasta estiver vazia, use o acervo já mapeado em FOTOS.md (fotos de evento e retratos do Adriano), sem repetir dos últimos 30 dias.
+4. BAIXE E OLHE as candidatas antes de escolher: a foto tem que combinar com o tema (cenário, expressão, momento). O nome da subpasta define a linha do dia.
+5. Foto de criança/família: rosto da criança só se a foto estiver na pasta Família; nunca nome, escola ou endereço. Nunca usar fotos de clientes (FLASHCAR, EDUARDO, Bench) nem de Documentos. Nunca gerar imagem com IA.
+
+## Conteúdo
+- Tema de abertura do dia, ligado à foto escolhida e a uma das linhas: Rotina, Família, Saúde/corpo/mente, Trabalho, Técnica, Gestão de empresas, Cultura da empresa, Gestão de pessoas.
+- Alterne a linha (não repetir a mesma dois dias seguidos) e alterne o formato: imagem única e carrossel (no mínimo 2 carrosséis por semana). Segunda-feira de preferência carrossel com direção da semana; sexta/sábado/domingo mais pessoal.
+- Frases curtas, primeira pessoa, firmes e humanas. Nada de clichê vazio de "bom dia"; abra o dia com uma ideia útil.
+- Não invente números, clientes, cases ou fatos da vida do Adriano. Nada de política partidária.
+- Não repita tema dos últimos 30 dias (veja posts-9h/).
+
+## Visual — REGRA Nº 1 do BRAND.md (linha exata dos prints do feed)
+- Imagem única: tipo "A" do render_v2.py (gabarito "O problema não é vender pouco": foto escurecida, Adriano à direita, Playfair à esquerda, traço vinho, última palavra em bloco vinho).
+- Carrossel (5 a 7 slides): capa "A" + slides internos serifados sobre a mesma foto escura/desfocada (tipo "A" com blur/dark ou "B" com photo), OU capa "C_cover" com photo (foto saindo do preto) + "C_point" + "C_close". Último slide com a ideia final; a pergunta vai na legenda.
+- 1080x1350. Só Playfair Display e Oswald/Anton. Preto, branco, vinho #A6192E (vermelho vivo #E30613 só no carrossel condensado).
+- Confira a folha de contato lado a lado com referencias/*.jpg antes de entregar.
+
+## Legenda
+Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomuniz e 2 a 3 hashtags do tema. Até 120 palavras.
+
+## Entrega
+- Pasta: "Instagram souadrianomuniz - Post do dia 9h (prontos)" (id 1vgKFfg3tGMDH3eJN6E91rVPBWOjlAjYJ) → subpasta "AAAA-MM-DD slug" com 01.png… e legenda.txt.
+- Repositório: perfis/souadrianomuniz/posts-9h/AAAA-MM-DD_slug/post.json (+ legenda.txt). PNGs e fotos não vão para o Git.
+- Aviso ao Adriano (notificação): tema, formato, foto usada, link da pasta e a legenda pronta para copiar.
+
+## Registro (uma linha por dia: data | formato | linha | tema | foto (id) | última execução em UTC)
