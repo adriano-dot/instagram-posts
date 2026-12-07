@@ -11,15 +11,19 @@ Leitura mais longa e reflexiva que no Instagram. Linguagem de negócio, não de 
 3 posts por semana: terça, quarta e quinta, às 12h17.
 (Histórico da página: dias úteis e meio do dia rendem mais; fim de semana e noite rendem quase nada.)
 
-## Formatos (alternar na semana)
-1. TEXTO PURO (storytelling/opinião) — o formato com melhor engajamento da página. 900 a 1.600 caracteres.
+## Formatos (alternar na semana) — TODO post leva imagem
+Regra do Adriano: nenhum post sai só com texto. Sempre texto + visual (imagem, várias imagens ou documento PDF).
+1. TEXTO LONGO + IMAGEM DE CAPA (storytelling/opinião). 900 a 1.600 caracteres, com uma imagem (foto + frase-gancho, "style": "condensed").
    Gancho forte nas 2 primeiras linhas (aparecem antes do "ver mais"), parágrafos de 1 a 2 linhas, uma ideia central.
    Analogias com o que está em pauta (futebol, economia, fim de ano, IA) funcionaram melhor que tudo no histórico.
 2. DOCUMENTO PDF (carrossel do LinkedIn) — frameworks, checklists, passo a passo do Método ACP. 6 a 9 páginas, render.py, capa com foto.
    Texto do post curto (400–800 caracteres) chamando para o documento.
-3. TEXTO + 1 IMAGEM — opinião/posicionamento com uma imagem de apoio (foto + frase curta), para variar o feed.
+3. TEXTO + 2 A 4 IMAGENS — comparação, perfis, antes x depois (cada imagem é um slide do render.py; no Buffer, várias assets de imagem). Na página, posts com várias imagens tiveram mais alcance que imagem única.
 
 ## Pilares (diferentes do Instagram)
+- Perfis de vendedor: hunter x farmer, SDR x closer, o vendedor "bonzinho", o que só fecha com desconto, o que não registra no CRM; como identificar, contratar, desenvolver e gerir cada perfil
+- Cultura de empresa e cultura comercial: rituais, reconhecimento, feedback, cultura de dados, onboarding, como a cultura aparece (ou não) nos números
+- Gestão: papel do gestor comercial, reunião 1:1, gestão à vista, delegação, indicadores que o diretor deve olhar
 - Planejamento e previsibilidade (metas, forecast, orçamento comercial, ciclo de vendas B2B)
 - Liderança e gestão de time comercial (rituais, contratação, OTE/remuneração, coaching)
 - Método ACP e bastidores de como a Sales Elevator estrutura operações (sem citar clientes)
