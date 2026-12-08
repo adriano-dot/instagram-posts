@@ -46,3 +46,4 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 
 ## Registro (uma linha por dia: data | formato | linha | tema | foto (id) | última execução em UTC)
 2026-12-07 | carrossel 6 slides | Rotina/gestão da semana (segunda) | Agenda cheia não é direção | 1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y (acervo G4 Traction; pasta 9h vazia) | 2026-12-07T11:49Z
+2026-12-08 | imagem única | Trabalho/aprendizado (Eventos e palestras) | Anotação não muda empresa | 1grBPXmHF8ETeA6WplfJ0u79gWO20L8zx (pasta 9h > Eventos e palestras > Acelerador Summit, foto nova; nenhuma das 7 fotos novas mostra o Adriano) | 2026-12-08T11:49Z

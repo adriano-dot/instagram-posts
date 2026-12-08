@@ -1,0 +1,37 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-08",
+ "formato": "imagem única",
+ "linha": "Trabalho / aprendizado (Eventos e palestras)",
+ "tema": "Anotação não muda empresa. O que muda é o que você aplica.",
+ "fotos": [
+  "20261207_100831.jpg (1grBPXmHF8ETeA6WplfJ0u79gWO20L8zx) — plateia e palco do Acelerador Summit vistos da mesa (pasta 9h > Eventos e palestras > Acelerador Summit, foto nova de 07/12)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1grBPXmHF8ETeA6WplfJ0u79gWO20L8zx.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.4,
+   "dark": 0.55,
+   "grad": 0.82,
+   "grad_reach": 0.85,
+   "text_width": 0.52,
+   "lines": [
+    "Anotação não",
+    "muda empresa.",
+    "---",
+    "O que muda",
+    "é o que você",
+    "[aplica.]"
+   ],
+   "blur": 3
+  }
+ ]
+}
