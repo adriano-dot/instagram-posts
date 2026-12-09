@@ -1,0 +1,32 @@
+{
+ "origem": "Pedido do Adriano em 08/12 (foto principal do Acelerador Summit para o post de 09/12)",
+ "template": "A",
+ "fotos": [
+  "Eventos e palestras > Acelerador Summit 2026 - Adriano > adriano-summit-01-principal.jpg (1c9REuLKluVNvzq0ErUANnYHlgyj9FQWW)"
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1c9REuLKluVNvzq0ErUANnYHlgyj9FQWW.jpg",
+   "zoom": 1.4,
+   "focus_x": 0.34,
+   "focus": 0.12,
+   "text_width": 0.42,
+   "lines": [
+    "Dois dias",
+    "de Summit.",
+    "---",
+    "A empresa",
+    "cresce até",
+    "onde o dono",
+    "[cresce.]"
+   ],
+   "dark": 0.4,
+   "grad": 0.88
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}

@@ -23,6 +23,8 @@ Regra de escolha, todo dia:
 4. BAIXE E OLHE as candidatas antes de escolher: a foto tem que combinar com o tema (cenário, expressão, momento). O nome da subpasta define a linha do dia.
 5. Foto de criança/família: rosto da criança só se a foto estiver na pasta Família; nunca nome, escola ou endereço. Nunca usar fotos de clientes (FLASHCAR, EDUARDO, Bench) nem de Documentos. Nunca gerar imagem com IA.
 
+Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há pastas com fotos de PALESTRANTES e artes prontas do @grupoacelerador (pastas "Acelerador Summit 2026 - <palestrante>", "Carrossel Dia 2 (pronto)", "Acelerador Summit" do dia 1). NÃO use essas como foto do Adriano nem repita artes prontas. Para posts com o Adriano, use a pasta "Acelerador Summit 2026 - Adriano (fotos minhas)" (id 1TsejQwotp2VAPDuLPURnppXUvHJK7jho; 5 fotos dele no backdrop do evento) — o Adriano pediu para usar essas fotos aleatoriamente em posts futuros (uma por vez, sem repetir em 30 dias).
+
 ## Conteúdo
 - Tema de abertura do dia, ligado à foto escolhida e a uma das linhas: Rotina, Família, Saúde/corpo/mente, Trabalho, Técnica, Gestão de empresas, Cultura da empresa, Gestão de pessoas.
 - Alterne a linha (não repetir a mesma dois dias seguidos) e alterne o formato: imagem única e carrossel (no mínimo 2 carrosséis por semana). Segunda-feira de preferência carrossel com direção da semana; sexta/sábado/domingo mais pessoal.
@@ -47,3 +49,4 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 ## Registro (uma linha por dia: data | formato | linha | tema | foto (id) | última execução em UTC)
 2026-12-07 | carrossel 6 slides | Rotina/gestão da semana (segunda) | Agenda cheia não é direção | 1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y (acervo G4 Traction; pasta 9h vazia) | 2026-12-07T11:49Z
 2026-12-08 | imagem única | Trabalho/aprendizado (Eventos e palestras) | Anotação não muda empresa | 1grBPXmHF8ETeA6WplfJ0u79gWO20L8zx (pasta 9h > Eventos e palestras > Acelerador Summit, foto nova; nenhuma das 7 fotos novas mostra o Adriano) | 2026-12-08T11:49Z
+2026-12-09 | imagem única | Trabalho/aprendizado (Acelerador Summit) | A empresa cresce até onde o dono cresce | 1c9REuLKluVNvzq0ErUANnYHlgyj9FQWW (foto principal escolhida pelo Adriano; feito em 08/12 a pedido dele) | 2026-12-09T02:05Z
