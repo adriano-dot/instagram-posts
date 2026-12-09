@@ -26,3 +26,8 @@ no e-mail do post, busque pelo id do Drive abaixo (mcp__Google_Drive__download_f
 | 24/12 | Mentalidade é igual a sucesso | 20260918_094750.jpg (1NJLWi6ZDE30o2opf-qxSYnfUwppCaqYS) | foto crua, sem texto acrescentado |
 
 Pasta "TESTE / dono-que-vende-sozinho": NÃO aprovada, NÃO postar (renomeada para DESCARTADO no Drive).
+
+## Conteúdo diário (a partir de 07/12)
+| Data | Post | Foto (id no Drive) | Observação |
+|---|---|---|---|
+| 09/12 | Você não tem time. Tem plateia. | IMG-20250918-WA0036.jpg (1O8J2Fb1a8-PxisCGOvcQy1EavR4nIu-S) | capa; Adriano à esquerda + 2 colegas visíveis; não citar "6423" |

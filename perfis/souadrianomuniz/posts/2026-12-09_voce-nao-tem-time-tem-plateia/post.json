@@ -1,0 +1,15 @@
+{
+ "origem": "Muse, thread 1a25b5a305fd2905 (reenvio 09/12 15:09 UTC; substitui 1a25b5224b6ece64)",
+ "template": "C",
+ "fotos": ["IMG-20250918-WA0036.jpg (anexo; Drive 1O8J2Fb1a8-PxisCGOvcQy1EavR4nIu-S) — Adriano à esquerda com dois colegas, stand V4, Expo Ecomm Franca 2025"],
+ "slides": [
+  {"t": "C_cover", "counter": "01/06", "title": ["VOCÊ NÃO TEM TIME.", "!TEM PLATEIA."], "block": "#A6192E",
+   "photo": "../../assets/fotos/IMG-20250918-WA0036.jpg", "split": 0.47, "focus": 0.5, "focus_x": 0.5, "fade": 170},
+  {"t": "C_point", "counter": "02/06", "title": ["PLATEIA ASSISTE.", "TIME JOGA JUNTO."], "text": "Se só você resolve, só você carrega.", "arrow": true},
+  {"t": "C_point", "counter": "03/06", "title": ["PLATEIA ESPERA ORDEM.", "TIME SABE O PLACAR."], "text": "Meta, papel e responsabilidade claros para cada um.", "arrow": true},
+  {"t": "C_point", "counter": "04/06", "title": ["PLATEIA APLAUDE", "O RESULTADO.", "TIME CONSTRÓI", "O RESULTADO."], "text": "Processo não é burocracia. É o que tira o peso das suas costas.", "arrow": true},
+  {"t": "C_point", "counter": "05/06", "title": ["QUER TIME", "DE VERDADE?"], "text": "Pare de centralizar. Delegue com critério, cobre com método e forme gente.", "arrow": true},
+  {"t": "C_close", "counter": "06/06", "bg": "#A6192E", "title": ["EMPRESA QUE", "DEPENDE DE", "UMA PESSOA", "NÃO TEM TIME.", "TEM PLATEIA."]}
+ ],
+ "size": [1080, 1350]
+}

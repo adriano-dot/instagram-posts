@@ -37,3 +37,8 @@ Todo post com foto real do Adriano; nunca arte só com texto; nunca gerar imagem
 Em 06/12 (madrugada) o Adriano reprovou TODOS os posts entregues (06 a 12/12) e as pastas descartadas: foram movidos para
 "Posts prontos/Reprovados" (id 1Wy5q_90WKqEiOOJKmUzddKMD7LCIHYHf). Não reaproveitar nada deles; só gerar de novo
 quando a Muse mandar um comando novo para essas datas. Ignore a pasta "Reprovados" ao checar se um dia já foi entregue.
+
+## Conteúdo diário (um e-mail por dia, a partir de 07/12)
+| Data | Tema | Formato | Thread Gmail | Status |
+|---|---|---|---|---|
+| Qua 09/12 | Você não tem time. Tem plateia. (Gestão de pessoas) | Carrossel 6 slides: C_cover com foto + C_point + C_close | 1a25b5a305fd2905 (reenvio; substitui 1a25b5224b6ece64) | entregue 09/12/2026 — aguardando aprovação da Muse (Drive: 1-oeX1l4OwJlZw8T2RQR7LRw2LLjcKa3R) |
