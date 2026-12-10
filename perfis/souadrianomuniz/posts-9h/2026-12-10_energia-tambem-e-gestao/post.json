@@ -1,0 +1,130 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-10",
+ "formato": "carrossel (6 slides)",
+ "linha": "Saúde, corpo e mente",
+ "tema": "Energia também é gestão",
+ "fotos": [
+  "adriano-summit-04.jpg (1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq) — Adriano de braços cruzados, sorrindo, camiseta preta, backdrop do Acelerador Summit (pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano (fotos minhas))"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "dark": 0.5,
+   "grad": 0.95,
+   "grad_reach": 0.9,
+   "text_width": 0.52,
+   "lines": [
+    "Ninguém",
+    "lidera bem",
+    "no cansaço.",
+    "---",
+    "Energia",
+    "também é",
+    "[gestão.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "O dono cansado",
+    "decide pior,",
+    "cobra pior",
+    "e *escuta menos.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Energia não é",
+    "o que *sobra*",
+    "do dia.",
+    "---",
+    "É o que você",
+    "[planeja.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Sono, treino,",
+    "comida, pausa.",
+    "---",
+    "Não é luxo.",
+    "É *estrutura.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "O time sente",
+    "quando o dono",
+    "está no [limite.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Cuide de quem",
+    "toca a empresa.",
+    "---",
+    "Começa por",
+    "[você.]"
+   ]
+  }
+ ]
+}
