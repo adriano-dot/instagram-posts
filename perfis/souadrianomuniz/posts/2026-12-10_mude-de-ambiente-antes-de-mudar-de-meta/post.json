@@ -1,0 +1,35 @@
+{
+ "origem": "Muse, thread 1a26077a1e8ce978 ([POST @souadrianomuniz] 2026-12-10)",
+ "template": "A",
+ "fotos": [
+  "ALLI8633.jpg (1Kv6MYcO4d7vOkoGYMkAkqqptzanwlEc7) — anexo da Muse; retrato blazer preto, evento IA Na Prática"
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1Kv6MYcO4d7vOkoGYMkAkqqptzanwlEc7.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.0,
+   "focus": 0.03,
+   "dark": 0.3,
+   "grad": 0.85,
+   "text_width": 0.5,
+   "handle_font": "oswald",
+   "lines": [
+    "Mude de",
+    "ambiente",
+    "antes de",
+    "mudar de",
+    "[meta.]",
+    "---",
+    "_O ambiente decide antes de você."
+   ],
+   "small": 0.5
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "layout": "gabarito \"O problema não é vender pouco\" + frase secundária em itálico menor"
+}

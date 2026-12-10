@@ -25,7 +25,7 @@ Tipos de slide
            zoom (aproxima a foto para empurrar o Adriano para a direita), blur (opcional, foto desfocada como em "Disciplina é aparecer"), handle (true: "@souadrianomuniz" + linha fina no topo),
            size (fonte serifada, padrão 104, reduz sozinha para caber em text_width=56% da largura), top (0.25),
            lines: "[palavra]" = itálico semibold sobre bloco vinho; "*palavra*" = itálico; "---" = traço vinho 90 px;
-           linha terminada em "~" = sublinhado vinho.
+           linha terminada em "~" = sublinhado vinho; linha começando com "_" = frase secundária em itálico menor (small=0.46).
 - B        (frase editorial; fundo preto ou "photo" escurecida/blur): lines (CAIXA ALTA serifada, centralizada; "!linha" sobre bloco vinho),
            secondary (itálico menor, abaixo de um traço vinho curto).
 - D_photo  (foto crua): photo, focus/focus_x; mode "cover" (recorte 4:5) ou "asis" (só redimensiona, para capa pronta).
@@ -411,7 +411,7 @@ def template_a(s, base):
     size = s.get("size", 92)
     x = s.get("x", 91)
     maxw = W * s.get("text_width", 0.56)
-    norm = [l for l in s["lines"] if l != "---" and not (l.startswith("[") and l.endswith("]"))]
+    norm = [l for l in s["lines"] if l != "---" and not l.startswith("_") and not (l.startswith("[") and l.endswith("]"))]
     while size > 50:
         f, fi, fib = serif(size, s.get("weight", "SemiBold")), serif_i(size, "Medium Italic"), serif_i(size, "Bold Italic")
         if not norm or max(line_w(d, l, f, fi, fib) for l in norm) <= maxw:
@@ -426,6 +426,12 @@ def template_a(s, base):
             y += int(size * 0.62)
             d.rectangle([x, y, x + 104, y + 4], fill=WINE)
             y += int(size * 0.55)
+            continue
+        if ln.startswith("_"):
+            # frase secundária: itálico serifado menor (como "Ele nasce de processo..." no feed)
+            fs = serif_i(int(size * s.get("small", 0.46)), "Italic")
+            d.text((x, y), ln[1:], font=fs, fill=(225, 225, 225))
+            y += int(size * s.get("small", 0.46) * 1.3)
             continue
         if ln.startswith("[") and ln.endswith("]") and ln.count("[") == 1:
             t = ln[1:-1]

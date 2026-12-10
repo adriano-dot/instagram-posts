@@ -88,7 +88,7 @@ Remetente: adriano@v4company.com → adriano@souadrianomuniz.com.br. Assunto "[P
 Os e-mails "V2 — DIREÇÃO VISUAL COMPLETA" mandam executar EXATAMENTE a DIREÇÃO VISUAL: não inventar cor, fonte, layout ou imagem.
 Nesses posts NÃO use render.py nem a identidade da seção acima (assinatura, faixa lateral, @ no rodapé): use render_v2.py,
 que desenha só o que o post.json pede. Templates:
-- A — foto + frase (foto real à direita, gradiente preto à esquerda, serifada Playfair, palavra-chave itálica em bloco vinho #A6192E, @ no topo).
+- A — (linha "_frase" = frase secundária em itálico menor abaixo do traço vinho) foto + frase (foto real à direita, gradiente preto à esquerda, serifada Playfair, palavra-chave itálica em bloco vinho #A6192E, @ no topo).
 - B — frase editorial em fundo preto (serifada caixa alta centralizada, bloco vinho, traço e frase em itálico). Pode ser 1:1.
 - C — carrossel editorial (fundo #0A0A0A, Anton caixa alta à esquerda, etiqueta vermelha #E30613, contador cinza #9CA3AF,
   bloco vermelho vivo, números grandes vermelhos, fecho em vinho #A6192E, "arrasta →").
