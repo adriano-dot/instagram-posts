@@ -178,8 +178,10 @@ def render_slide(s, idx, total):
         lh = int(size * (1.12 if cond else 1.24))
 
         def draw_t(y, ft=ft, fti=fti, lh=lh, size=size):
-            for t in title:
+            for i, t in enumerate(title):
                 if t.startswith("!"):
+                    if i > 0:  # respiro para a tarja nao cobrir a linha de cima
+                        y += int(size * (0.16 if cond else 0.06))
                     txt = plain(t[1:]).upper()
                     tw = d.textlength(txt, font=fti)
                     x = (W - tw) / 2
@@ -192,7 +194,8 @@ def render_slide(s, idx, total):
                 else:
                     draw_rich_centered(d, y, t, ft, fg)
                 y += lh
-        blocks.append((lh * len(title) + 30, draw_t))
+        extra = sum(int(size * (0.16 if cond else 0.06)) for i, t in enumerate(title) if i > 0 and t.startswith("!"))
+        blocks.append((lh * len(title) + 30 + extra, draw_t))
 
     body = s.get("body")
     if body:

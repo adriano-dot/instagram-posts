@@ -1,0 +1,72 @@
+{
+  "slides": [
+    {
+      "kicker": "Time comercial",
+      "title": [
+        "Seu melhor vendedor",
+        "pediu demissão.",
+        "!Suas vendas vão junto?"
+      ],
+      "body": "4 perguntas que todo dono deveria responder [antes] desse dia chegar.",
+      "photo": "../../assets/fotos/banco/entrepreneur-laptop_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Pergunta 1",
+      "title": [
+        "Por que [dói] tanto",
+        "quando ele sai?"
+      ],
+      "body": "Porque os clientes, o jeito de vender e o histórico das negociações estavam na cabeça dele.\n[Não na empresa.]"
+    },
+    {
+      "bg": "light",
+      "kicker": "Pergunta 2",
+      "title": [
+        "O que vai",
+        "[embora] com ele?"
+      ],
+      "items": [
+        "A [carteira] que só ele acompanhava",
+        "O [roteiro] de vendas que nunca foi escrito",
+        "O histórico que não estava no [CRM]",
+        "Meses até o substituto [render] igual"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Pergunta 3",
+      "title": [
+        "A culpa é",
+        "do vendedor?",
+        "!Não. É do sistema."
+      ],
+      "body": "Ele vendeu do jeito que a empresa permitiu. Quando o resultado depende de uma pessoa, o problema é de [gestão], não de talento."
+    },
+    {
+      "bg": "light",
+      "kicker": "Pergunta 4",
+      "title": [
+        "Como [blindar]",
+        "o seu comercial?"
+      ],
+      "items": [
+        "Toda negociação registrada no [CRM], não no celular",
+        "Um [playbook] com etapas, perguntas e objeções",
+        "[Metas e rituais] iguais para o time todo",
+        "Um [onboarding] para o próximo vendedor render rápido"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Vendas é processo",
+      "title": [
+        "Vendedor estrela",
+        "!Não é estratégia."
+      ],
+      "body": "Quer descobrir o quanto suas vendas dependem de uma pessoa só?\nComente [TIME].",
+      "photo": "../../assets/fotos/banco/office-teamwork_2.jpg"
+    }
+  ]
+}
