@@ -247,8 +247,9 @@ def c_point(s, base):
         fn = anton(230)
         blocks.append(("num", s["num"], fn, 260))
     if s.get("label"):
-        fl = mont(30, "Bold")
-        blocks.append(("label", s["label"].upper(), fl, 80))
+        ls = int(s.get("label_size", 30))  # rótulo maior quando a Muse pede destaque (ex.: "TOQUE 1")
+        fl = mont(ls, "Bold")
+        blocks.append(("label", s["label"].upper(), fl, ls + 50))
     title = s["title"] if isinstance(s["title"], list) else None
     ft = anton(100)
     if title is None:

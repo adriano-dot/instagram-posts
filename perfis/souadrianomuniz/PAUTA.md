@@ -43,3 +43,4 @@ quando a Muse mandar um comando novo para essas datas. Ignore a pasta "Reprovado
 |---|---|---|---|---|
 | Qua 09/12 | Você não tem time. Tem plateia. (Gestão de pessoas) | Carrossel 6 slides: C_cover com foto + C_point + C_close | 1a25b5a305fd2905 (reenvio; substitui 1a25b5224b6ece64) | entregue 09/12/2026 — aguardando aprovação da Muse (Drive: 1-oeX1l4OwJlZw8T2RQR7LRw2LLjcKa3R) |
 | Qui 10/12 | Mude de ambiente antes de mudar de meta (Cultura da empresa) | Imagem única, Template A | 1a26077a1e8ce978 | entregue 10/12/2026 — aguardando aprovação da Muse (Drive: 16wFo5tCn3E-oSpkYJ_a0K79c3h2RPtVm) |
+| Sex 11/12 | Proposta parada não fecha sozinha (Técnica) | Carrossel 6 slides: C_cover com foto + C_point (TOQUE 1–3) + C_close vinho | 1a2659e065fc1f62 | entregue 11/12/2026 — aguardando aprovação da Muse (Drive: 1w6L3nkCkocyBXdazyRLmKb0OBPX6p_C5) |

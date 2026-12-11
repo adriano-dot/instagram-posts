@@ -1,0 +1,84 @@
+{
+ "origem": "Muse, thread 1a2659e065fc1f62 (11/12 14:59 UTC)",
+ "template": "C",
+ "fotos": [
+  "IMG-20251014-WA0103.jpg (anexo; Drive 11k-08VVIvmgdnS9PBXsE9GqSAY6lJOEv) — Adriano sozinho no stand V4, Expo Ecomm, camiseta LOW CAC & HIGH LTV"
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "counter": "01/06",
+   "title": [
+    "PROPOSTA PARADA",
+    "NÃO FECHA",
+    "!SOZINHA"
+   ],
+   "block": "#A6192E",
+   "photo": "../../assets/fotos/IMG-20251014-WA0103.jpg",
+   "split": 0.47,
+   "focus": 0.3,
+   "focus_x": 0.62,
+   "zoom": 1.35,
+   "fade": 170
+  },
+  {
+   "t": "C_point",
+   "counter": "02/06",
+   "title": [
+    "VOCÊ MANDOU",
+    "A PROPOSTA.",
+    "E AÍ, SILÊNCIO."
+   ],
+   "text": "O problema não é o preço. É o abandono.",
+   "arrow": true
+  },
+  {
+   "t": "C_point",
+   "counter": "03/06",
+   "label": "TOQUE 1 —",
+   "title": [
+    "NO MESMO DIA."
+   ],
+   "text": "Confirme o recebimento e combine o próximo passo com data e hora.",
+   "arrow": true,
+   "label_size": 46
+  },
+  {
+   "t": "C_point",
+   "counter": "04/06",
+   "label": "TOQUE 2 —",
+   "title": [
+    "EM 48 HORAS."
+   ],
+   "text": "Traga uma informação nova: um case, um número, um risco de esperar.",
+   "arrow": true,
+   "label_size": 46
+  },
+  {
+   "t": "C_point",
+   "counter": "05/06",
+   "label": "TOQUE 3 —",
+   "title": [
+    "COM PRAZO."
+   ],
+   "text": "Condição tem validade. Quem não decide também está decidindo.",
+   "arrow": true,
+   "label_size": 46
+  },
+  {
+   "t": "C_close",
+   "counter": "06/06",
+   "bg": "#A6192E",
+   "title": [
+    "FOLLOW-UP NÃO",
+    "É INSISTÊNCIA.",
+    "É PROCESSO."
+   ],
+   "text": "Salve este carrossel e aplique hoje."
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ]
+}
