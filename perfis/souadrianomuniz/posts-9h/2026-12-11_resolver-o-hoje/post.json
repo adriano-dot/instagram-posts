@@ -1,0 +1,34 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-11",
+ "formato": "imagem única",
+ "linha": "Pessoal / mentalidade (sexta)",
+ "tema": "Não preciso ter o ano resolvido. Preciso resolver hoje.",
+ "fotos": [
+  "adriano-summit-03.jpg (1bG1Gl5K4AXC-RquM0FbDHKKXP-OtTpI5) — Adriano em pé, mãos no bolso, olhar direto, camiseta preta, backdrop do Acelerador Summit (pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano (fotos minhas))"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1bG1Gl5K4AXC-RquM0FbDHKKXP-OtTpI5.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.12,
+   "dark": 0.55,
+   "grad": 0.95,
+   "grad_reach": 0.9,
+   "text_width": 0.52,
+   "lines": [
+    "Não preciso",
+    "ter o ano",
+    "resolvido.",
+    "---",
+    "Preciso",
+    "resolver",
+    "[hoje.]"
+   ]
+  }
+ ]
+}
