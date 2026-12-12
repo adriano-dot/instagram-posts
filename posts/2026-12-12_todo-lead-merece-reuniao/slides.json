@@ -1,0 +1,47 @@
+{
+  "slides": [
+    {
+      "kicker": "Pré-vendas",
+      "title": ["Todo lead merece", "!uma reunião?"],
+      "body": "3 mitos sobre qualificação que lotam a agenda e [não viram venda].",
+      "photo": "../../assets/fotos/banco/sales-team_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 1",
+      "title": ["“Quanto mais", "reuniões, [melhor].”"],
+      "body": "Verdade: agenda cheia de quem não pode comprar só gasta o tempo do seu melhor vendedor. Vale reunião com quem tem [perfil, dor e momento]."
+    },
+    {
+      "bg": "light",
+      "kicker": "Mito 2",
+      "title": ["“Qualificar é", "[perder] venda.”"],
+      "body": "Verdade: qualificar é escolher onde investir energia. Lead fora do perfil vai para [nutrição], não para o lixo, e volta quando estiver pronto."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 3",
+      "title": ["“Quem qualifica", "é o [closer].”", "!Cada um no seu papel."],
+      "body": "Closer que filtra lead para de fechar. Qualificar é função da [pré-venda]: SDR, humano ou com IA, com critérios claros."
+    },
+    {
+      "bg": "light",
+      "kicker": "Na prática",
+      "title": ["Antes de agendar,", "[pergunte]:"],
+      "items": [
+        "Tem a [dor] que você resolve?",
+        "Quem [decide] a compra?",
+        "Existe [orçamento] ou prioridade?",
+        "Qual o [prazo] para resolver?"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Vendas é processo",
+      "title": ["Reunião boa é", "!reunião qualificada."],
+      "body": "Quer qualificar seus leads antes de lotar a agenda do time?\nComente [QUALIFICAR].",
+      "photo": "../../assets/fotos/banco/business-phone-call_1.jpg"
+    }
+  ]
+}
