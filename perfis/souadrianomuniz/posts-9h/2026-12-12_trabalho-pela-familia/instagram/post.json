@@ -19,7 +19,7 @@
  "slides": [
   {
    "t": "A",
-   "photo": "../../assets/fotos/1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY.jpg",
+   "photo": "../../../assets/fotos/1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -40,7 +40,7 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc.jpg",
+   "photo": "../../../assets/fotos/1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -60,7 +60,7 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ.jpg",
+   "photo": "../../../assets/fotos/1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -79,7 +79,7 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy.jpg",
+   "photo": "../../../assets/fotos/1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -98,7 +98,7 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G.jpg",
+   "photo": "../../../assets/fotos/1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -118,7 +118,7 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY.jpg",
+   "photo": "../../../assets/fotos/1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,

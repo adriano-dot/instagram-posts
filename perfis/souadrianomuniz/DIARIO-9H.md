@@ -39,11 +39,29 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
 - 1080x1350. Só Playfair Display e Oswald/Anton. Preto, branco, vinho #A6192E (vermelho vivo #E30613 só no carrossel condensado).
 - Confira a folha de contato lado a lado com referencias/*.jpg antes de entregar.
 
+## LinkedIn (pedido do Adriano em 12/12/2026) — todo dia, junto com o post das 9h
+- Conteúdo que faça sentido no LinkedIn: corporativo, para GESTORES engajarem, salvarem e compartilharem. Pode partir do mesmo tema do
+  Instagram, mas pelo ângulo de gestão/liderança/vendas (ex.: Instagram "Trabalho pela minha família" → LinkedIn "Empresa que depende do dono").
+  Formatos que funcionam: lista de sinais/erros, passo a passo, framework, comparação "x vs y", checklist. Sem inventar números, cases ou clientes.
+- Formato padrão: carrossel em documento (PDF de 6 a 9 páginas 1080x1350) + os PNGs. Às vezes imagem única (1 página) quando a ideia for uma frase forte.
+- Visual: identidade própria do LinkedIn, mais corporativa (render_linkedin.py: fundo claro #F5F3EF, grafite #1B1F24, vinho #A6192E,
+  Playfair nos títulos + Montserrat nos textos, cabeçalho "ADRIANO MUNIZ · GESTÃO & VENDAS", contador, rodapé com "Arraste →").
+  Tipos: L_cover, L_point, L_list, L_quote, L_close. Confira a folha de contato: nada cortado, texto sem encostar na foto.
+- Fotos: nem sempre as dele. Pode usar fotos dele (mesmas regras de repetição) OU imagens de banco de imagens que o Adriano subir em
+  "Banco de imagens (LinkedIn)" (id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB, dentro da pasta de fotos do 9h) OU nenhuma foto (só tipografia).
+  Esta automação não consegue baixar de sites de banco de imagens (rede bloqueada) e nunca gera imagem com IA.
+  A pasta "Banco de imagens (LinkedIn)" NÃO vale para o Instagram (lá só fotos reais dele). Nunca fotos de família/crianças no LinkedIn.
+- Texto do post (texto.txt): gancho de 1 a 2 linhas, desenvolvimento em parágrafos curtos/lista, 1 pergunta para gestores comentarem,
+  pedido de salvar/compartilhar, 3 a 5 hashtags (#gestao #lideranca #vendas…). 150 a 250 palavras. Sem emoji em excesso.
+- Repositório: posts-9h/AAAA-MM-DD_slug/instagram/ (post.json, legenda.txt) e posts-9h/AAAA-MM-DD_slug/linkedin/ (post.json, texto.txt).
+  Caminhos de foto ficam "../../../assets/fotos/<id>.jpg". Rode `python3 perfis/souadrianomuniz/render_linkedin.py <linkedin/post.json>`.
+- Drive: "AAAA-MM-DD slug" → subpastas "Instagram" (01.png…, legenda.txt) e "LinkedIn" (PDF, 01.png…, texto.txt).
+
 ## Legenda
 Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomuniz e 2 a 3 hashtags do tema. Até 120 palavras.
 
 ## Entrega
-- Pasta: "Instagram souadrianomuniz - Post do dia 9h (prontos)" (id 1vgKFfg3tGMDH3eJN6E91rVPBWOjlAjYJ) → subpasta "AAAA-MM-DD slug" com 01.png… e legenda.txt.
+- Pasta: "Instagram souadrianomuniz - Post do dia 9h (prontos)" (id 1vgKFfg3tGMDH3eJN6E91rVPBWOjlAjYJ) → subpasta "AAAA-MM-DD slug" → "Instagram" (01.png… e legenda.txt) e "LinkedIn" (PDF, PNGs e texto.txt).
 - Repositório: perfis/souadrianomuniz/posts-9h/AAAA-MM-DD_slug/post.json (+ legenda.txt). PNGs e fotos não vão para o Git.
 - Aviso ao Adriano (notificação): tema, formato, foto usada, link da pasta e a legenda pronta para copiar.
 
@@ -54,3 +72,4 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 2026-12-10 | carrossel 6 slides | Saúde, corpo e mente | Energia também é gestão | 1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq (adriano-summit-04, pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano; sem fotos novas) | 2026-12-10T11:49Z
 2026-12-11 | imagem única | Pessoal/mentalidade (sexta) | Não preciso ter o ano resolvido. Preciso resolver hoje. | 1bG1Gl5K4AXC-RquM0FbDHKKXP-OtTpI5 (adriano-summit-03, pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano; sem fotos novas) | 2026-12-11T11:49Z
 2026-12-12 | carrossel 6 slides | Família (sábado) | Trabalho pela minha família. Não no lugar dela. | fundos trocados a pedido do Adriano (12/12, 12:05Z) pelas 5 fotos da pasta 9h > Família: capa e 06 = foto de Natal de roupa vermelha 1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY (escolha do Adriano); internos 1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc, 1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ, 1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy, 1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G (antes: adriano-summit-05 1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ, liberada) | 2026-12-12T11:48Z
+2026-12-12 (LinkedIn, pedido do Adriano às 17:30Z) | carrossel documento 8 páginas | Gestão de empresas | Empresa que depende do dono: 5 sinais e por onde começar | 1jpXvt70cQ1_xb_33NV21Ll9KyG7Rsoem (adriano-summit-02) | 2026-12-12T17:33Z

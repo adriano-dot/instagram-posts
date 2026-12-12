@@ -1,0 +1,103 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-12",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "Empresa que depende do dono: 5 sinais e por onde começar",
+ "ligacao_instagram": "mesmo dia do post 'Trabalho pela minha família. Não no lugar dela.' (slide 'Se a empresa só anda quando eu abro mão de tudo, o problema é gestão')",
+ "fotos": [
+  "adriano-summit-02.jpg (1jpXvt70cQ1_xb_33NV21Ll9KyG7Rsoem) — Adriano de frente, mãos no bolso, backdrop do Acelerador Summit (pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Empresa que depende do dono - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Gestão de empresas",
+   "title": [
+    "Se a empresa só",
+    "anda com o dono,",
+    "o gargalo [é o dono.]"
+   ],
+   "subtitle": "5 sinais de dependência e por onde começar a mudar ainda esta semana.",
+   "photo": "../../../assets/fotos/1jpXvt70cQ1_xb_33NV21Ll9KyG7Rsoem.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.35,
+   "focus": 0.28,
+   "focus_x": 0.52
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "Toda decisão",
+    "passa por você."
+   ],
+   "text": "Quando o time espera a sua aprovação para tudo, a velocidade da empresa passa a ser a velocidade da sua agenda."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "O processo mora",
+    "na sua cabeça."
+   ],
+   "text": "O que não está escrito não pode ser delegado, treinado nem cobrado. Vira dependência."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "Os melhores clientes",
+    "só falam com você."
+   ],
+   "text": "Relacionamento concentrado no dono não é diferencial. É risco comercial."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "Quando você sai,",
+    "o resultado cai."
+   ],
+   "text": "Se os números mudam quando você tira uns dias, o sistema da empresa ainda é você."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Você é o melhor",
+    "vendedor do time."
+   ],
+   "text": "E por isso o comercial nunca passa do limite das suas horas."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Por onde começar"
+   ],
+   "items": [
+    "Liste as decisões que hoje só você toma.",
+    "Escolha uma por semana e escreva o critério.",
+    "Defina quem decide no seu lugar e com qual limite.",
+    "Acompanhe por indicador, não por presença."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "Empresa bem gerida",
+    "devolve o dono para",
+    "o que [importa.]"
+   ],
+   "text": "Para o estratégico, para o time e para a família.",
+   "cta": "Salve e envie para o seu sócio",
+   "photo": "../../../assets/fotos/1jpXvt70cQ1_xb_33NV21Ll9KyG7Rsoem.jpg",
+   "zoom": 6,
+   "focus": 0.254,
+   "focus_x": 0.51
+  }
+ ]
+}

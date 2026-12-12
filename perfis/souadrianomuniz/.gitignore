@@ -2,3 +2,5 @@
 assets/fotos/*
 posts/*/*.png
 posts-9h/*/*.png
+posts-9h/*/*/*.png
+posts-9h/*/*/*.pdf
