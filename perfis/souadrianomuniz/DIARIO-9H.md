@@ -31,6 +31,7 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
 - Frases curtas, primeira pessoa, firmes e humanas. Nada de clichê vazio de "bom dia"; abra o dia com uma ideia útil.
 - Não invente números, clientes, cases ou fatos da vida do Adriano. Nada de política partidária.
 - Não repita tema dos últimos 30 dias (veja posts-9h/).
+- Leia REFERENCIAS-CONTEUDO.md: o que o Adriano anda estudando e gosta (José Roberto Marques, Paulo Vieira, Tony Robbins) — use como direção de tom e temas, sem copiar nem citar.
 
 ## Visual — REGRA Nº 1 do BRAND.md (linha exata dos prints do feed)
 - Imagem única: tipo "A" do render_v2.py (gabarito "O problema não é vender pouco": foto escurecida, Adriano à direita, Playfair à esquerda, traço vinho, última palavra em bloco vinho).
