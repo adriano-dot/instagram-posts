@@ -1,0 +1,133 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-12",
+ "formato": "carrossel (6 slides)",
+ "linha": "Família (sábado = mais pessoal)",
+ "tema": "Trabalho pela minha família. Não no lugar dela.",
+ "fotos": [
+  "adriano-summit-05.jpg (1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ) — Adriano de braços cruzados, sorrindo e olhando para o lado, camiseta preta, backdrop do Acelerador Summit (pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano (fotos minhas)); sem fotos novas, pasta Família vazia"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "dark": 0.5,
+   "grad": 0.95,
+   "grad_reach": 0.9,
+   "text_width": 0.52,
+   "lines": [
+    "Trabalho pela",
+    "minha família.",
+    "---",
+    "Não no",
+    "lugar",
+    "[dela.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "É fácil usar",
+    "a família como",
+    "motivo",
+    "---",
+    "e esquecer dela",
+    "*na agenda.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Presença não é",
+    "estar em casa",
+    "---",
+    "com a cabeça",
+    "na *empresa.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Celular longe.",
+    "Conversa inteira.",
+    "---",
+    "Atenção",
+    "de [verdade.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Se a empresa",
+    "só anda quando",
+    "eu abro mão",
+    "de tudo,",
+    "---",
+    "*o problema é gestão.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Sucesso que",
+    "custa a família",
+    "---",
+    "não é",
+    "[sucesso.]"
+   ]
+  }
+ ]
+}
