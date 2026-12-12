@@ -5,13 +5,12 @@
  "linha": "Família (sábado = mais pessoal)",
  "tema": "Trabalho pela minha família. Não no lugar dela.",
  "fotos": [
-  "Pasta 9h > Família (pedido do Adriano em 12/12: trocar só os fundos):",
-  "01 e 05: IMG-20250511-WA0023.jpg (1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ) — Adriano agachado ao lado do filho no lago",
-  "02: IMG-20241205-WA0001.jpg (1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy) — selfie em família",
-  "03: IMG-20251213-WA0005.jpg (1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G) — Adriano com o filho no colo, cenário de Natal",
-  "04: IMG-20230731-WA0008.jpg (1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc) — aniversário em família",
-  "06: IMG-20251224-WA0007(2).jpg (1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY) — foto de Natal da família",
-  "(versão anterior: adriano-summit-05, 1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ)"
+  "Pasta 9h > Família (pedido do Adriano em 12/12: trocar só os fundos; capa = foto de Natal de roupa vermelha):",
+  "01 e 06: IMG-20251224-WA0007(2).jpg (1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY) — família na foto de Natal, roupa vermelha",
+  "02: IMG-20230731-WA0008.jpg (1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc)",
+  "03: IMG-20250511-WA0023.jpg (1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ)",
+  "04: IMG-20241205-WA0001.jpg (1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy)",
+  "05: IMG-20251213-WA0005.jpg (1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G)"
  ],
  "size": [
   1080,
@@ -20,13 +19,13 @@
  "slides": [
   {
    "t": "A",
-   "photo": "../../assets/fotos/1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ.jpg",
+   "photo": "../../assets/fotos/1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY.jpg",
    "handle": true,
-   "zoom": 1.5,
-   "focus_x": 0.12,
-   "focus": 0.15,
-   "dark": 0.5,
-   "grad": 0.95,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.25,
+   "dark": 0.45,
+   "grad": 0.78,
    "grad_reach": 0.9,
    "text_width": 0.52,
    "lines": [
@@ -36,11 +35,12 @@
     "Não no",
     "lugar",
     "[dela.]"
-   ]
+   ],
+   "top": 0.5
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy.jpg",
+   "photo": "../../assets/fotos/1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -60,11 +60,11 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G.jpg",
+   "photo": "../../assets/fotos/1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
-   "focus": 0.75,
+   "focus": 0.3,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
@@ -79,7 +79,7 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc.jpg",
+   "photo": "../../assets/fotos/1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
@@ -98,11 +98,11 @@
   },
   {
    "t": "A",
-   "photo": "../../assets/fotos/1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ.jpg",
+   "photo": "../../assets/fotos/1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G.jpg",
    "handle": true,
    "zoom": 1.0,
    "focus_x": 0.5,
-   "focus": 0.3,
+   "focus": 0.75,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
