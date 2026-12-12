@@ -9,7 +9,7 @@ Pasta raiz: "Instagram souadrianomuniz - Fotos para o post das 9h" (id 1InGRllOI
 | Rotina | 1llzJw6ujl0ltfMoBEgoxAW8_7KDm-TYa | rotina, produtividade, disciplina, começo de dia |
 | Trabalho | 17ncdTlXrZ99HNMywESV-dkOJfD2JrAiF | gestão, vendas, liderança, time |
 | Pessoal | 1drWUJSiHzA7pUyyqM0eYXks3v6Q1-ylu | mentalidade, propósito, reflexão |
-| Família | 1qYD0vXUuQeoCO9WMySabqzabf2YPhjnF | família, propósito, equilíbrio |
+| Família | 1qKQmczG1Btu0TnOp_JCKm_eUc27t5g4r | família, propósito, equilíbrio |
 | Saúde e bem-estar | 1cMNFithJoBQYQJE-iExzAG-EQk59yzaL | treino, energia, saúde mental, sono |
 | Eventos e palestras | 12J4JWt1MraZ6n6-ArSZ7ZeZhi-MSrbUh | aprendizado, autoridade, networking |
 | Trajetória (TBT) | 1rmPSlZbjY9zoyBzeor0uKIoFBnjbqV5X | jornada, começo, virada |
@@ -52,4 +52,4 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 2026-12-09 | imagem única | Trabalho/aprendizado (Acelerador Summit) | A empresa cresce até onde o dono cresce | 1c9REuLKluVNvzq0ErUANnYHlgyj9FQWW (foto principal escolhida pelo Adriano; feito em 08/12 a pedido dele) | 2026-12-09T02:05Z
 2026-12-10 | carrossel 6 slides | Saúde, corpo e mente | Energia também é gestão | 1yw3zIQ0y5UhrwbRwrM_tplLmaoZSzGlq (adriano-summit-04, pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano; sem fotos novas) | 2026-12-10T11:49Z
 2026-12-11 | imagem única | Pessoal/mentalidade (sexta) | Não preciso ter o ano resolvido. Preciso resolver hoje. | 1bG1Gl5K4AXC-RquM0FbDHKKXP-OtTpI5 (adriano-summit-03, pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano; sem fotos novas) | 2026-12-11T11:49Z
-2026-12-12 | carrossel 6 slides | Família (sábado) | Trabalho pela minha família. Não no lugar dela. | 1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ (adriano-summit-05, pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano; sem fotos novas) | 2026-12-12T11:48Z
+2026-12-12 | carrossel 6 slides | Família (sábado) | Trabalho pela minha família. Não no lugar dela. | fundos trocados a pedido do Adriano (12/12, 12:05Z) pelas 5 fotos da pasta 9h > Família: 1RJE8FufO0du-NwuxaG3ut1S5b_0qnPiZ (capa e 05), 1_r5pWv8lsyjuOqxW-5t-5x8eyJHfyBWy, 1IDGqcmBV2CKxoUrozjtdVHASYxnG9S0G, 1V2yBQgqCA0cOT6gYxu5a2wjweC8JG-Nc, 1jXIbGtLqN-bmAdiOwWCaqAYnXTsPp5PY (antes: adriano-summit-05 1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ, liberada) | 2026-12-12T11:48Z
