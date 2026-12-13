@@ -1,0 +1,38 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-13",
+ "formato": "imagem única",
+ "linha": "Pessoal / mentalidade (domingo)",
+ "tema": "Confiança não vem antes de começar. Vem de cumprir o que prometi a mim.",
+ "fotos": [
+  "adriano-summit-05.jpg (1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ) — Adriano de braços cruzados, sorrindo, olhando para o lado, camiseta preta, backdrop do Acelerador Summit (pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano (fotos minhas))"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "handle": true,
+   "zoom": 1.9,
+   "focus_x": 0.14,
+   "focus": 0.1,
+   "dark": 0.4,
+   "grad": 0.95,
+   "grad_reach": 0.9,
+   "text_width": 0.54,
+   "lines": [
+    "Confiança",
+    "não vem antes",
+    "de começar.",
+    "---",
+    "Vem de",
+    "cumprir o que",
+    "prometi a",
+    "[mim.]"
+   ]
+  }
+ ]
+}

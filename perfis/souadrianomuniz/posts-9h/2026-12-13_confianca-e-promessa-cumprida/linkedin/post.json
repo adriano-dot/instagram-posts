@@ -1,0 +1,103 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-13",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "Confiança do time se constrói cumprindo combinados: 5 combinados que o líder não pode quebrar",
+ "ligacao_instagram": "mesmo dia do post 'Confiança não vem antes de começar. Vem de cumprir o que prometi a mim.' — no LinkedIn, o ângulo de liderança: confiança do time = combinado cumprido",
+ "fotos": [
+  "adriano-summit-05.jpg (1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ) — Adriano de braços cruzados, sorrindo, backdrop do Acelerador Summit (pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Confianca do time se constroi cumprindo combinados - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Gestão de pessoas",
+   "title": [
+    "Confiança do time",
+    "não se pede.",
+    "[Se cumpre.]"
+   ],
+   "subtitle": "5 combinados que o líder não pode quebrar, e como começar a cumprir já nesta semana.",
+   "photo": "../../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.5,
+   "focus": 0.22,
+   "focus_x": 0.48
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "O horário",
+    "da reunião."
+   ],
+   "text": "Se o líder atrasa sempre, o time entende que o combinado vale para os outros, não para ele."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "O feedback",
+    "no prazo prometido."
+   ],
+   "text": "“Depois a gente conversa” sem data vira silêncio. E silêncio, para o time, também é resposta."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "A meta que muda",
+    "sem explicação."
+   ],
+   "text": "Mudar a meta faz parte. Mudar sem explicar o porquê tira do time a vontade de se comprometer com a próxima."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "O “vou ver isso”",
+    "que tem retorno."
+   ],
+   "text": "Cada pedido do time que fica sem resposta ensina que não adianta pedir."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Elogio em público.",
+    "Correção em particular."
+   ],
+   "text": "Quando isso se inverte uma vez, o time passa a esconder problema em vez de trazer."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Por onde começar"
+   ],
+   "items": [
+    "Anote todo “vou ver” e “depois falamos” que você disse nesta semana.",
+    "Dê um prazo para cada um e avise o time.",
+    "O que você não vai fazer, diga não agora.",
+    "Comece e termine as suas reuniões no horário."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "O time confia",
+    "no líder que",
+    "[cumpre o combinado.]"
+   ],
+   "text": "Discurso inspira por um dia. Combinado cumprido sustenta o ano.",
+   "cta": "Salve e envie para outro gestor",
+   "photo": "../../../assets/fotos/1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ.jpg",
+   "zoom": 5,
+   "focus": 0.215,
+   "focus_x": 0.45
+  }
+ ]
+}
