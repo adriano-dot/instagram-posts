@@ -1,0 +1,53 @@
+{
+  "slides": [
+    {
+      "kicker": "Receita imprevisível",
+      "title": ["Por que sua empresa", "vende bem num mês", "!e mal no outro?"],
+      "body": "O erro mais comum do dono que vive na [montanha-russa] das vendas.",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O ciclo",
+      "title": ["O mês bom", "[esconde] o problema."],
+      "body": "Mês bom: todo mundo fechando, ninguém prospecta. Mês seguinte: a agenda esvazia e começa a correria. A queda de hoje foi plantada [no mês anterior]."
+    },
+    {
+      "bg": "light",
+      "kicker": "Erro 1",
+      "title": ["Prospectar só", "quando [falta] cliente."],
+      "body": "Prospecção não é plano de emergência. Sem rotina diária de gerar oportunidades, o funil seca e o resultado vem em [ondas]."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Erro 2",
+      "title": ["Depender de", "[quem] vende."],
+      "body": "Se a venda depende do dono ou do vendedor estrela, a receita sobe e desce com a agenda, o ânimo e as férias deles. Previsibilidade vem de [processo]."
+    },
+    {
+      "bg": "light",
+      "kicker": "Erro 3",
+      "title": ["Olhar só o", "[faturamento]."],
+      "body": "Faturamento é o placar de um jogo que já acabou. Quem acompanha leads, reuniões e propostas toda semana vê a queda [antes] de ela chegar."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Na prática",
+      "title": ["Para vender", "[todo mês]:"],
+      "items": [
+        "Meta de [oportunidades] por semana",
+        "Prospecção [diária], até no mês bom",
+        "Funil com etapas e [conversão]",
+        "Reunião [semanal] de números"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Vendas é processo",
+      "title": ["Receita previsível", "!não é sorte."],
+      "body": "Quer descobrir onde seu funil está oscilando?\nComente [PREVISÍVEL].",
+      "photo": "../../assets/fotos/banco/business-team-meeting_3.jpg"
+    }
+  ]
+}
