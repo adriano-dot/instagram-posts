@@ -1,0 +1,65 @@
+{
+  "slides": [
+    {
+      "kicker": "CRM e gestão",
+      "title": ["Seu CRM é agenda", "!ou ferramenta de gestão?"],
+      "body": "6 sinais de que ele virou só uma [lista de contatos] cara.",
+      "photo": "../../assets/fotos/banco/sales-team_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O problema",
+      "title": ["CRM pago,", "decisão no [achismo]."],
+      "body": "A empresa paga a ferramenta, o time preenche quando lembra e, na reunião, a pergunta continua sem resposta: “quanto vamos vender este mês?”"
+    },
+    {
+      "bg": "light",
+      "kicker": "Checklist · parte 1",
+      "title": ["Seu CRM é só", "[agenda] se:"],
+      "items": [
+        "O vendedor só atualiza [depois] que fecha",
+        "As etapas do funil não têm [critério] de passagem",
+        "Negócio parado há semanas não gera [alerta]"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Checklist · parte 2",
+      "title": ["E fica pior", "[quando]:"],
+      "items": [
+        "Cada vendedor usa o CRM do [seu jeito]",
+        "Você pede relatório em [planilha] por fora",
+        "A venda é perdida e ninguém registra o [motivo]"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "A virada",
+      "title": ["CRM de gestão", "responde [3 perguntas]:"],
+      "items": [
+        "Quantas oportunidades temos [em cada etapa]?",
+        "Onde estamos [perdendo] mais negócios?",
+        "Quanto devemos fechar [neste mês]?"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Na prática",
+      "title": ["Para virar", "!ferramenta de gestão"],
+      "items": [
+        "Etapas com [critério] de entrada e saída",
+        "Campo obrigatório de [motivo de perda]",
+        "[Próximo passo] com data em todo negócio",
+        "Dashboard revisado na [reunião semanal]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Arquitetura Comercial",
+      "title": ["CRM é para decidir,", "!não para lembrar."],
+      "body": "Quer descobrir onde seu funil está travando?\nComente [CRM] que te enviamos o Diagnóstico gratuito.",
+      "photo": "../../assets/fotos/banco/entrepreneur-laptop_3.jpg"
+    }
+  ]
+}

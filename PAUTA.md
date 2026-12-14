@@ -1,4 +1,4 @@
-# Pauta da semana — @saleselevatoroficial (04 a 17/12/2026)
+# Pauta da semana — @saleselevatoroficial (04 a 21/12/2026)
 Se houver uma linha para a data de hoje, use este tema, formato e CTA (pode ajustar a copy com base na análise do dia).
 Publicação: 17h40.
 
@@ -18,3 +18,7 @@ Publicação: 17h40.
 | Ter 15/12 | Prospecção | "Você manda a mesma mensagem para todo lead?" — TAV: texto, áudio e vídeo na prospecção | Passo a passo | Comente TAV |
 | Qua 16/12 | Fechamento | "O que acontece nas 24h depois da sua reunião de vendas?" — follow-up pós-reunião | Antes x depois | Comente PROPOSTA |
 | Qui 17/12 | Erros do empresário | "Você delegou o comercial ou só largou?" — delegar x delargar | Opinião contrária | Comente DIAGNÓSTICO |
+| Sex 18/12 | Time comercial | "Vendedor novo sem onboarding é vendedor perdido" — as primeiras semanas do contratado | Passo a passo | Comente ONBOARDING |
+| Sáb 19/12 | Pré-vendas / SDR IA | "A IA vai substituir o vendedor?" — mitos sobre IA no comercial | Mito x verdade | Comente IA |
+| Dom 20/12 | Erros do empresário | "Sua meta de 2027 já está quebrada por etapa do funil?" — planejamento comercial do ano | Pergunta e resposta | Comente 2027 |
+| Seg 21/12 | CRM e indicadores | "Meta anual sem meta semanal é só desejo" — os números da semana | Checklist | Comente META |
