@@ -346,7 +346,10 @@ def rich_line(d, x, y, line, f, fi, col=WHITE, block=WINE, fib=None):
         if part.startswith("["):
             t = part[1:-1]
             bb = d.textbbox((x, y), t, font=fib)
-            d.rectangle([bb[0] - 12, bb[1] - int(f.size * 0.16), bb[2] + 14, bb[3] + int(f.size * 0.14)], fill=block)
+            # altura do bloco fixa pela fonte (ascendente "Hl" a descendente "g"), igual em todos os slides,
+            # em vez da altura de cada palavra (que deixava blocos de tamanhos diferentes e invadindo a linha de cima)
+            ref = d.textbbox((x, y), "Hlg", font=fib)
+            d.rectangle([bb[0] - 12, ref[1] - int(f.size * 0.09), bb[2] + 14, ref[3] + int(f.size * 0.07)], fill=block)
             d.text((x, y), t, font=fib, fill=col)
             x += d.textlength(t, font=fib)
         elif part.startswith("*"):
@@ -436,14 +439,17 @@ def template_a(s, base):
             continue
         if ln.startswith("[") and ln.endswith("]") and ln.count("[") == 1:
             t = ln[1:-1]
-            y += int(size * 0.18)
+            y += int(size * s.get("solo_gap", 0.3))  # respiro para o bloco não encostar nas descendentes (g, p, ç) da linha de cima
             bb = d.textbbox((x, y), t, font=fb)
             d.rectangle([x - 12, bb[1] - int(big * 0.17), bb[2] + 22, bb[3] + int(big * 0.15)], fill=WINE)
             d.text((x, y), t, font=fb, fill=WHITE)
             y += int(big * 1.0)
             continue
+        inline = "[" in ln
+        if inline:  # respiro para o bloco vinho não encostar nas letras da linha de cima nem da de baixo
+            y += int(size * s.get("block_gap", 0.2))
         rich_line(d, x, y, ln, f, fi, fib=fib)
-        y += lh
+        y += lh + (int(size * s.get("block_gap", 0.2)) if inline else 0)
     return img
 
 
