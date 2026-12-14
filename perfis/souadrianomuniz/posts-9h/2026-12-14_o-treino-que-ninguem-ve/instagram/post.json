@@ -1,11 +1,11 @@
 {
  "automacao": "post do dia 9h",
  "data": "2026-12-14",
- "formato": "carrossel (6 slides)",
+ "formato": "carrossel (7 slides)",
  "linha": "Saúde, corpo e mente (segunda: direção da semana)",
- "tema": "A graduação todo mundo vê. O treino, quase ninguém.",
+ "tema": "Ninguém se gradua sozinho. A graduação todo mundo vê; o treino, quase ninguém.",
  "fotos": [
-  "20261213_132323.jpg (1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC) — Adriano sorrindo, abraçando o professor e segurando o certificado de graduação no Muay Thai (Shogun Team), camiseta preta (pasta 9h > Muay Thai, foto nova de 13/12)"
+  "graduacao-muaythai-professores.jpg — enviada pelo Adriano na conversa em 14/12 (pedido: usar esta foto da graduação): Adriano com o certificado ao lado de três professores da Shogun Team. Substitui 20261213_132323 (1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC)."
  ],
  "size": [
   1080,
@@ -14,32 +14,29 @@
  "slides": [
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
    "handle": true,
-   "zoom": 1.6,
-   "focus_x": 0.0,
-   "focus": 0.36,
-   "dark": 0.52,
-   "grad": 0.95,
-   "grad_reach": 0.9,
-   "text_width": 0.5,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.0,
+   "dark": 0.48,
+   "grad": 0.6,
+   "grad_reach": 0.7,
+   "text_width": 0.9,
+   "top": 0.12,
    "lines": [
-    "A graduação",
-    "todo mundo",
-    "vê.",
-    "---",
-    "O treino,",
-    "quase",
-    "[ninguém.]"
+    "Ninguém se",
+    "gradua",
+    "[sozinho.]"
    ]
   },
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
    "handle": true,
    "zoom": 1.6,
-   "focus_x": 0.1,
-   "focus": 0.36,
+   "focus_x": 0.15,
+   "focus": 0.25,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
@@ -49,38 +46,36 @@
     "minha graduação",
     "no Muay Thai.",
     "---",
-    "Foi rápido:",
-    "um abraço e um",
-    "[certificado.]"
+    "Do meu lado,",
+    "os [professores.]"
    ]
   },
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
    "handle": true,
    "zoom": 1.6,
-   "focus_x": 0.1,
-   "focus": 0.36,
+   "focus_x": 0.15,
+   "focus": 0.25,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
    "top": 0.3,
    "lines": [
-    "O que me levou",
-    "até ali não foi",
-    "o dia da prova.",
+    "A graduação",
+    "todo mundo vê.",
     "---",
-    "Foram os treinos",
-    "*comuns.*~"
+    "O treino,",
+    "quase [ninguém.]"
    ]
   },
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
    "handle": true,
    "zoom": 1.6,
-   "focus_x": 0.1,
-   "focus": 0.36,
+   "focus_x": 0.15,
+   "focus": 0.25,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
@@ -97,11 +92,29 @@
   },
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
    "handle": true,
    "zoom": 1.6,
-   "focus_x": 0.1,
-   "focus": 0.36,
+   "focus_x": 0.15,
+   "focus": 0.25,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "E em cada",
+    "um deles, tinha",
+    "alguém corrigindo",
+    "a minha *guarda.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.15,
+   "focus": 0.25,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
@@ -118,22 +131,22 @@
   },
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo": "../../../assets/fotos/graduacao-muaythai-professores.jpg",
    "handle": true,
    "zoom": 1.6,
-   "focus_x": 0.1,
-   "focus": 0.36,
+   "focus_x": 0.15,
+   "focus": 0.25,
    "blur": 18,
    "dark": 0.6,
    "text_width": 0.8,
    "top": 0.3,
    "lines": [
     "Esta semana,",
-    "não espere",
-    "o dia da prova.",
+    "faça o treino",
+    "de hoje.",
     "---",
-    "Faça o treino",
-    "de [hoje.]"
+    "E valorize",
+    "quem te [corrige.]"
    ]
   }
  ]
