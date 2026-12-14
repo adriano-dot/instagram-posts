@@ -1,0 +1,103 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-14",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "O resultado é a graduação; a rotina do gestor é o treino: 5 rotinas semanais que ninguém aplaude",
+ "ligacao_instagram": "mesmo dia do post 'A graduação todo mundo vê. O treino, quase ninguém.' — no LinkedIn, o ângulo de gestão: resultado do mês vem das rotinas semanais do gestor",
+ "fotos": [
+  "20261213_132323.jpg (1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC) — Adriano sorrindo na graduação do Muay Thai (pasta 9h > Muay Thai)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "O treino que ninguem ve - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Gestão de empresas",
+   "title": [
+    "O resultado do mês",
+    "é a graduação.",
+    "[A rotina é o treino.]"
+   ],
+   "subtitle": "5 rotinas semanais do gestor que ninguém aplaude, mas que sustentam o resultado.",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.0,
+   "focus": 0.33,
+   "focus_x": 0.5
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "A reunião semanal",
+    "de indicadores."
+   ],
+   "text": "Olhar os números toda semana, não só no fechamento. Quem olha só no fim do mês descobre o problema quando não dá mais tempo."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "A conversa individual",
+    "com cada liderado."
+   ],
+   "text": "Uma conversa curta toda semana evita a conversa difícil de três meses depois."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "O acompanhamento",
+    "das atividades."
+   ],
+   "text": "Meta é o resultado. Atividade é o treino. Acompanhar a atividade é o que permite corrigir antes do fechamento."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "O treinamento",
+    "do time."
+   ],
+   "text": "Simulação, escuta de ligação, revisão de proposta. Time que só treina na frente do cliente aprende caro."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "A revisão da",
+    "própria agenda."
+   ],
+   "text": "Se a agenda do gestor é só apagar incêndio, ninguém está cuidando do que evita o próximo."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Por onde começar"
+   ],
+   "items": [
+    "Escolha uma dessas rotinas, não as cinco.",
+    "Coloque dia e horário fixos na agenda.",
+    "Repita por quatro semanas antes de avaliar.",
+    "Conte para o time o que vai mudar e por quê."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "Ninguém vê",
+    "o treino.",
+    "[Todo mundo vê o resultado.]"
+   ],
+   "text": "Gestão é o treino que acontece toda semana, mesmo quando ninguém está olhando.",
+   "cta": "Salve e envie para outro gestor",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "zoom": 4,
+   "focus": 0.33,
+   "focus_x": 0.5
+  }
+ ]
+}

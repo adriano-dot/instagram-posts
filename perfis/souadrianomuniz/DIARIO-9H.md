@@ -14,6 +14,7 @@ Pasta raiz: "Instagram souadrianomuniz - Fotos para o post das 9h" (id 1InGRllOI
 | Eventos e palestras | 12J4JWt1MraZ6n6-ArSZ7ZeZhi-MSrbUh | aprendizado, autoridade, networking |
 | Trajetória (TBT) | 1rmPSlZbjY9zoyBzeor0uKIoFBnjbqV5X | jornada, começo, virada |
 | Outros | 1arwU8F2lnNO6Z658uQIWq_58c23Dp6Wa | livre |
+| Muay Thai (criada pelo Adriano em 13/12) | 1TeG9vMggjm5dWhoz8qCn4Ygf-YNdDV_U | treino, disciplina, saúde; graduação de 13/12 (há fotos com crianças e com família: não usar rostos de crianças desta pasta) |
 O Adriano pode criar novas subpastas: liste tudo que estiver dentro da pasta raiz (search_files com `'1InGRllOICZRWIbX4kzpZp5A70R85i1RI' in ancestors`).
 
 Regra de escolha, todo dia:
@@ -75,3 +76,5 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 2026-12-12 (LinkedIn, pedido do Adriano às 17:30Z) | carrossel documento 8 páginas | Gestão de empresas | Empresa que depende do dono: 5 sinais e por onde começar | 1jpXvt70cQ1_xb_33NV21Ll9KyG7Rsoem (adriano-summit-02) | 2026-12-12T17:33Z
 2026-12-13 | imagem única | Pessoal/mentalidade (domingo) | Confiança não vem antes de começar. Vem de cumprir o que prometi a mim. | 1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ (adriano-summit-05, pasta 9h > Eventos e palestras > Acelerador Summit 2026 - Adriano; sem fotos novas) | 2026-12-13T11:48Z
 2026-12-13 (LinkedIn) | carrossel documento 8 páginas | Gestão de pessoas | Confiança do time não se pede. Se cumpre: 5 combinados que o líder não pode quebrar | 1gi-OKDnjz1aZlWvvv-5mT-ztAW1YDyZZ (adriano-summit-05) | 2026-12-13T11:48Z
+2026-12-14 | carrossel 6 slides | Saúde, corpo e mente (segunda: direção da semana) | A graduação todo mundo vê. O treino, quase ninguém. | 1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC (20261213_132323, pasta 9h > Muay Thai, foto nova: abraço com o professor e certificado) | 2026-12-14T11:53Z
+2026-12-14 (LinkedIn) | carrossel documento 8 páginas | Gestão de empresas | O resultado do mês é a graduação. A rotina é o treino: 5 rotinas semanais do gestor | 1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC | 2026-12-14T11:53Z

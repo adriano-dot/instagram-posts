@@ -1,0 +1,140 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-14",
+ "formato": "carrossel (6 slides)",
+ "linha": "Saúde, corpo e mente (segunda: direção da semana)",
+ "tema": "A graduação todo mundo vê. O treino, quase ninguém.",
+ "fotos": [
+  "20261213_132323.jpg (1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC) — Adriano sorrindo, abraçando o professor e segurando o certificado de graduação no Muay Thai (Shogun Team), camiseta preta (pasta 9h > Muay Thai, foto nova de 13/12)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.36,
+   "dark": 0.52,
+   "grad": 0.95,
+   "grad_reach": 0.9,
+   "text_width": 0.5,
+   "lines": [
+    "A graduação",
+    "todo mundo",
+    "vê.",
+    "---",
+    "O treino,",
+    "quase",
+    "[ninguém.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.1,
+   "focus": 0.36,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Ontem recebi",
+    "minha graduação",
+    "no Muay Thai.",
+    "---",
+    "Foi rápido:",
+    "um abraço e um",
+    "[certificado.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.1,
+   "focus": 0.36,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "O que me levou",
+    "até ali não foi",
+    "o dia da prova.",
+    "---",
+    "Foram os treinos",
+    "*comuns.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.1,
+   "focus": 0.36,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Os dias de",
+    "cansaço, de",
+    "agenda cheia,",
+    "de pouca vontade.",
+    "---",
+    "Foi neles que",
+    "a graduação [veio.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.1,
+   "focus": 0.36,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Na empresa",
+    "é igual.",
+    "---",
+    "O resultado",
+    "que aparece",
+    "nasce na",
+    "[rotina.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1BqNh6DY9-KtgZvSo_b7eGthRMUNcbxjC.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.1,
+   "focus": 0.36,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Esta semana,",
+    "não espere",
+    "o dia da prova.",
+    "---",
+    "Faça o treino",
+    "de [hoje.]"
+   ]
+  }
+ ]
+}
