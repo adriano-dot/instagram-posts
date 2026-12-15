@@ -1,0 +1,75 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-15",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "Feedback que só aparece no erro ensina o time a se esconder: 5 práticas para o feedback virar caminho",
+ "ligacao_instagram": "mesmo tema do post das 9h ('Feedback que só aparece no erro ensina o time a se esconder.'), no ângulo de prática de gestão",
+ "fotos": [
+  "G4 Traction v2_407c79d5… (1xxOeQsTfLQLTiN7iOfz-d7Zmkk7gtJub) — Adriano de perfil falando ao microfone, blazer claro"
+ ],
+ "size": [1080, 1350],
+ "pdf": "Feedback que so aparece no erro - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Gestão de pessoas",
+   "title": ["Feedback que só", "aparece no erro", "[ensina o time a se esconder.]"],
+   "subtitle": "5 práticas para o feedback mostrar o caminho, e não só o tropeço.",
+   "photo": "../../../assets/fotos/1xxOeQsTfLQLTiN7iOfz-d7Zmkk7gtJub.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.0,
+   "focus": 0.22,
+   "focus_x": 0.5
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": ["Elogie o que", "foi bem feito."],
+   "text": "Com nome e com exemplo. \"Bom trabalho\" não ensina nada. \"A forma como você conduziu a objeção de preço\" mostra o que repetir."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": ["Dê feedback perto", "do acontecimento."],
+   "text": "Feedback guardado para a avaliação do semestre chega tarde demais para mudar alguma coisa."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": ["Fale do fato,", "não da pessoa."],
+   "text": "\"Você é desorganizado\" fecha a conversa. \"O relatório chegou sem os números da semana\" abre."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": ["Pergunte antes", "de concluir."],
+   "text": "Muitas vezes o que parece descuido é falta de processo, de ferramenta ou de uma decisão que estava parada com o gestor."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": ["Combine o próximo", "passo."],
+   "text": "Feedback sem combinado vira desabafo. Termine com o que muda, até quando e como você vai acompanhar."
+  },
+  {
+   "t": "L_list",
+   "title": ["Por onde começar"],
+   "items": [
+    "Hoje, faça um elogio específico a alguém do time.",
+    "Nesta semana, troque um \"por que não fez?\" por \"o que te travou?\".",
+    "Anote o combinado de cada conversa de feedback.",
+    "Na semana seguinte, volte ao combinado."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": ["Time que só ouve", "sobre o erro", "[aprende a esconder o erro.]"],
+   "text": "Feedback bom mostra o caminho para repetir o que deu certo, e não só aponta o que deu errado.",
+   "cta": "Salve e envie para outro gestor",
+   "photo": "../../../assets/fotos/1xxOeQsTfLQLTiN7iOfz-d7Zmkk7gtJub.jpg",
+   "zoom": 1.6,
+   "focus": 0.2,
+   "focus_x": 0.45
+  }
+ ]
+}

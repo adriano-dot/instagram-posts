@@ -1,0 +1,37 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-15",
+ "formato": "imagem única",
+ "linha": "Gestão de pessoas (terça)",
+ "tema": "Feedback que só aparece no erro ensina o time a se esconder.",
+ "fotos": [
+  "G4 Traction v2_407c79d5… (1xxOeQsTfLQLTiN7iOfz-d7Zmkk7gtJub) — Adriano de perfil falando ao microfone, blazer claro, plateia desfocada ao fundo (acervo FOTOS.md > Fotos Eventos/G4 Traction; sem fotos novas na pasta 9h; as não usadas da pasta 9h são de Muay Thai, linha de ontem, com crianças em primeiro plano)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1xxOeQsTfLQLTiN7iOfz-d7Zmkk7gtJub.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.1,
+   "dark": 0.42,
+   "text_width": 0.5,
+   "lines": [
+    "Feedback",
+    "que só aparece",
+    "no erro",
+    "---",
+    "ensina o time",
+    "a se",
+    "[esconder.]"
+   ],
+   "grad": 0.92,
+   "grad_reach": 0.85
+  }
+ ]
+}
