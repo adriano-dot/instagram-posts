@@ -1,0 +1,52 @@
+{
+  "slides": [
+    {
+      "kicker": "Prospecção",
+      "title": ["Você manda a mesma", "!mensagem para todo lead?"],
+      "body": "Texto, áudio e vídeo: o [TAV] em 4 passos.",
+      "photo": "../../assets/fotos/banco/business-phone-call_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O erro comum",
+      "title": ["Copiar e colar", "não é [prospecção]."],
+      "body": "O lead percebe a mensagem genérica logo na primeira linha. E o que parece disparo em massa é ignorado como disparo em massa."
+    },
+    {
+      "bg": "light",
+      "kicker": "Passo 1 · Texto",
+      "title": ["Abra com [contexto],", "não com o produto."],
+      "body": "Cite algo real da empresa do lead: o segmento, um desafio comum do setor ou algo que ele publicou. Termine com uma pergunta simples."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Passo 2 · Áudio",
+      "title": ["Um áudio curto mostra", "que [tem gente] ali."],
+      "body": "Tom de conversa, sem roteiro decorado. Retome a pergunta do texto e diga por que você chamou essa pessoa."
+    },
+    {
+      "bg": "light",
+      "kicker": "Passo 3 · Vídeo",
+      "title": ["Vídeo personalizado", "para quem [tem fit]."],
+      "body": "Grave para os leads com mais potencial: fale o nome, mostre que conhece o negócio e faça um convite claro para conversar."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Passo 4 · Registro",
+      "title": ["Anote tudo", "no [CRM]."],
+      "items": [
+        "Qual [formato] foi enviado",
+        "Qual formato teve [resposta]",
+        "Qual é o [próximo passo] e quando"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Método TAV",
+      "title": ["Mensagem genérica,", "!resposta nenhuma."],
+      "body": "Quer o roteiro TAV de texto, áudio e vídeo para o seu time?\nComente [TAV] que te enviamos.",
+      "photo": "../../assets/fotos/banco/business-team-meeting_2.jpg"
+    }
+  ]
+}
