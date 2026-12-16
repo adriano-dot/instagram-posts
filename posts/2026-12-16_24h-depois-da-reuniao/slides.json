@@ -1,0 +1,56 @@
+{
+  "slides": [
+    {
+      "kicker": "Fechamento",
+      "title": ["O que acontece 24h", "!depois da sua reunião?"],
+      "body": "Antes x depois do [follow-up].",
+      "photo": "../../assets/fotos/banco/coworkers-office_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Antes",
+      "title": ["A reunião foi ótima.", "Depois, [silêncio]."],
+      "body": "O vendedor promete mandar a proposta \"amanhã\" e só lembra dela três dias depois. Enquanto isso, o cliente esfria."
+    },
+    {
+      "bg": "light",
+      "kicker": "Antes",
+      "title": ["Proposta genérica,", "sem [próximo passo]."],
+      "items": [
+        "PDF padrão, [igual] para todo cliente",
+        "Nenhuma [data] combinada para a decisão",
+        "Follow-up com \"e aí, [conseguiu ver]?\""
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Depois",
+      "title": ["O próximo passo sai", "[marcado] da reunião."],
+      "body": "Antes de desligar, combine dia e horário para apresentar a proposta. E garanta que quem decide esteja nessa conversa."
+    },
+    {
+      "bg": "light",
+      "kicker": "Depois",
+      "title": ["Resumo e proposta", "no [mesmo dia]."],
+      "items": [
+        "Resumo com as [dores] que o cliente contou",
+        "Proposta ligada a essas dores, [não ao catálogo]",
+        "Tudo no [CRM], com a próxima data"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "A diferença",
+      "title": ["Muita venda morre", "no [silêncio]."],
+      "body": "Não por falta de interesse do cliente. Por falta de [processo] depois da reunião."
+    },
+    {
+      "bg": "orange",
+      "kicker": "Follow-up pós-reunião",
+      "title": ["Reunião boa sem follow-up", "!é venda perdida."],
+      "body": "Quer o modelo de resumo pós-reunião para o seu time?\nComente [PROPOSTA] que te enviamos.",
+      "photo": "../../assets/fotos/banco/business-handshake_1.jpg"
+    }
+  ]
+}
