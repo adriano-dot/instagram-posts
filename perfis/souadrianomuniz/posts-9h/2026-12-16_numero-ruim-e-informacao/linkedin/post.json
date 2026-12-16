@@ -1,0 +1,102 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-16",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "Número ruim não é sentença, é informação: 5 perguntas antes de cobrar o time",
+ "ligacao_instagram": "mesmo tema do post das 9h ('Número ruim não é sentença. É informação.'), no ângulo de rotina de gestão",
+ "fotos": [
+  "G4 Traction v2_8a978f70… (1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi) — Adriano sorrindo, camisa branca, crachá G4 Traction"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Numero ruim nao e sentenca - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Gestão de empresas",
+   "title": [
+    "Número ruim",
+    "não é sentença.",
+    "[É informação.]"
+   ],
+   "subtitle": "5 perguntas para fazer antes de cobrar o time.",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.0,
+   "focus": 0.25,
+   "focus_x": 0.5
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "Onde exatamente",
+    "o número travou?"
+   ],
+   "text": "\"Vendemos pouco\" não diz nada. Lead, reunião, proposta ou fechamento: cada etapa pede uma ação diferente."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "Desde quando?"
+   ],
+   "text": "Uma semana ruim é ruído. Três semanas na mesma direção é tendência. A resposta muda o tamanho da reação."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "Com quem?"
+   ],
+   "text": "O problema é do time inteiro ou de uma pessoa, um canal, um produto? Cobrar todos pelo que é de um desgasta quem está entregando."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "O que mudou",
+    "antes de cair?"
+   ],
+   "text": "Preço, campanha, processo, pessoa nova, prioridade do gestor. Quase sempre a queda tem uma causa anterior."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Qual parte",
+    "é minha?"
+   ],
+   "text": "Meta sem clareza, decisão parada, ferramenta que não chegou. Antes de cobrar o time, olho o que dependia de mim."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Como levar isso",
+    "para a reunião"
+   ],
+   "items": [
+    "Leve o número por etapa, não só o total.",
+    "Faça as perguntas antes de apontar culpados.",
+    "Saia com uma ação, um dono e um prazo.",
+    "Na semana seguinte, olhe se a ação mexeu no número."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "Número lido com calma",
+    "vira decisão.",
+    "[Lido com raiva, vira desculpa.]"
+   ],
+   "text": "Indicador existe para mostrar onde agir, não para escolher em quem descarregar.",
+   "cta": "Salve e envie para outro gestor",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "zoom": 1.6,
+   "focus": 0.2,
+   "focus_x": 0.5
+  }
+ ]
+}

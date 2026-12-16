@@ -1,0 +1,134 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-16",
+ "formato": "carrossel (6 slides)",
+ "linha": "Gestão de empresas (quarta)",
+ "tema": "Número ruim não é sentença. É informação.",
+ "fotos": [
+  "G4 Traction v2_8a978f70… (1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi) — Adriano sorrindo, camisa branca, crachá G4 Traction, conversando à mesa (acervo FOTOS.md > Fotos Eventos/G4 Traction; sem fotos novas na pasta 9h; as fotos do Adriano da pasta 9h já foram usadas nos últimos 30 dias, exceto Muay Thai, tema de segunda)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.12,
+   "dark": 0.45,
+   "text_width": 0.44,
+   "grad": 0.92,
+   "grad_reach": 0.85,
+   "lines": [
+    "Número ruim",
+    "não é",
+    "sentença.",
+    "---",
+    "É",
+    "[informação.]"
+   ],
+   "big": 1.15,
+   "top": 0.2
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.45,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Quando o mês",
+    "aperta, a primeira",
+    "reação é emoção.",
+    "---",
+    "Culpa, cobrança,",
+    "[pressa.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.45,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Emoção decide",
+    "rápido.",
+    "---",
+    "Quase sempre,",
+    "[errado.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.45,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Antes de cobrar",
+    "alguém, eu pergunto:",
+    "---",
+    "o que esse número",
+    "está me [mostrando?]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.45,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Onde travou?",
+    "Em qual etapa?",
+    "Com quem?",
+    "Desde [quando?]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.45,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Número lido",
+    "com calma",
+    "vira decisão.",
+    "---",
+    "Lido com raiva,",
+    "vira [desculpa.]"
+   ]
+  }
+ ]
+}
