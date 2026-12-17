@@ -1,0 +1,79 @@
+{
+  "slides": [
+    {
+      "kicker": "Erros do empresário",
+      "title": [
+        "Você delegou o comercial",
+        "!ou só largou?"
+      ],
+      "body": "Delegar x [delargar].",
+      "photo": "../../assets/fotos/banco/businessman-thinking_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "A cena comum",
+      "title": [
+        "Contratou um vendedor.",
+        "E [saiu de cena]."
+      ],
+      "body": "Passou a carteira, a meta e a senha do CRM. Três meses depois, descobre pelo caixa que as vendas não vieram."
+    },
+    {
+      "bg": "light",
+      "kicker": "Opinião",
+      "title": [
+        "O problema não é",
+        "[delegar]."
+      ],
+      "body": "É entregar o comercial sem processo, sem rotina e sem número para acompanhar. Isso não é delegar. É [delargar]."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Sinais",
+      "title": [
+        "Sinais de que você",
+        "[só largou]."
+      ],
+      "items": [
+        "Você só sabe das vendas no [fim do mês]",
+        "Cada vendedor vende do [seu jeito]",
+        "Não existe reunião [semanal] de números",
+        "Se alguém sai, [ninguém sabe] o que ficou"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Delegar de verdade",
+      "title": [
+        "Delegar de verdade",
+        "tem [método]."
+      ],
+      "items": [
+        "Etapas do funil escritas e [o que fazer] em cada uma",
+        "Metas por etapa, [não só] de faturamento",
+        "Ritual semanal com os [números] na mesa",
+        "CRM atualizado para você ver [sem perguntar]"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Processo acima de talento",
+      "title": [
+        "Pessoas mentem.",
+        "[Números] não."
+      ],
+      "body": "\"Confie no processo e treine as pessoas.\"\n— Geovane Araújo, CEO e fundador"
+    },
+    {
+      "bg": "orange",
+      "kicker": "Diagnóstico Estratégico",
+      "title": [
+        "Delegar sem processo",
+        "!é delargar."
+      ],
+      "body": "Onde o seu comercial ficou sem dono?\nComente [DIAGNÓSTICO] que te enviamos o Diagnóstico gratuito.",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_3.jpg"
+    }
+  ]
+}
