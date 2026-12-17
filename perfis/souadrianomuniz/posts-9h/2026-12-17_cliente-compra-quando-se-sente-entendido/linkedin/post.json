@@ -1,0 +1,103 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-17",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "Cliente não compra porque você falou bem: 5 hábitos para escutar antes de apresentar",
+ "ligacao_instagram": "mesmo tema do post das 9h ('Cliente não compra porque eu falei bem. Compra porque se sentiu entendido.'), no ângulo de prática comercial para gestores e times de vendas",
+ "fotos": [
+  "G4 Traction v2_93a54dac… (1P72AiqjOlXqX7Mg2JSKQTeKOUTZvlgpu) — Adriano de perfil, blazer claro, escutando com atenção"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Cliente nao compra porque voce falou bem - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Vendas",
+   "title": [
+    "Cliente não compra",
+    "porque você falou bem.",
+    "[Compra porque se sentiu entendido.]"
+   ],
+   "subtitle": "5 hábitos para o vendedor escutar antes de apresentar.",
+   "photo": "../../../assets/fotos/1P72AiqjOlXqX7Mg2JSKQTeKOUTZvlgpu.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.0,
+   "focus": 0.3,
+   "focus_x": 0.5
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "Pergunte antes",
+    "de apresentar."
+   ],
+   "text": "Antes de mostrar o produto, entenda o cenário: o que o cliente quer resolver, desde quando e o que já tentou."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "Escute até",
+    "o fim."
+   ],
+   "text": "Quem já está pensando na resposta enquanto o cliente fala perde a parte mais importante: o que vem depois da primeira frase."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "Repita com",
+    "as palavras dele."
+   ],
+   "text": "\"Então, se eu entendi bem...\" mostra que você ouviu e corrige o rumo antes que a proposta saia errada."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "Descubra quem",
+    "decide e o que pesa."
+   ],
+   "text": "Prazo, orçamento, risco, outras pessoas na decisão. Sem isso, a proposta responde a uma pergunta que ninguém fez."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Apresente só",
+    "o que resolve."
+   ],
+   "text": "Depois de escutar, mostre o que conversa com a dor do cliente. O resto é catálogo, e catálogo ninguém compra."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Para o gestor comercial"
+   ],
+   "items": [
+    "Escute uma gravação ou acompanhe uma reunião do time nesta semana.",
+    "Observe quem falou mais: o vendedor ou o cliente.",
+    "Conte quantas perguntas foram feitas antes da apresentação.",
+    "Dê feedback sobre a escuta, não só sobre o fechamento."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "Proposta boa",
+    "não é discurso.",
+    "[É resposta.]"
+   ],
+   "text": "Quem pergunta mais e escuta até o fim entende o que o cliente precisa. E é isso que ele compra.",
+   "cta": "Salve e envie para o seu time comercial",
+   "photo": "../../../assets/fotos/1P72AiqjOlXqX7Mg2JSKQTeKOUTZvlgpu.jpg",
+   "zoom": 2.0,
+   "focus": 0.3,
+   "focus_x": 0.42
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-17",
+ "formato": "imagem única",
+ "linha": "Técnica (quinta)",
+ "tema": "Cliente não compra porque eu falei bem. Compra porque se sentiu entendido.",
+ "fotos": [
+  "G4 Traction v2_93a54dac… (1P72AiqjOlXqX7Mg2JSKQTeKOUTZvlgpu) — Adriano de perfil, blazer claro, escutando com atenção (acervo FOTOS.md > Fotos Eventos/G4 Traction; sem fotos novas na pasta 9h; as fotos do Adriano da pasta 9h já foram usadas nos últimos 30 dias e as de Muay Thai são de grupo, com crianças)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1P72AiqjOlXqX7Mg2JSKQTeKOUTZvlgpu.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.27,
+   "dark": 0.5,
+   "text_width": 0.5,
+   "grad": 0.92,
+   "grad_reach": 0.85,
+   "lines": [
+    "Cliente não",
+    "compra porque",
+    "eu falei bem.",
+    "---",
+    "Compra porque",
+    "se sentiu",
+    "[entendido.]"
+   ]
+  }
+ ]
+}
