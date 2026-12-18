@@ -1,0 +1,62 @@
+{
+  "slides": [
+    {
+      "kicker": "Time comercial",
+      "title": ["Seu vendedor novo", "!sabe o que fazer?"],
+      "body": "Sem onboarding, ele vira [vendedor perdido].",
+      "photo": "../../assets/fotos/banco/business-presentation_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "A cena comum",
+      "title": ["Contratou e jogou", "[na fogueira]."],
+      "body": "Lista de leads no primeiro dia, meta no fim do mês e nenhum roteiro no meio. Ele aprende errando. Com o [seu cliente]."
+    },
+    {
+      "bg": "light",
+      "kicker": "O custo",
+      "title": ["Quem aprende sozinho", "vende [do seu jeito]."],
+      "body": "Cada contratado cria o próprio script, a própria cadência e o próprio CRM. E a empresa volta a depender de [talento], não de processo."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Passo 1 · Semana 1",
+      "title": ["[Entender]", "antes de vender."],
+      "items": [
+        "Produto, cliente ideal e [problema que resolve]",
+        "Etapas do funil e o que fazer [em cada uma]",
+        "Ouvir ligações e reuniões [do time]",
+        "Como registrar [cada contato] no CRM"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Passo 2 · Semana 2",
+      "title": ["[Praticar]", "antes do cliente."],
+      "items": [
+        "Role-play das [objeções] mais comuns",
+        "Script e cadência [revisados] com o gestor",
+        "Primeiros contatos [acompanhados]"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Passo 3 · Semanas 3 e 4",
+      "title": ["Vender com", "[acompanhamento]."],
+      "items": [
+        "Metas por etapa, [não só] de fechamento",
+        "Conversa semanal [1 a 1] com o gestor",
+        "Feedback em cima de [ligações reais]",
+        "Ajuste do que [não funcionou]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Treinamento Comercial",
+      "title": ["Vendedor bom", "!se forma com método."],
+      "body": "Quer o passo a passo para o seu time?\nComente [ONBOARDING] que te enviamos.",
+      "photo": "../../assets/fotos/banco/business-team-meeting_1.jpg"
+    }
+  ]
+}
