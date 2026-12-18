@@ -1,0 +1,103 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-18",
+ "formato": "carrossel em documento (PDF, 8 páginas)",
+ "tema": "A primeira hora do gestor não é do WhatsApp: 5 hábitos para começar o dia com prioridade",
+ "ligacao_instagram": "mesmo tema do post das 9h ('Quem abre o dia no celular começa na agenda dos outros.'), no ângulo de rotina do gestor",
+ "fotos": [
+  "G4 Traction v2_560b0275… (1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a) — Adriano de blazer claro olhando o celular"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "A primeira hora do gestor - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Rotina do gestor",
+   "title": [
+    "Quem abre o dia",
+    "no WhatsApp",
+    "[começa na agenda dos outros.]"
+   ],
+   "subtitle": "5 hábitos para o gestor começar o dia pela prioridade, não pela notificação.",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "photo_h": 0.38,
+   "zoom": 1.3,
+   "focus": 0.3,
+   "focus_x": 0.3
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "Escreva a prioridade",
+    "antes da primeira mensagem."
+   ],
+   "text": "Uma só: o que precisa sair do papel hoje para a semana andar. Escrita, não só pensada."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "Separe urgente",
+    "de barulhento."
+   ],
+   "text": "Nem toda mensagem que chega cedo é urgente. Muitas são só a prioridade de outra pessoa chegando primeiro."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "Proteja um bloco",
+    "sem notificação."
+   ],
+   "text": "Reserve um tempo no começo do dia para a prioridade. Celular longe, conversas depois."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "Responda em",
+    "janelas, não o dia todo."
+   ],
+   "text": "Combine com o time horários para olhar mensagens. Quem responde tudo na hora vira a central de interrupções da empresa."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Feche o dia olhando",
+    "para a prioridade."
+   ],
+   "text": "Saiu do papel? Se não, o que travou? Essa pergunta organiza o dia seguinte melhor que qualquer aplicativo."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Para levar ao time"
+   ],
+   "items": [
+    "Combine quais assuntos pedem ligação e quais podem esperar a mensagem.",
+    "Defina janelas de resposta para os grupos internos.",
+    "Peça que cada pessoa diga sua prioridade do dia na reunião rápida da manhã.",
+    "Dê o exemplo: o time copia a rotina do gestor."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "O celular é",
+    "ferramenta.",
+    "[Não é chefe.]"
+   ],
+   "text": "Quando a prioridade vem antes da notificação, o dia trabalha para a empresa. E o time aprende a fazer o mesmo.",
+   "cta": "Salve e envie para quem lidera com você",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "zoom": 2.0,
+   "focus": 0.3,
+   "focus_x": 0.4
+  }
+ ]
+}

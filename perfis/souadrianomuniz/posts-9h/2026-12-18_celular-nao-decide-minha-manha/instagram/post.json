@@ -1,0 +1,140 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-18",
+ "formato": "carrossel (6 slides)",
+ "linha": "Rotina / pessoal (sexta)",
+ "tema": "Quem abre o dia no celular começa o dia na agenda dos outros.",
+ "fotos": [
+  "G4 Traction v2_560b0275… (1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a) — Adriano de blazer claro olhando o celular, crachá G4 (acervo FOTOS.md > Fotos Eventos/G4 Traction; sem fotos novas na pasta 9h; fotos do Adriano da pasta 9h já usadas nos últimos 30 dias, exceto Muay Thai, de grupo com crianças)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "handle": true,
+   "zoom": 1.2,
+   "focus_x": 0.17,
+   "focus": 0.3,
+   "dark": 0.45,
+   "text_width": 0.44,
+   "grad": 0.92,
+   "grad_reach": 0.85,
+   "big": 1.15,
+   "top": 0.2,
+   "lines": [
+    "Quem abre",
+    "o dia no",
+    "celular",
+    "---",
+    "começa na",
+    "agenda",
+    "dos [outros.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.3,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Notificação",
+    "é a prioridade",
+    "de alguém.",
+    "---",
+    "Nem sempre",
+    "a [minha.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.3,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Antes da primeira",
+    "mensagem, eu",
+    "me pergunto:",
+    "---",
+    "o que precisa",
+    "sair do papel",
+    "[hoje?]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.3,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Uma prioridade.",
+    "Escrita.",
+    "---",
+    "Antes de",
+    "responder o",
+    "[mundo.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.3,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Depois, sim,",
+    "o celular.",
+    "---",
+    "Mas agora",
+    "ele trabalha",
+    "para o meu [dia.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.3,
+   "focus": 0.2,
+   "blur": 18,
+   "dark": 0.6,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Sexta ainda",
+    "é dia útil.",
+    "---",
+    "Dá para fechar",
+    "a semana",
+    "no [comando.]"
+   ]
+  }
+ ]
+}
