@@ -1,0 +1,47 @@
+{
+  "slides": [
+    {
+      "kicker": "IA no comercial",
+      "title": ["A IA vai substituir", "!o vendedor?"],
+      "body": "3 mitos que confundem o dono na hora de [usar IA nas vendas].",
+      "photo": "../../assets/fotos/banco/entrepreneur-laptop_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 1",
+      "title": ["“A IA vai", "[substituir] o", "vendedor.”"],
+      "body": "Verdade: a IA assume o repetitivo: responder, qualificar e agendar. Quem conduz a negociação e [fecha] continua sendo gente."
+    },
+    {
+      "bg": "light",
+      "kicker": "Mito 2",
+      "title": ["“É só ligar a IA", "e [vender] mais.”"],
+      "body": "Verdade: a IA acelera o processo que já existe. Sem funil, critérios e playbook, ela só [automatiza a bagunça]."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 3",
+      "title": ["“Cliente não quer", "falar com [robô].”", "!Ele não quer esperar."],
+      "body": "Resposta rápida, clara e com passagem para um humano na hora certa vale mais que lead [esfriando] até amanhã."
+    },
+    {
+      "bg": "light",
+      "kicker": "Na prática",
+      "title": ["Onde a IA já", "[ajuda] hoje:"],
+      "items": [
+        "Responder o lead [na hora], 24h",
+        "Fazer as perguntas de [qualificação]",
+        "[Agendar] a reunião com o closer",
+        "Registrar tudo no [CRM]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "SDR IA",
+      "title": ["A IA prepara.", "!O vendedor fecha."],
+      "body": "Quer ver como um SDR IA responde, qualifica e agenda no seu WhatsApp?\nComente [IA].",
+      "photo": "../../assets/fotos/banco/business-handshake_3.jpg"
+    }
+  ]
+}
