@@ -17,10 +17,10 @@ Tipos:
             photo (opcional: imagem de banco de imagens em faixa no topo; photo_h em px, 380), focus/focus_x/zoom.
 - L_flow  : fluxo/processo desenhado (sem foto): title (linhas), steps [{"title": ..., "text": ...}, ...] (3 a 5),
             loop (true: seta de volta do último para o primeiro = ciclo), note (frase curta no fim, opcional).
-- L_list  : title (linhas), items [texto, ...] (numerados em vinho), bg.
+- L_list  : title (linhas), items [texto, ...] (numerados em vinho), bg, photo (opcional: faixa no topo; photo_h 300).
 - L_quote : lines (frase serifada grande; "[trecho]" = vinho), text (apoio), bg (padrão "dark").
 - L_close : title (linhas), text, cta (ex.: "Salve e envie para um sócio."), photo (opcional, retrato redondo do autor),
-            focus/focus_x/zoom, bg (padrão "dark").
+            focus/focus_x/zoom, bg (padrão "dark"), banner (opcional: imagem de banco de imagens ocupando a parte de baixo).
 Saída: 01.png, 02.png… e o PDF (documento para o LinkedIn) na pasta do post.json.
 """
 import json
@@ -254,7 +254,14 @@ def render(s, base, idx, total):
         if s.get("note"):
             para(d, s["note"], M, y - gap + 34, 30, sub if bg != "dark" else (220, 222, 226), maxw, 1.35, 600)
     elif t == "L_list":
-        y = rich_lines(d, s["title"], M, s.get("top", 300), s.get("size", 84), fg, maxw, 1.12) + 70
+        top0 = s.get("top", 300)
+        if s.get("photo"):
+            phh = s.get("photo_h", 300)
+            ph = fit_photo(s["photo"], base, maxw, phh, s.get("focus", 0.4), s.get("focus_x", 0.5), s.get("zoom", 1.0))
+            ph, mask = rounded(ph, 18)
+            img.paste(ph, (M, 160), mask)
+            top0 = s.get("top", 160 + phh + 70)
+        y = rich_lines(d, s["title"], M, top0, s.get("size", 84), fg, maxw, 1.12) + 70
         fN = serif(56, True, 600)
         for i, it in enumerate(s["items"], 1):
             d.text((M, y - 10), f"{i}", font=fN, fill=WINE)
@@ -280,6 +287,12 @@ def render(s, base, idx, total):
             d.rounded_rectangle([M, y, M + cw + 64, y + 84], 42, fill=WINE)
             d.text((M + 32, y + 22), s["cta"], font=fc, fill=(255, 255, 255))
             y += 84
+        if s.get("banner"):
+            btop = y + 70
+            bh2 = H - 160 - btop
+            ph = fit_photo(s["banner"], base, maxw, bh2, s.get("focus", 0.4), s.get("focus_x", 0.5), s.get("zoom", 1.0))
+            ph, mask = rounded(ph, 18)
+            img.paste(ph, (M, btop), mask)
         if s.get("photo"):
             r = 120
             ph = fit_photo(s["photo"], base, r * 2, r * 2, s.get("focus", 0.2), s.get("focus_x", 0.5), s.get("zoom", 1.0))

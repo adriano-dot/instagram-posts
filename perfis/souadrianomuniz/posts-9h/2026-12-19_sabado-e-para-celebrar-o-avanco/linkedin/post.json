@@ -6,7 +6,13 @@
  "ligacao_instagram": "mesmo tema do post das 9h ('Sábado não é para cobrar a semana. É para celebrar o avanço.'), no ângulo de gestão de pessoas",
  "fotos": [
   "Unsplash: 'Man presenting ideas on whiteboard to colleagues', Vitaly Gariev — https://unsplash.com/photos/man-presenting-ideas-on-whiteboard-to-colleagues-QiUWAuFleVg (Unsplash License) — capa",
-  "Unsplash: quadro branco com post-its em colunas, Paymo — https://unsplash.com/photos/a-white-board-with-sticky-notes-attached-to-it-JXyY3jRV9oI (Unsplash License) — slide 06"
+  "Unsplash: quadro branco com post-its em colunas, Paymo — https://unsplash.com/photos/a-white-board-with-sticky-notes-attached-to-it-JXyY3jRV9oI (Unsplash License) — slide 06",
+  "Unsplash: 'Diverse team collaborating on a project in an office', Vitaly Gariev — https://unsplash.com/photos/diverse-team-collaborating-on-a-project-in-an-office-PSksbOVDhWk (Unsplash License) — slide 02",
+  "Unsplash: reunião em mesa com laptops, Campaign Creators — https://unsplash.com/photos/man-standing-in-front-of-people-sitting-beside-table-with-laptop-computers-gMsnXqILjp4 (Unsplash License) — slide 03",
+  "Unsplash: 'Diverse team celebrating success at office desk', Vitaly Gariev — https://unsplash.com/photos/diverse-team-celebrating-success-at-office-desk-jPLvaZ06uy0 (Unsplash License) — slide 04",
+  "Unsplash: 'Team collaborating with sticky notes on glass wall', Vitaly Gariev — https://unsplash.com/photos/team-collaborating-with-sticky-notes-on-glass-wall-TSyD0nGc0Bs (Unsplash License) — slide 05",
+  "Unsplash: 'Team collaborating around a whiteboard in a modern office', Vitaly Gariev — https://unsplash.com/photos/team-collaborating-around-a-whiteboard-in-a-modern-office-K0aM-ztA76Q (Unsplash License) — slide 08",
+  "Unsplash: 'A diverse group of colleagues celebrating success in an office', Vitaly Gariev — https://unsplash.com/photos/a-diverse-group-of-colleagues-celebrating-success-in-an-office-Kxo17w7BurY (Unsplash License) — slide 09"
  ],
  "size": [
   1080,
@@ -38,7 +44,13 @@
     "o comportamento,",
     "não só o número."
    ],
-   "text": "O número fecha no fim do mês. O comportamento que leva até ele acontece toda semana. É ele que você quer ver repetido."
+   "text": "O número fecha no fim do mês. O comportamento que leva até ele é o que você quer ver repetido.",
+   "photo": "../../../assets/fotos/unsplash-PSksbOVDhWk.jpg",
+   "photo_h": 280,
+   "size": 74,
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "zoom": 1.0
   },
   {
    "t": "L_point",
@@ -46,7 +58,13 @@
    "title": [
     "Seja específico."
    ],
-   "text": "\"Bom trabalho\" some no dia seguinte. \"O follow-up que você fez na terça destravou a proposta\" ensina o caminho."
+   "text": "\"Bom trabalho\" some no dia seguinte. \"O follow-up que você fez na terça destravou a proposta\" ensina o caminho.",
+   "photo": "../../../assets/fotos/unsplash-gMsnXqILjp4.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.45,
+   "focus_x": 0.5,
+   "zoom": 1.0
   },
   {
    "t": "L_point",
@@ -55,7 +73,13 @@
     "Reconheça perto",
     "do acontecimento."
    ],
-   "text": "Elogio guardado para a reunião do mês perde força. Quanto mais perto do fato, mais ele vira referência."
+   "text": "Elogio guardado para a reunião do mês perde força. Quanto mais perto do fato, mais ele vira referência.",
+   "photo": "../../../assets/fotos/unsplash-jPLvaZ06uy0.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.25,
+   "focus_x": 0.5,
+   "zoom": 1.0
   },
   {
    "t": "L_point",
@@ -64,7 +88,13 @@
     "Compare a pessoa",
     "com ela mesma."
    ],
-   "text": "Nem todo mundo vai bater a meta do melhor vendedor. Mas todo mundo pode estar melhor do que estava há um mês."
+   "text": "Nem todo mundo vai bater a meta do melhor vendedor. Mas todo mundo pode estar melhor do que estava há um mês.",
+   "photo": "../../../assets/fotos/unsplash-TSyD0nGc0Bs.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.12,
+   "focus_x": 0.5,
+   "zoom": 1.1
   },
   {
    "t": "L_point",
@@ -117,7 +147,11 @@
     "Só reconheça o que foi real e observável.",
     "Mesmo critério para todo o time.",
     "Celebrar avanço é diferente de comemorar o esforço sem resultado."
-   ]
+   ],
+   "photo": "../../../assets/fotos/unsplash-K0aM-ztA76Q.jpg",
+   "photo_h": 300,
+   "size": 74,
+   "focus": 0.45
   },
   {
    "t": "L_close",
@@ -128,7 +162,9 @@
    ],
    "text": "Time que entende o que fez certo repete. Time que só ouve o que falta aprende a se defender.",
    "cta": "Salve e envie para quem lidera com você",
-   "top": 380
+   "top": 220,
+   "banner": "../../../assets/fotos/unsplash-Kxo17w7BurY.jpg",
+   "focus": 0.35
   }
  ]
 }
