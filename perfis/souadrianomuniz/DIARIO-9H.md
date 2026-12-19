@@ -50,14 +50,21 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
   Tipos: L_cover, L_point, L_list, L_quote, L_close, L_flow (fluxo desenhado). Confira a folha de contato: nada cortado, texto sem encostar na foto.
 - IMAGENS (pedido do Adriano em 19/12/2026): no LinkedIn usar BANCO DE IMAGENS, não fotos dele (nem na capa, nem no retrato do fecho).
   Temas das imagens: times (reunião, quadro branco, colaboração), processos e fluxos (post-its, planejamento, quadros, mesas de trabalho).
-  Fonte: a pasta "Banco de imagens (LinkedIn)" (id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB, dentro da pasta de fotos do 9h). Olhe e escolha
-  pelo tema; não repita a mesma imagem em 15 dias; nada de logos de outras empresas em destaque. Use na capa (L_cover com photo)
+  Pasta do Drive "Banco de imagens (LinkedIn)": id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB (dentro da pasta de fotos do 9h). Escolha pelo tema; não repita a mesma imagem em 15 dias; nada de logos de outras empresas em destaque. Use na capa (L_cover com photo)
   e, quando couber, em faixa no topo de um L_point (photo + photo_h).
   Processos e fluxos também entram DESENHADOS no carrossel: tipo L_flow do render_linkedin.py (passos em cartões com setas;
   loop=true para ciclo). Todo carrossel do LinkedIn deve ter pelo menos 1 slide L_flow quando o tema for processo/passo a passo.
   Se a pasta do banco estiver vazia: capa só tipográfica + L_flow, e avise no aviso final que o banco está vazio.
-  Esta automação não consegue baixar de sites de banco de imagens (images.unsplash.com e afins dão 403 no proxy; testado em 19/12)
-  e nunca gera imagem com IA. Nunca fotos de família/crianças no LinkedIn. A pasta "Banco de imagens (LinkedIn)" NÃO vale para o Instagram.
+  FONTE PRINCIPAL (escolha do Adriano em 19/12): UNSPLASH, baixado pela própria automação. Passo a passo:
+    1) WebSearch (allowed_domains ["unsplash.com"]) com termos do tema em inglês (ex.: "team meeting whiteboard", "sticky notes process",
+       "sales team office", "workflow planning"); 2) leia as páginas das fotos com o agente web-fetch e pegue o link direto
+       images.unsplash.com/photo-...; só fotos "Free to use under the Unsplash License" (NUNCA "Unsplash+"); 3) baixe com
+       `curl -sS -o <arquivo> "https://images.unsplash.com/photo-...?w=2000&q=80"` para assets/fotos/unsplash-<id>.jpg (fica fora do Git);
+    4) OLHE a imagem antes de usar; 5) registre no post.json (campo "fotos") o link da página, o fotógrafo e "Unsplash License".
+    Se o curl der 403 (domínio images.unsplash.com ainda não liberado em Configurações > Recursos), use a pasta do Drive abaixo
+    e, sem nada lá, capa só tipográfica + L_flow — e diga no aviso final que o download do Unsplash está bloqueado.
+  Fonte alternativa: a pasta do Drive "Banco de imagens (LinkedIn)" (imagens que o Adriano subir).
+  Nunca gerar imagem com IA. Nunca fotos de família/crianças no LinkedIn. A pasta "Banco de imagens (LinkedIn)" NÃO vale para o Instagram.
 - Texto do post (texto.txt): gancho de 1 a 2 linhas, desenvolvimento em parágrafos curtos/lista, 1 pergunta para gestores comentarem,
   pedido de salvar/compartilhar, 3 a 5 hashtags (#gestao #lideranca #vendas…). 150 a 250 palavras. Sem emoji em excesso.
 - Repositório: posts-9h/AAAA-MM-DD_slug/instagram/ (post.json, legenda.txt) e posts-9h/AAAA-MM-DD_slug/linkedin/ (post.json, texto.txt).
