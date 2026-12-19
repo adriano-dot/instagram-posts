@@ -1,0 +1,34 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-19",
+ "formato": "imagem única",
+ "linha": "Pessoal/mentalidade (sábado)",
+ "tema": "Sábado não é para cobrar a semana. É para celebrar o avanço.",
+ "fotos": [
+  "IMG-20260208-WA0032.jpg (1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp) — Adriano sorrindo de blazer claro segurando troféu V4, fundo vermelho V4 (acervo FOTOS.md > Fotos Trajetória/TBT/Fotos V4 Company; sem fotos novas na pasta 9h; fotos do Adriano da pasta 9h já usadas nos últimos 30 dias e as de Muay Thai são de grupo, com crianças)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp.jpg",
+   "handle": true,
+   "zoom": 1.75,
+   "focus_x": 0.05,
+   "focus": 0.14,
+   "dark": 0.62,
+   "text_width": 0.45,
+   "grad": 0.92,
+   "grad_reach": 0.85,
+   "lines": [
+    "Sábado não",
+    "é para cobrar",
+    "a semana.",
+    "---",
+    "É para",
+    "celebrar o",
+    "[avanço.]"
+   ]
+  }
+ ]
+}
