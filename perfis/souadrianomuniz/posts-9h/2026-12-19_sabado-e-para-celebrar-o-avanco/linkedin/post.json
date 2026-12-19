@@ -5,7 +5,8 @@
  "tema": "Time que só é cobrado não sabe quando acertou: 5 formas de reconhecer avanço sem virar oba-oba",
  "ligacao_instagram": "mesmo tema do post das 9h ('Sábado não é para cobrar a semana. É para celebrar o avanço.'), no ângulo de gestão de pessoas",
  "fotos": [
-  "sem foto: pedido do Adriano (19/12) para o LinkedIn usar banco de imagens; banco ainda vazio e downloads de sites de banco de imagens bloqueados nesta automação, então capa só tipográfica e fluxo desenhado (L_flow)"
+  "Unsplash: 'Man presenting ideas on whiteboard to colleagues', Vitaly Gariev — https://unsplash.com/photos/man-presenting-ideas-on-whiteboard-to-colleagues-QiUWAuFleVg (Unsplash License) — capa",
+  "Unsplash: quadro branco com post-its em colunas, Paymo — https://unsplash.com/photos/a-white-board-with-sticky-notes-attached-to-it-JXyY3jRV9oI (Unsplash License) — slide 06"
  ],
  "size": [
   1080,
@@ -22,8 +23,12 @@
     "[não sabe quando acertou.]"
    ],
    "subtitle": "5 formas de reconhecer avanço sem virar oba-oba.",
-   "top": 420,
-   "size": 112
+   "size": 92,
+   "photo": "../../../assets/fotos/unsplash-QiUWAuFleVg.jpg",
+   "photo_h": 0.38,
+   "focus": 0.5,
+   "focus_x": 0.45,
+   "zoom": 1.0
   },
   {
    "t": "L_point",
@@ -68,7 +73,12 @@
     "Feche a semana",
     "olhando o que andou."
    ],
-   "text": "Antes de listar o que faltou, pergunte o que avançou. A cobrança continua, mas o time sabe de onde está partindo."
+   "text": "Antes de listar o que faltou, pergunte o que avançou. A cobrança continua, mas o time sabe de onde está partindo.",
+   "photo": "../../../assets/fotos/unsplash-JXyY3jRV9oI.jpg",
+   "photo_h": 320,
+   "focus": 0.45,
+   "focus_x": 0.5,
+   "size": 74
   },
   {
    "t": "L_flow",
