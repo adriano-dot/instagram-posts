@@ -13,7 +13,10 @@ post.json: {"size": [1080, 1350], "slides": [ {"t": "<tipo>", ...} ], "pdf": "ca
 Tipos:
 - L_cover : kicker, title [linhas; "[trecho]" = vinho], subtitle, photo (opcional; painel na parte de baixo),
             focus/focus_x/zoom, photo_h (fração da altura, 0.42), dark (0 = foto limpa).
-- L_point : num ("01"), title (linhas), text (parágrafo; quebra automática), bg ("light"|"dark").
+- L_point : num ("01"), title (linhas), text (parágrafo; quebra automática), bg ("light"|"dark"),
+            photo (opcional: imagem de banco de imagens em faixa no topo; photo_h em px, 380), focus/focus_x/zoom.
+- L_flow  : fluxo/processo desenhado (sem foto): title (linhas), steps [{"title": ..., "text": ...}, ...] (3 a 5),
+            loop (true: seta de volta do último para o primeiro = ciclo), note (frase curta no fim, opcional).
 - L_list  : title (linhas), items [texto, ...] (numerados em vinho), bg.
 - L_quote : lines (frase serifada grande; "[trecho]" = vinho), text (apoio), bg (padrão "dark").
 - L_close : title (linhas), text, cta (ex.: "Salve e envie para um sócio."), photo (opcional, retrato redondo do autor),
@@ -174,7 +177,7 @@ def render(s, base, idx, total):
     t = s["t"]
     if t == "L_cover":
         ph_h = int(H * s.get("photo_h", 0.42)) if s.get("photo") else 0
-        y = 190
+        y = s.get("top", 190)
         if s.get("kicker"):
             y = kicker(d, s["kicker"], M, y)
         y = rich_lines(d, s["title"], M, y, s.get("size", 92), fg, maxw, 1.1)
@@ -190,6 +193,12 @@ def render(s, base, idx, total):
             img.paste(ph, (M, top), mask)
     elif t == "L_point":
         y = s.get("top", 400)
+        if s.get("photo"):
+            phh = s.get("photo_h", 380)
+            ph = fit_photo(s["photo"], base, maxw, phh, s.get("focus", 0.4), s.get("focus_x", 0.5), s.get("zoom", 1.0))
+            ph, mask = rounded(ph, 18)
+            img.paste(ph, (M, 160), mask)
+            y = s.get("top", 160 + phh + 90)
         if s.get("num"):
             fN = serif(150, True, 600)
             d.text((M - 6, y - 40), s["num"], font=fN, fill=WINE if bg != "dark" else (229, 72, 94))
@@ -198,6 +207,52 @@ def render(s, base, idx, total):
         y = rich_lines(d, s["title"], M, y + 44, s.get("size", 84), fg, maxw, 1.12)
         if s.get("text"):
             para(d, s["text"], M, y + 44, 38, sub if bg != "dark" else (220, 222, 226), maxw - 20)
+    elif t == "L_flow":
+        y = rich_lines(d, s["title"], M, s.get("top", 180), s.get("size", 64), fg, maxw, 1.12) + 40
+        steps = s["steps"]
+        n = len(steps)
+        loop = s.get("loop", False)
+        bx0, bx1 = M + (70 if loop else 0), W - M
+        bottom = H - 160 - (90 if s.get("note") else 0)
+        gap = 40
+        bh = min(190, int((bottom - y - gap * (n - 1)) / n))
+        card = (255, 255, 255) if bg != "dark" else (38, 43, 50)
+        acc = WINE if bg != "dark" else (229, 72, 94)
+        tops = []
+        for i, st in enumerate(steps, 1):
+            top = y
+            tops.append(top)
+            d.rounded_rectangle([bx0, top, bx1, top + bh], 18, fill=card, outline=ln, width=2)
+            d.rounded_rectangle([bx0, top, bx0 + 12, top + bh], 6, fill=acc)
+            r = 34
+            cx, cy = bx0 + 44 + r, top + bh // 2
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=acc)
+            fn = sans(30, 700)
+            num = str(i)
+            d.text((cx - tw(d, num, fn) / 2, cy - 20), num, font=fn, fill=(255, 255, 255))
+            tx = cx + r + 34
+            ft = serif(40, False, 700)
+            has_txt = bool(st.get("text"))
+            ty = cy - (58 if has_txt else 26)
+            d.text((tx, ty), st["title"], font=ft, fill=fg)
+            if has_txt:
+                fs = sans(25, 500)
+                for k, l2 in enumerate(wrap(d, st["text"], fs, bx1 - tx - 30)[:2]):
+                    d.text((tx, ty + 56 + k * 33), l2, font=fs, fill=sub if bg != "dark" else (200, 204, 210))
+            if i < n:
+                ax, a0, a1 = (bx0 + bx1) // 2, top + bh + 8, top + bh + gap - 8
+                d.line([(ax, a0), (ax, a1 - 10)], fill=acc, width=5)
+                d.polygon([(ax - 14, a1 - 16), (ax + 14, a1 - 16), (ax, a1)], fill=acc)
+            y = top + bh + gap
+        if loop and n > 1:
+            lx = M + 20
+            yA, yB = tops[-1] + bh // 2, tops[0] + bh // 2
+            d.line([(bx0 - 4, yA), (lx, yA)], fill=acc, width=5)
+            d.line([(lx, yA), (lx, yB)], fill=acc, width=5)
+            d.line([(lx, yB), (bx0 - 18, yB)], fill=acc, width=5)
+            d.polygon([(bx0 - 20, yB - 14), (bx0 - 20, yB + 14), (bx0 - 2, yB)], fill=acc)
+        if s.get("note"):
+            para(d, s["note"], M, y - gap + 34, 30, sub if bg != "dark" else (220, 222, 226), maxw, 1.35, 600)
     elif t == "L_list":
         y = rich_lines(d, s["title"], M, s.get("top", 300), s.get("size", 84), fg, maxw, 1.12) + 70
         fN = serif(56, True, 600)

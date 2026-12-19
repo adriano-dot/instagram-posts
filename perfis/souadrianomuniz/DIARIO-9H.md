@@ -47,11 +47,17 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
 - Formato padrão: carrossel em documento (PDF de 6 a 9 páginas 1080x1350) + os PNGs. Às vezes imagem única (1 página) quando a ideia for uma frase forte.
 - Visual: identidade própria do LinkedIn, mais corporativa (render_linkedin.py: fundo claro #F5F3EF, grafite #1B1F24, vinho #A6192E,
   Playfair nos títulos + Montserrat nos textos, cabeçalho "ADRIANO MUNIZ · GESTÃO & VENDAS", contador, rodapé com "Arraste →").
-  Tipos: L_cover, L_point, L_list, L_quote, L_close. Confira a folha de contato: nada cortado, texto sem encostar na foto.
-- Fotos: nem sempre as dele. Pode usar fotos dele (mesmas regras de repetição) OU imagens de banco de imagens que o Adriano subir em
-  "Banco de imagens (LinkedIn)" (id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB, dentro da pasta de fotos do 9h) OU nenhuma foto (só tipografia).
-  Esta automação não consegue baixar de sites de banco de imagens (rede bloqueada) e nunca gera imagem com IA.
-  A pasta "Banco de imagens (LinkedIn)" NÃO vale para o Instagram (lá só fotos reais dele). Nunca fotos de família/crianças no LinkedIn.
+  Tipos: L_cover, L_point, L_list, L_quote, L_close, L_flow (fluxo desenhado). Confira a folha de contato: nada cortado, texto sem encostar na foto.
+- IMAGENS (pedido do Adriano em 19/12/2026): no LinkedIn usar BANCO DE IMAGENS, não fotos dele (nem na capa, nem no retrato do fecho).
+  Temas das imagens: times (reunião, quadro branco, colaboração), processos e fluxos (post-its, planejamento, quadros, mesas de trabalho).
+  Fonte: a pasta "Banco de imagens (LinkedIn)" (id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB, dentro da pasta de fotos do 9h). Olhe e escolha
+  pelo tema; não repita a mesma imagem em 15 dias; nada de logos de outras empresas em destaque. Use na capa (L_cover com photo)
+  e, quando couber, em faixa no topo de um L_point (photo + photo_h).
+  Processos e fluxos também entram DESENHADOS no carrossel: tipo L_flow do render_linkedin.py (passos em cartões com setas;
+  loop=true para ciclo). Todo carrossel do LinkedIn deve ter pelo menos 1 slide L_flow quando o tema for processo/passo a passo.
+  Se a pasta do banco estiver vazia: capa só tipográfica + L_flow, e avise no aviso final que o banco está vazio.
+  Esta automação não consegue baixar de sites de banco de imagens (images.unsplash.com e afins dão 403 no proxy; testado em 19/12)
+  e nunca gera imagem com IA. Nunca fotos de família/crianças no LinkedIn. A pasta "Banco de imagens (LinkedIn)" NÃO vale para o Instagram.
 - Texto do post (texto.txt): gancho de 1 a 2 linhas, desenvolvimento em parágrafos curtos/lista, 1 pergunta para gestores comentarem,
   pedido de salvar/compartilhar, 3 a 5 hashtags (#gestao #lideranca #vendas…). 150 a 250 palavras. Sem emoji em excesso.
 - Repositório: posts-9h/AAAA-MM-DD_slug/instagram/ (post.json, legenda.txt) e posts-9h/AAAA-MM-DD_slug/linkedin/ (post.json, texto.txt).
@@ -87,4 +93,4 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 2026-12-18 | carrossel 6 slides | Rotina/pessoal (sexta) | Quem abre o dia no celular começa na agenda dos outros. | 1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a (G4 Traction v2_560b0275, Adriano de blazer claro olhando o celular; acervo FOTOS.md — sem fotos novas na pasta 9h; fotos do Adriano da pasta já usadas em 30 dias e as de Muay Thai são de grupo, com crianças) | 2026-12-18T11:52Z
 2026-12-18 (LinkedIn) | carrossel documento 8 páginas | Gestão/rotina do gestor | A primeira hora do gestor não é do WhatsApp: 5 hábitos para começar o dia pela prioridade | 1qEmkgk6lSAoGTkBgT3O6_N3W8i20ou8a | 2026-12-18T11:52Z
 2026-12-19 | imagem única | Pessoal/mentalidade (sábado) | Sábado não é para cobrar a semana. É para celebrar o avanço. | 1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp (IMG-20260208-WA0032, Adriano sorrindo de blazer claro com troféu V4, fundo vermelho; acervo FOTOS.md > Fotos Trajetória/TBT/Fotos V4 Company — sem fotos novas na pasta 9h; fotos do Adriano da pasta já usadas em 30 dias e as de Muay Thai são de grupo, com crianças) | 2026-12-19T11:53Z
-2026-12-19 (LinkedIn) | carrossel documento 8 páginas | Gestão de pessoas | Time que só é cobrado não sabe quando acertou: 5 formas de reconhecer avanço sem virar oba-oba | 1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp | 2026-12-19T11:53Z
+2026-12-19 (LinkedIn) | carrossel documento 9 páginas | Gestão de pessoas | Time que só é cobrado não sabe quando acertou: 5 formas de reconhecer avanço sem virar oba-oba | refeito às 14:27Z sem foto do Adriano (pedido: LinkedIn só com banco de imagens; banco vazio e download de sites bloqueado) — capa tipográfica + fluxo L_flow | 2026-12-19T11:53Z

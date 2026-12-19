@@ -1,32 +1,124 @@
 {
  "canal": "LinkedIn",
  "data": "2026-12-19",
- "formato": "carrossel em documento (PDF, 8 páginas)",
+ "formato": "carrossel em documento (PDF, 9 páginas)",
  "tema": "Time que só é cobrado não sabe quando acertou: 5 formas de reconhecer avanço sem virar oba-oba",
  "ligacao_instagram": "mesmo tema do post das 9h ('Sábado não é para cobrar a semana. É para celebrar o avanço.'), no ângulo de gestão de pessoas",
- "fotos": ["IMG-20260208-WA0032.jpg (1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp) — Adriano sorrindo com troféu V4"],
- "size": [1080, 1350],
+ "fotos": [
+  "sem foto: pedido do Adriano (19/12) para o LinkedIn usar banco de imagens; banco ainda vazio e downloads de sites de banco de imagens bloqueados nesta automação, então capa só tipográfica e fluxo desenhado (L_flow)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
  "pdf": "Reconhecer o avanco - Adriano Muniz.pdf",
  "slides": [
-  {"t": "L_cover", "kicker": "Gestão de pessoas",
-   "title": ["Time que só", "é cobrado", "[não sabe quando acertou.]"],
+  {
+   "t": "L_cover",
+   "kicker": "Gestão de pessoas",
+   "title": [
+    "Time que só",
+    "é cobrado",
+    "[não sabe quando acertou.]"
+   ],
    "subtitle": "5 formas de reconhecer avanço sem virar oba-oba.",
-   "photo": "../../../assets/fotos/1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp.jpg", "photo_h": 0.38, "zoom": 1.3, "focus": 0.12, "focus_x": 0.5},
-  {"t": "L_point", "num": "01", "title": ["Reconheça", "o comportamento,", "não só o número."],
-   "text": "O número fecha no fim do mês. O comportamento que leva até ele acontece toda semana. É ele que você quer ver repetido."},
-  {"t": "L_point", "num": "02", "title": ["Seja específico."],
-   "text": "\"Bom trabalho\" some no dia seguinte. \"O follow-up que você fez na terça destravou a proposta\" ensina o caminho."},
-  {"t": "L_point", "num": "03", "title": ["Reconheça perto", "do acontecimento."],
-   "text": "Elogio guardado para a reunião do mês perde força. Quanto mais perto do fato, mais ele vira referência."},
-  {"t": "L_point", "num": "04", "title": ["Compare a pessoa", "com ela mesma."],
-   "text": "Nem todo mundo vai bater a meta do melhor vendedor. Mas todo mundo pode estar melhor do que estava há um mês."},
-  {"t": "L_point", "num": "05", "title": ["Feche a semana", "olhando o que andou."],
-   "text": "Antes de listar o que faltou, pergunte o que avançou. A cobrança continua, mas o time sabe de onde está partindo."},
-  {"t": "L_list", "title": ["Para não virar oba-oba"],
-   "items": ["Reconhecimento não substitui meta nem feedback de correção.", "Só reconheça o que foi real e observável.", "Mesmo critério para todo o time.", "Celebrar avanço é diferente de comemorar o esforço sem resultado."]},
-  {"t": "L_close", "title": ["Cobrança mostra", "onde chegar.", "[Reconhecimento mostra o caminho.]"],
+   "top": 420,
+   "size": 112
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "Reconheça",
+    "o comportamento,",
+    "não só o número."
+   ],
+   "text": "O número fecha no fim do mês. O comportamento que leva até ele acontece toda semana. É ele que você quer ver repetido."
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "Seja específico."
+   ],
+   "text": "\"Bom trabalho\" some no dia seguinte. \"O follow-up que você fez na terça destravou a proposta\" ensina o caminho."
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "Reconheça perto",
+    "do acontecimento."
+   ],
+   "text": "Elogio guardado para a reunião do mês perde força. Quanto mais perto do fato, mais ele vira referência."
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "Compare a pessoa",
+    "com ela mesma."
+   ],
+   "text": "Nem todo mundo vai bater a meta do melhor vendedor. Mas todo mundo pode estar melhor do que estava há um mês."
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Feche a semana",
+    "olhando o que andou."
+   ],
+   "text": "Antes de listar o que faltou, pergunte o que avançou. A cobrança continua, mas o time sabe de onde está partindo."
+  },
+  {
+   "t": "L_flow",
+   "title": [
+    "O ciclo que faz",
+    "o time [repetir o acerto]"
+   ],
+   "steps": [
+    {
+     "title": "Observar",
+     "text": "Acompanhar a semana de perto, não só o número do fim do mês."
+    },
+    {
+     "title": "Nomear",
+     "text": "Dizer exatamente o que a pessoa fez e o efeito que teve."
+    },
+    {
+     "title": "Reconhecer",
+     "text": "Perto do fato, com o mesmo critério para todo o time."
+    },
+    {
+     "title": "Repetir",
+     "text": "O comportamento vira referência e o time faz de novo."
+    }
+   ],
+   "loop": true,
+   "note": "Cobrança mostra onde chegar. O ciclo mostra o caminho."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Para não virar oba-oba"
+   ],
+   "items": [
+    "Reconhecimento não substitui meta nem feedback de correção.",
+    "Só reconheça o que foi real e observável.",
+    "Mesmo critério para todo o time.",
+    "Celebrar avanço é diferente de comemorar o esforço sem resultado."
+   ]
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "Cobrança mostra",
+    "onde chegar.",
+    "[Reconhecimento mostra o caminho.]"
+   ],
    "text": "Time que entende o que fez certo repete. Time que só ouve o que falta aprende a se defender.",
    "cta": "Salve e envie para quem lidera com você",
-   "photo": "../../../assets/fotos/1puhLvIzmsDXOQJmKDMZRHhxcPbjDKHnp.jpg", "zoom": 2.0, "focus": 0.15, "focus_x": 0.5}
+   "top": 380
+  }
  ]
 }
