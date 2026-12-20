@@ -1,13 +1,11 @@
-A gente escolheu o nosso!
+A IA que trabalha enquanto você cuida da empresa.
 
-O Muse é o agente de IA da Meta que executa tarefas por você, conecta com seus apps e segue trabalhando mesmo com o app fechado.
+O Muse é o agente de IA da Meta: executa tarefas, conecta com os apps que você já usa e continua trabalhando mesmo com o app fechado.
 
-Nesses primeiros dias de teste, a gente separou 5 funcionalidades que já automatizamos aqui dentro da V4: pauta do dia, resumo do perfil, caixa de entrada, agenda e o Spaces.
+Separei 5 usos que já fazem diferença na rotina de quem gere empresa: radar da manhã, resumo da semana, caixa de entrada em dia, agenda no automático e o Spaces.
 
-No fim, a IA só acelera o processo que você já tem. Se ele funciona, você ganha tempo. Se é ruim, você só erra mais rápido.
+Mas uma coisa não muda: a IA só acelera o processo que você já tem. Processo bom, você ganha tempo. Processo ruim, você só erra mais rápido. Ferramenta não substitui gestão.
 
-Qual dessas você colocaria pra rodar primeiro no seu negócio?
+Qual desses você colocaria pra rodar primeiro? Comenta o número.
 
-Comente MUSE que a gente te manda no direct o código de uso da V4.
-
-#adrianomuniz #inteligenciaartificial #marketing #vendas
+#adrianomuniz #inteligenciaartificial #gestao #produtividade

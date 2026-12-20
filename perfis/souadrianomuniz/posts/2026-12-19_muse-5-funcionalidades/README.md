@@ -11,3 +11,9 @@ Saída: 01–09.png (estático), 01–09.mp4 (cada slide animado, 4,6 s) e reel.
 `python3 perfis/souadrianomuniz/render_muse.py perfis/souadrianomuniz/posts/2026-12-19_muse-5-funcionalidades`
 Fundo claro neutro, grafite e vinho, monograma AM; ilustrações recortadas dos prints do post original (assets/muse-v4/, fora do Git);
 sem foto do Adriano. Os PNGs desta pasta são desta versão (a versão escura animada continua em render_motion.py).
+
+## Versão final 2 (revisão do Adriano, 19/12): nada de V4, linguagem dele, cores dele
+`python3 perfis/souadrianomuniz/render_muse_dark.py perfis/souadrianomuniz/posts/2026-12-19_muse-5-funcionalidades`
+Fundo preto/vinho, Playfair + Oswald, monograma AM. Copy reescrita em primeira pessoa, sem V4 (o slide do código V4 virou CTA de comentário).
+Personagens: Muse na mesa (fundo removido, logos apagadas por inpainting), Muse dando de ombros, close dos óculos, avatar do chat
+e a tela do Gmail. Ficaram de fora as ilustrações com logo V4 grande ou fantasia de personagem conhecido (Homem-Aranha, Homem de Ferro).
