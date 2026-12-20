@@ -1,0 +1,70 @@
+{
+  "slides": [
+    {
+      "kicker": "Planejamento 2027",
+      "title": [
+        "Sua meta de 2027",
+        "!já tem funil?"
+      ],
+      "body": "Ou ela é só um [número bonito] na planilha?",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "A pergunta",
+      "title": [
+        "Quanto você quer",
+        "[faturar] em 2027?"
+      ],
+      "body": "Quase todo dono sabe responder.\nPoucos sabem dizer quantos [leads], reuniões e propostas essa meta exige por semana."
+    },
+    {
+      "bg": "light",
+      "kicker": "A resposta",
+      "title": [
+        "Quebre a meta",
+        "[de trás para frente]"
+      ],
+      "items": [
+        "Meta ÷ [ticket médio] = vendas necessárias",
+        "Vendas ÷ conversão de [proposta] = propostas",
+        "Propostas ÷ conversão de [reunião] = reuniões",
+        "Reuniões ÷ conversão de [lead] = leads"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "O erro comum",
+      "title": [
+        "Meta sem taxa",
+        "de conversão é",
+        "!Chute."
+      ],
+      "body": "Se você não sabe quanto converte em [cada etapa], a meta nasce sem ponto de partida. Comece medindo o que já acontece no CRM."
+    },
+    {
+      "bg": "light",
+      "kicker": "Antes de janeiro",
+      "title": [
+        "Responda estas",
+        "[4 perguntas]"
+      ],
+      "items": [
+        "Qual foi a conversão de [cada etapa] em 2026?",
+        "Quantos leads o time [consegue atender] por semana?",
+        "Quem é [dono] de cada número do funil?",
+        "Que ritual vai [acompanhar] a meta toda semana?"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Planejamento comercial",
+      "title": [
+        "Meta é número.",
+        "!Plano é processo."
+      ],
+      "body": "Quer quebrar a sua meta de 2027 por etapa do funil?\nComente [2027] e a gente te ajuda no Diagnóstico Estratégico gratuito."
+    }
+  ]
+}
