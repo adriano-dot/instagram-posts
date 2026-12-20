@@ -1,0 +1,172 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-20",
+ "formato": "carrossel em documento (PDF, 9 páginas)",
+ "tema": "IA não arruma processo bagunçado. Só acelera: 5 perguntas antes de colocar IA na rotina da empresa",
+ "ligacao_instagram": "mesmo tema do post das 9h ('5 usos do Muse'), no ângulo de gestão: a IA só acelera o processo que você já tem",
+ "fotos": [
+  "Unsplash: 'Man working on a laptop in an office', Bluestonex — https://unsplash.com/photos/man-working-on-a-laptop-in-an-office-hcjoTJMWCzs (Unsplash License) — capa",
+  "Unsplash: 'Team brainstorming with colorful sticky notes on glass', Vitaly Gariev — https://unsplash.com/photos/team-brainstorming-with-colorful-sticky-notes-on-glass-euNzbqwIIUI (Unsplash License) — slide 02",
+  "Unsplash: 'Woman with glasses writing in notebook at desk', Vitaly Gariev — https://unsplash.com/photos/woman-with-glasses-writing-in-notebook-at-desk-egzaAVwBYrY (Unsplash License) — slide 03",
+  "Unsplash: 'Man in glasses reviewing documents at desk', Vitaly Gariev — https://unsplash.com/photos/man-in-glasses-reviewing-documents-at-desk-xQydhL4LmlA (Unsplash License) — slide 04",
+  "Unsplash: 'Woman working at a desk with laptop and notebook', Julio Lopez — https://unsplash.com/photos/woman-working-at-a-desk-with-laptop-and-notebook-WuPSL5Tacos (Unsplash License) — slide 05",
+  "Unsplash: 'Someone analyzes financial data on a tablet', Jakub Żerdzicki — https://unsplash.com/photos/someone-analyzes-financial-data-on-a-tablet-EL16ACtwLxg (Unsplash License) — slide 06",
+  "Unsplash: 'Team brainstorming with sticky notes on glass wall', Vitaly Gariev — https://unsplash.com/photos/team-brainstorming-with-sticky-notes-on-glass-wall-UtIr_UaiDmg (Unsplash License) — slide 08",
+  "Unsplash: 'Two businessmen discussing documents at a table', Vitaly Gariev — https://unsplash.com/photos/two-businessmen-discussing-documents-at-a-table-tOUH9V8V6IE (Unsplash License) — slide 09"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "IA so acelera o processo - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "t": "L_cover",
+   "kicker": "Gestão & IA",
+   "title": [
+    "IA não arruma",
+    "processo bagunçado.",
+    "[Só acelera.]"
+   ],
+   "subtitle": "5 perguntas antes de colocar IA na rotina da empresa.",
+   "size": 92,
+   "photo": "../../../assets/fotos/unsplash-hcjoTJMWCzs.jpg",
+   "photo_h": 0.38,
+   "focus": 0.5,
+   "focus_x": 0.5,
+   "zoom": 1.0
+  },
+  {
+   "t": "L_point",
+   "num": "01",
+   "title": [
+    "Que tarefa se repete",
+    "toda semana?"
+   ],
+   "text": "Relatório, resumo, follow-up, agenda. Comece pelo que já se repete, não pelo que parece moderno.",
+   "photo": "../../../assets/fotos/unsplash-euNzbqwIIUI.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "zoom": 1.0
+  },
+  {
+   "t": "L_point",
+   "num": "02",
+   "title": [
+    "O passo a passo",
+    "está escrito?"
+   ],
+   "text": "Se o processo só existe na cabeça de uma pessoa, a IA não tem o que seguir. Primeiro documente, depois automatize.",
+   "photo": "../../../assets/fotos/unsplash-egzaAVwBYrY.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.3,
+   "focus_x": 0.5,
+   "zoom": 1.0
+  },
+  {
+   "t": "L_point",
+   "num": "03",
+   "title": [
+    "Quem confere",
+    "o resultado?"
+   ],
+   "text": "A IA entrega rápido, mas não assume a responsabilidade. Defina quem revisa antes de virar decisão ou chegar no cliente.",
+   "photo": "../../../assets/fotos/unsplash-xQydhL4LmlA.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.3,
+   "focus_x": 0.5,
+   "zoom": 1.0
+  },
+  {
+   "t": "L_point",
+   "num": "04",
+   "title": [
+    "Que informação",
+    "ela vai acessar?"
+   ],
+   "text": "Agenda, e-mail, planilha, CRM. Saiba o que você está liberando e o que não deve sair da empresa.",
+   "photo": "../../../assets/fotos/unsplash-WuPSL5Tacos.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.45,
+   "focus_x": 0.6,
+   "zoom": 1.0
+  },
+  {
+   "t": "L_point",
+   "num": "05",
+   "title": [
+    "Como você vai saber",
+    "se funcionou?"
+   ],
+   "text": "Defina antes: tempo economizado, prazo cumprido, menos retrabalho. Sem critério, vira só mais uma ferramenta.",
+   "photo": "../../../assets/fotos/unsplash-EL16ACtwLxg.jpg",
+   "photo_h": 320,
+   "size": 74,
+   "focus": 0.5,
+   "focus_x": 0.6,
+   "zoom": 1.0
+  },
+  {
+   "t": "L_flow",
+   "title": [
+    "Primeiro o processo.",
+    "[Depois a ferramenta.]"
+   ],
+   "steps": [
+    {
+     "title": "Mapear",
+     "text": "Listar as tarefas que se repetem e quanto tempo levam hoje."
+    },
+    {
+     "title": "Documentar",
+     "text": "Escrever o passo a passo que qualquer pessoa conseguiria seguir."
+    },
+    {
+     "title": "Testar com revisão",
+     "text": "Colocar a IA para rodar com alguém conferindo cada entrega."
+    },
+    {
+     "title": "Medir e ampliar",
+     "text": "Funcionou pelo critério combinado? Aí sim leva para a próxima tarefa."
+    }
+   ],
+   "loop": false,
+   "note": "Ferramenta boa em cima de processo ruim só erra mais rápido."
+  },
+  {
+   "t": "L_list",
+   "title": [
+    "Sinais de que ainda",
+    "não é hora"
+   ],
+   "items": [
+    "Cada pessoa faz a tarefa de um jeito.",
+    "Ninguém sabe quanto tempo ela leva.",
+    "O erro só aparece no cliente.",
+    "A ferramenta veio antes do problema."
+   ],
+   "photo": "../../../assets/fotos/unsplash-UtIr_UaiDmg.jpg",
+   "photo_h": 230,
+   "size": 66,
+   "focus": 0.3
+  },
+  {
+   "t": "L_close",
+   "title": [
+    "Processo bom,",
+    "você ganha tempo.",
+    "[Processo ruim, você erra mais rápido.]"
+   ],
+   "text": "Ferramenta não substitui gestão. Ela multiplica a gestão que você já tem.",
+   "cta": "Salve e envie para quem decide com você",
+   "top": 220,
+   "banner": "../../../assets/fotos/unsplash-tOUH9V8V6IE.jpg",
+   "focus": 0.35
+  }
+ ]
+}
