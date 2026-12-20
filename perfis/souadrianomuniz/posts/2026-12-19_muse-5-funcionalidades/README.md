@@ -6,3 +6,8 @@ original trocadas por elementos desenhados (balões, cards, painel sem números,
 Slide 05: o original repetia o título "Agenda no automático"; aqui virou "Spaces".
 Gerar: `python3 perfis/souadrianomuniz/render_motion.py perfis/souadrianomuniz/posts/2026-12-19_muse-5-funcionalidades`
 Saída: 01–09.png (estático), 01–09.mp4 (cada slide animado, 4,6 s) e reel.mp4 (~41 s). PNG/MP4 ficam fora do Git.
+
+## Versão final (pedido do Adriano, 19/12): personagens do Muse + copy original
+`python3 perfis/souadrianomuniz/render_muse.py perfis/souadrianomuniz/posts/2026-12-19_muse-5-funcionalidades`
+Fundo claro neutro, grafite e vinho, monograma AM; ilustrações recortadas dos prints do post original (assets/muse-v4/, fora do Git);
+sem foto do Adriano. Os PNGs desta pasta são desta versão (a versão escura animada continua em render_motion.py).

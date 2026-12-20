@@ -56,7 +56,7 @@ def layer():
 # ---------- texto rico: **negrito** (branco semibold) e [[bloco vinho]] ----------
 def tokens(text):
     out = []
-    for part in re.split(r"(\*\*[^*]+\*\*|\[\[[^\]]+\]\])", text):
+    for part in re.split(r"(\*\*[^*]+\*\*|\[\[[^\]]+\]\]|\{\{[^}]+\}\})", text):
         if not part:
             continue
         st = "n"
@@ -64,6 +64,8 @@ def tokens(text):
             st, part = "b", part[2:-2]
         elif part.startswith("[["):
             st, part = "k", part[2:-2]
+        elif part.startswith("{{"):
+            st, part = "r", part[2:-2]
         for i, wd in enumerate(part.split(" ")):
             if wd == "":
                 continue
@@ -71,7 +73,7 @@ def tokens(text):
     return out
 
 
-def rich(d, text, x, y, size, maxw, col=GREY2, bold=WHITE, lead=1.42, align="left", w_n=420, w_b=650):
+def rich(d, text, x, y, size, maxw, col=GREY2, bold=WHITE, lead=1.42, align="left", w_n=420, w_b=650, kcol=WHITE, rcol=WINE):
     fn, fb = serif(size, w_n), serif(size, w_b)
     toks = tokens(text)
     lines, cur, cw = [], [], 0
@@ -109,7 +111,8 @@ def rich(d, text, x, y, size, maxw, col=GREY2, bold=WHITE, lead=1.42, align="lef
             else:
                 i += 1
         for (wd, st, ww, g), px in zip(ln, pos):
-            d.text((px, y), wd, font=fn if st == "n" else fb, fill=col if st == "n" else bold)
+            d.text((px, y), wd, font=fn if st == "n" else fb,
+                   fill={"n": col, "b": bold, "k": kcol, "r": rcol}[st])
         y += int(size * lead)
     return y
 
