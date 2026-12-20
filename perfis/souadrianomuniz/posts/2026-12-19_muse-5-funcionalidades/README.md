@@ -1,0 +1,8 @@
+# 2026-12-19 — Muse: 5 funcionalidades (carrossel animado, pedido do Adriano)
+Adaptação do carrossel da V4 (9 slides enviados pelo Adriano em 19/12) com o mesmo conteúdo, layout novo na identidade do perfil
+(preto, branco, vinho #A6192E, Playfair + Oswald) e monograma "AM" no lugar da logo. Sem imagens geradas por IA: ilustrações do
+original trocadas por elementos desenhados (balões, cards, painel sem números, calendário, permissões) e fotos reais do Adriano
+(capa: 1U-4lkRje02FlIYZ6luvgOb8Nt__0RW0v; slide 9: 1YtKmFpCueIqMRV-JyGsL2h0w4nDIfaQi).
+Slide 05: o original repetia o título "Agenda no automático"; aqui virou "Spaces".
+Gerar: `python3 perfis/souadrianomuniz/render_motion.py perfis/souadrianomuniz/posts/2026-12-19_muse-5-funcionalidades`
+Saída: 01–09.png (estático), 01–09.mp4 (cada slide animado, 4,6 s) e reel.mp4 (~41 s). PNG/MP4 ficam fora do Git.
