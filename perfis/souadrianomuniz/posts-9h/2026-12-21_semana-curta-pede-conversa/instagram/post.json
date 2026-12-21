@@ -1,0 +1,138 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-21",
+ "formato": "carrossel (6 slides)",
+ "linha": "Trabalho / relacionamento (segunda: direção da semana)",
+ "tema": "Semana curta não pede correria. Pede conversa.",
+ "fotos": [
+  "G4 Traction v2_86a68f3a… (1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej) — Adriano de camisa branca, sorrindo, em aperto de mão (acervo FOTOS.md > Fotos Eventos/G4 Traction; sem fotos novas na pasta 9h)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej.jpg",
+   "handle": true,
+   "zoom": 1.12,
+   "focus_x": 0.07,
+   "focus": 0.1,
+   "dark": 0.5,
+   "text_width": 0.52,
+   "grad": 0.94,
+   "grad_reach": 0.9,
+   "big": 1.15,
+   "top": 0.2,
+   "lines": [
+    "Semana curta",
+    "não pede",
+    "correria.",
+    "---",
+    "Pede",
+    "[conversa.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.2,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.73,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Semana de Natal",
+    "não é hora de abrir",
+    "frente nova.",
+    "---",
+    "É hora de não",
+    "deixar ninguém",
+    "sem [resposta.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.2,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.73,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "O cliente que",
+    "espera retorno",
+    "recebe retorno.",
+    "---",
+    "Mesmo que seja",
+    "um [\"ainda não\".]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.2,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.73,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "O time que",
+    "segurou o ano",
+    "ouve obrigado.",
+    "---",
+    "Com nome",
+    "e com [motivo.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.2,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.73,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "A conversa difícil",
+    "não atravessa",
+    "o ano comigo.",
+    "---",
+    "Adiada, ela",
+    "só fica [maior.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1JWg0RidycE4mDF9XZ9ndBMoZ-R76aXej.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.2,
+   "focus": 0.1,
+   "blur": 18,
+   "dark": 0.73,
+   "text_width": 0.8,
+   "top": 0.3,
+   "lines": [
+    "Três conversas",
+    "até quarta.",
+    "---",
+    "Depois, presença",
+    "inteira em [casa.]"
+   ]
+  }
+ ]
+}

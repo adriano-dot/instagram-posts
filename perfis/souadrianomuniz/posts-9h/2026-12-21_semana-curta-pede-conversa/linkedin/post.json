@@ -1,0 +1,141 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-21",
+ "formato": "carrossel em documento (PDF, 6 páginas) no layout de cartões",
+ "tema": "Pendência não tira férias: dê dono e data antes do recesso",
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Pendencia nao tira ferias - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Gestão · Fim de ano",
+   "title": [
+    "Pendência não",
+    "tira férias."
+   ],
+   "subtitle": "Antes do recesso, dê a cada uma dono e data.",
+   "cards": [
+    {
+     "label": "Em vez de dizer",
+     "text": "\"Em janeiro a gente vê.\""
+    },
+    {
+     "label": "Diga",
+     "text": "\"Dia 5 a Ana retoma com o cliente e me conta o próximo passo.\""
+    },
+    {
+     "label": "E observe",
+     "text": "quanta coisa só existia na sua cabeça"
+    }
+   ],
+   "conclusion": "Janeiro começa no que você combina agora."
+  },
+  {
+   "kicker": "Gestão · Fim de ano",
+   "title": [
+    "Proposta parada"
+   ],
+   "subtitle": "Não espere as festas passarem.",
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "\"Depois do Ano Novo eu ligo.\""
+    },
+    {
+     "label": "Faça assim",
+     "text": "\"Posso te ligar dia 6, às 10h, para decidirmos juntos?\""
+    },
+    {
+     "label": "Por quê",
+     "text": "Sem data marcada, o cliente volta com outras prioridades."
+    }
+   ],
+   "conclusion": "Data combinada vale mais que lembrete."
+  },
+  {
+   "kicker": "Gestão · Fim de ano",
+   "title": [
+    "Cliente ativo"
+   ],
+   "subtitle": "Avise antes da pausa, não durante.",
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Deixar o cliente descobrir sozinho que a empresa parou."
+    },
+    {
+     "label": "Faça assim",
+     "text": "\"Paramos dia 24 e voltamos dia 4. Se for urgente, fale com o Paulo neste número.\""
+    },
+    {
+     "label": "Por quê",
+     "text": "Ele aceita a pausa. O que incomoda é a surpresa."
+    }
+   ],
+   "conclusion": "Aviso claro também é atendimento."
+  },
+  {
+   "kicker": "Gestão · Fim de ano",
+   "title": [
+    "Conversa difícil",
+    "com o time"
+   ],
+   "subtitle": "Feedback guardado não melhora com o tempo.",
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Deixar tudo para a avaliação de janeiro."
+    },
+    {
+     "label": "Faça assim",
+     "text": "\"Quero alinhar um ponto do projeto antes da pausa. Tem 15 minutos hoje?\""
+    },
+    {
+     "label": "Por quê",
+     "text": "Quem percebe que há algo errado não descansa."
+    }
+   ],
+   "conclusion": "Conversa adiada vira ruído."
+  },
+  {
+   "kicker": "Gestão · Fim de ano",
+   "title": [
+    "Feche as pontas",
+    "em 4 passos"
+   ],
+   "flow": true,
+   "num": true,
+   "cards": [
+    {
+     "label": "Listar",
+     "text": "Escreva tudo o que está em aberto."
+    },
+    {
+     "label": "Cortar",
+     "text": "Tire o que não faz mais sentido."
+    },
+    {
+     "label": "Dar dono e data",
+     "text": "Uma pessoa e um dia para cada item."
+    },
+    {
+     "label": "Avisar",
+     "text": "Conte a quem está esperando resposta."
+    }
+   ],
+   "conclusion": "O que não tem dono volta para você."
+  },
+  {
+   "kicker": "Gestão · Fim de ano",
+   "title": [
+    "Descanso também",
+    "se organiza."
+   ],
+   "subtitle": "Pendência com dono e data não precisa ir na sua mala.",
+   "text": "Reserve um horário até quarta, abra a lista com o time e saia do recesso sabendo por onde recomeçar.",
+   "cta": "Salve e envie para quem lidera com você"
+  }
+ ]
+}
