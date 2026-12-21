@@ -1,0 +1,20 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-21",
+ "formato": "imagem única (1 página) no layout de cartões",
+ "tema": "Delegue o resultado, não a tarefa",
+ "obs": "post extra pedido pelo Adriano em 21/12 às 08:30 BRT para substituir o tema de 20/12, que já tinha sido publicado no layout antigo",
+ "size": [1080, 1350],
+ "pdf": "Delegue o resultado - Adriano Muniz.pdf",
+ "slides": [
+  {"kicker": "Pessoas · Delegação",
+   "title": ["Delegue o", "resultado,"],
+   "subtitle": "não a tarefa.",
+   "cards": [
+    {"label": "Em vez de dizer", "text": "\"Monta aquela planilha de clientes pra mim.\""},
+    {"label": "Diga", "text": "\"Sexta eu preciso decidir quais clientes visitar primeiro. Me traz uma proposta.\""},
+    {"label": "E observe", "text": "quem só executa e quem pensa no problema"}
+   ],
+   "conclusion": "Quem recebe só tarefa devolve só tarefa."}
+ ]
+}
