@@ -1,4 +1,4 @@
-# Pauta da semana — @saleselevatoroficial (04 a 21/12/2026)
+# Pauta da semana — @saleselevatoroficial (04 a 28/12/2026)
 Se houver uma linha para a data de hoje, use este tema, formato e CTA (pode ajustar a copy com base na análise do dia).
 Publicação: 17h40.
 
@@ -22,3 +22,10 @@ Publicação: 17h40.
 | Sáb 19/12 | Pré-vendas / SDR IA | "A IA vai substituir o vendedor?" — mitos sobre IA no comercial | Mito x verdade | Comente IA |
 | Dom 20/12 | Erros do empresário | "Sua meta de 2027 já está quebrada por etapa do funil?" — planejamento comercial do ano | Pergunta e resposta | Comente 2027 |
 | Seg 21/12 | CRM e indicadores | "Meta anual sem meta semanal é só desejo" — os números da semana | Checklist | Comente META |
+| Ter 22/12 | Prospecção | "Quantos clientes antigos você deixou esfriar este ano?" — reativação da base antes de buscar lead novo | Passo a passo | Salve e mande para o seu time |
+| Qua 23/12 | Fechamento | "O que fazer com as propostas paradas antes do fim do ano?" — retomar conversa sem desconto no desespero | Checklist | Comente PROPOSTA |
+| Qui 24/12 | Time comercial | "Você reconheceu quem fez o processo funcionar este ano?" — reconhecer rotina, não só o vendedor estrela | Opinião contrária (tom leve) | Mande para alguém do seu time |
+| Sex 25/12 | Erros do empresário | "Sua empresa vende enquanto você descansa?" — Natal, mensagem curta e leve sobre não depender do dono | Pergunta e resposta (5 slides) | Salve para reler em janeiro |
+| Sáb 26/12 | Pré-vendas / SDR IA | "Quem responde o seu lead no recesso?" — mitos sobre atendimento no fim de ano | Mito x verdade | Comente SDR |
+| Dom 27/12 | Processo | "Seu processo está no papel ou na cabeça de alguém?" — o que um playbook precisa ter | Antes x depois | Comente PLAYBOOK |
+| Seg 28/12 | CRM e indicadores | "O que os seus números de 2026 dizem sobre 2027?" — retrospectiva comercial em perguntas | Checklist | Comente DIAGNÓSTICO |

@@ -1,0 +1,52 @@
+{
+  "slides": [
+    {
+      "kicker": "Checklist da semana",
+      "title": ["Qual é a sua", "!meta desta semana?"],
+      "body": "Saber só a do ano é ter um [desejo].",
+      "photo": "../../assets/fotos/banco/business-team-meeting_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O problema",
+      "title": ["O fim do mês", "avisa [tarde demais]."],
+      "body": "Quem só confere o resultado no dia 30 descobre o atraso quando já não dá tempo de corrigir. A semana mostra o desvio [enquanto ainda dá]."
+    },
+    {
+      "bg": "light",
+      "kicker": "Checklist: os números",
+      "title": ["Toda semana,", "olhe [5 números]"],
+      "items": [
+        "[Leads] novos que entraram",
+        "[Reuniões] realizadas, não só marcadas",
+        "[Propostas] enviadas",
+        "[Vendas] fechadas",
+        "Negócios [parados] sem próximo passo"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Checklist: a rotina",
+      "title": ["Meta semanal", "precisa de [ritual]"],
+      "items": [
+        "[Segunda:] defina o número de cada um",
+        "[Quarta:] confira o ritmo da semana",
+        "[Sexta:] compare o previsto com o realizado",
+        "[Sempre:] todo número tem um dono"
+      ]
+    },
+    {
+      "kicker": "A semana ficou abaixo?",
+      "title": ["Corrija a rotina,", "[não a meta]."],
+      "body": "Faltou reunião? Reveja a [prospecção].\nFaltou proposta? Reveja a [qualificação].\nFaltou fechamento? Reveja o [follow-up].",
+      "photo": "foto-05-escura.jpg"
+    },
+    {
+      "bg": "orange",
+      "kicker": "Gestão comercial",
+      "title": ["Meta anual sem", "meta semanal", "!É só desejo."],
+      "body": "Quer levar a meta do ano para a rotina da semana?\nComente [META] e a gente te ajuda no Diagnóstico Estratégico gratuito."
+    }
+  ]
+}
