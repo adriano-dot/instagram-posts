@@ -1,0 +1,70 @@
+{
+ "slides": [
+  {
+   "kicker": "Pessoas · Contratação",
+   "title": [
+    "Contrate pelo que",
+    "a pessoa faz,"
+   ],
+   "subtitle": "não pelo que ela fala.",
+   "cards": [
+    {
+     "label": "Em vez de perguntar",
+     "text": "\"Você é organizado?\""
+    },
+    {
+     "label": "Apresente",
+     "text": "3 demandas com prazos conflitantes"
+    },
+    {
+     "label": "E observe",
+     "text": "como ela prioriza, decide e executa"
+    }
+   ],
+   "conclusion": "Evidência vale mais que discurso."
+  },
+  {
+   "kicker": "Gestão · IA",
+   "title": [
+    "Primeiro o processo.",
+    "Depois a ferramenta."
+   ],
+   "flow": true,
+   "num": true,
+   "cards": [
+    {
+     "label": "Mapear",
+     "text": "Liste o que se repete e quanto tempo leva."
+    },
+    {
+     "label": "Documentar",
+     "text": "Escreva o passo a passo."
+    },
+    {
+     "label": "Testar com revisão",
+     "text": "Rode com alguém conferindo cada entrega."
+    },
+    {
+     "label": "Medir e ampliar",
+     "text": "Funcionou? Leve para a próxima tarefa."
+    }
+   ],
+   "conclusion": "Ferramenta não conserta processo."
+  },
+  {
+   "kicker": "Gestão · IA",
+   "title": [
+    "Processo bom,",
+    "você ganha tempo."
+   ],
+   "subtitle": "Processo ruim, você só erra mais rápido.",
+   "text": "Ferramenta não substitui gestão. Ela multiplica a gestão que você já tem.",
+   "cta": "Salve e envie para quem decide com você"
+  }
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Exemplo - Adriano Muniz.pdf"
+}

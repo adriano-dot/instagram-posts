@@ -44,32 +44,34 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
 - Conteúdo que faça sentido no LinkedIn: corporativo, para GESTORES engajarem, salvarem e compartilharem. Pode partir do mesmo tema do
   Instagram, mas pelo ângulo de gestão/liderança/vendas (ex.: Instagram "Trabalho pela minha família" → LinkedIn "Empresa que depende do dono").
   Formatos que funcionam: lista de sinais/erros, passo a passo, framework, comparação "x vs y", checklist. Sem inventar números, cases ou clientes.
-- Formato padrão: carrossel em documento (PDF de 6 a 9 páginas 1080x1350) + os PNGs. Às vezes imagem única (1 página) quando a ideia for uma frase forte.
-- Visual: identidade própria do LinkedIn, mais corporativa (render_linkedin.py: fundo claro #F5F3EF, grafite #1B1F24, vinho #A6192E,
-  Playfair nos títulos + Montserrat nos textos, cabeçalho "ADRIANO MUNIZ · GESTÃO & VENDAS", contador, rodapé com "Arraste →").
-  Tipos: L_cover, L_point, L_list, L_quote, L_close, L_flow (fluxo desenhado). Confira a folha de contato: nada cortado, texto sem encostar na foto.
-- IMAGENS (pedido do Adriano em 19/12/2026): no LinkedIn usar BANCO DE IMAGENS, não fotos dele (nem na capa, nem no retrato do fecho).
-  Temas das imagens: times (reunião, quadro branco, colaboração), processos e fluxos (post-its, planejamento, quadros, mesas de trabalho).
-  Pasta do Drive "Banco de imagens (LinkedIn)": id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB (dentro da pasta de fotos do 9h). Escolha pelo tema; não repita a mesma imagem em 15 dias; nada de logos de outras empresas em destaque. Use na capa (L_cover com photo)
-  e em faixa no topo dos L_point e do L_list (photo + photo_h ~300) e embaixo no fecho (L_close com banner): modelo 19/12 com imagem
-  em quase todas as páginas (só o L_flow fica sem foto). Não repita a mesma imagem no mesmo carrossel.
-  Processos e fluxos também entram DESENHADOS no carrossel: tipo L_flow do render_linkedin.py (passos em cartões com setas;
-  loop=true para ciclo). Todo carrossel do LinkedIn deve ter pelo menos 1 slide L_flow quando o tema for processo/passo a passo.
-  Se a pasta do banco estiver vazia: capa só tipográfica + L_flow, e avise no aviso final que o banco está vazio.
-  FONTE PRINCIPAL (escolha do Adriano em 19/12): UNSPLASH, baixado pela própria automação. Passo a passo:
-    1) WebSearch (allowed_domains ["unsplash.com"]) com termos do tema em inglês (ex.: "team meeting whiteboard", "sticky notes process",
-       "sales team office", "workflow planning"); 2) leia as páginas das fotos com o agente web-fetch e pegue o link direto
-       images.unsplash.com/photo-...; só fotos "Free to use under the Unsplash License" (NUNCA "Unsplash+"); 3) baixe com
-       `curl -sS -o <arquivo> "https://images.unsplash.com/photo-...?w=2000&q=80"` para assets/fotos/unsplash-<id>.jpg (fica fora do Git);
-    4) OLHE a imagem antes de usar; 5) registre no post.json (campo "fotos") o link da página, o fotógrafo e "Unsplash License".
-    Domínio images.unsplash.com liberado pelo Adriano em 19/12 (download testado e funcionando). Se um dia o curl der 403, use a pasta do Drive
-    e, sem nada lá, capa só tipográfica + L_flow — e diga no aviso final que o download do Unsplash está bloqueado.
-  Fonte alternativa: a pasta do Drive "Banco de imagens (LinkedIn)" (imagens que o Adriano subir).
-  Nunca gerar imagem com IA. Nunca fotos de família/crianças no LinkedIn. A pasta "Banco de imagens (LinkedIn)" NÃO vale para o Instagram.
+- Formato: alternar imagem única (1 página) e carrossel em documento (PDF de 5 a 7 páginas 1080x1350) + os PNGs (ver LAYOUT PADRÃO abaixo).
+- LAYOUT PADRÃO DO LINKEDIN (pedido do Adriano em 20/12/2026, vale para imagem única E carrossel; substitui o visual
+  Playfair/vinho + fotos do Unsplash de 12/12 e 19/12): o modelo é o post dele "Contrate pelo que a pessoa faz, não pelo que
+  ela fala." — print em referencias/linkedin-modelo-cards.jpg (OLHE antes de criar). Renderizador: render_linkedin_cards.py.
+  Fundo cinza-claro, SEM FOTO, filete azul + kicker azul em caixa alta ("PESSOAS · CONTRATAÇÃO"), título em sans ExtraBold
+  preto (2 linhas) com complemento regular logo abaixo, 2 a 4 cartões brancos com rótulo azul em negrito + texto, frase de
+  conclusão em negrito, rodapé "ADRIANO MUNIZ" / "Gestão · Vendas · IA". Campos do post.json no cabeçalho do renderizador
+  (kicker, title, subtitle, cards[{label,text}], num, flow, conclusion, text, cta); exemplo pronto (capa = post
+  modelo, página flow e fecho) em referencias/linkedin-cards-exemplo.json. Rode
+  `python3 perfis/souadrianomuniz/render_linkedin_cards.py <linkedin/post.json>`; se aparecer "AVISO: ... encosta no
+  rodapé", encurte o texto. Monte folha de contato ao lado de referencias/linkedin-modelo-cards.jpg e confira.
+  Imagem única = 1 página nesse modelo (é o formato do post de referência). Carrossel = 5 a 7 páginas: capa no mesmo
+  modelo (título + 3 cartões + conclusão), uma página por ponto (cartões tipo "Erro comum / Faça assim / Por quê"),
+  1 página de processo com "flow": true e "num": true quando o tema for passo a passo, e fecho com conclusão + "cta".
+  Alterne imagem única e carrossel. render_linkedin.py (Playfair/vinho com fotos) fica só como legado, não use.
+- CONTEÚDO QUE GERA ALCANCE (pedido do Adriano em 20/12/2026: o conteúdo tem que ser relevante para gerar tantas impressões
+  quanto o post modelo). O que o post modelo tem e todo post deve ter:
+  1) uma tese curta e contraintuitiva no título, que o gestor reconhece na hora ("Contrate pelo que a pessoa faz, não pelo
+     que ela fala"); 2) uma troca prática e concreta, aplicável amanhã: "Em vez de [o que todo mundo faz] → Faça/Apresente
+     [ação específica, com exemplo real: a pergunta, a frase, a tarefa] → E observe [o que muda]"; 3) uma conclusão de
+     uma linha, citável ("Evidência vale mais que discurso.").
+  Temas que interessam a gestores: contratação, entrevista, onboarding, reunião, feedback, metas, cobrança, rotina comercial,
+  follow-up, proposta, delegação, IA aplicada na rotina. Um tema por post, do problema real para a ação. Nada genérico
+  ("seja um líder melhor"), nada de motivacional, sem inventar números, cases ou clientes.
 - Texto do post (texto.txt): gancho de 1 a 2 linhas, desenvolvimento em parágrafos curtos/lista, 1 pergunta para gestores comentarem,
   pedido de salvar/compartilhar, 3 a 5 hashtags (#gestao #lideranca #vendas…). 150 a 250 palavras. Sem emoji em excesso.
 - Repositório: posts-9h/AAAA-MM-DD_slug/instagram/ (post.json, legenda.txt) e posts-9h/AAAA-MM-DD_slug/linkedin/ (post.json, texto.txt).
-  Caminhos de foto ficam "../../../assets/fotos/<id>.jpg". Rode `python3 perfis/souadrianomuniz/render_linkedin.py <linkedin/post.json>`.
+  Rode `python3 perfis/souadrianomuniz/render_linkedin_cards.py <linkedin/post.json>` (sem fotos).
 - Drive: "AAAA-MM-DD slug" → subpastas "Instagram" (01.png…, legenda.txt) e "LinkedIn" (PDF, 01.png…, texto.txt).
 
 ## Legenda
