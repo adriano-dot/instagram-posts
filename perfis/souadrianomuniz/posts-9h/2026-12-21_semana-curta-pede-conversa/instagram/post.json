@@ -19,7 +19,7 @@
    "zoom": 1.12,
    "focus_x": 0.07,
    "focus": 0.1,
-   "dark": 0.5,
+   "dark": 0.62,
    "text_width": 0.52,
    "grad": 0.94,
    "grad_reach": 0.9,
@@ -32,7 +32,8 @@
     "---",
     "Pede",
     "[conversa.]"
-   ]
+   ],
+   "blur": 18
   },
   {
    "t": "A",
@@ -134,5 +135,6 @@
     "inteira em [casa.]"
    ]
   }
- ]
+ ],
+ "obs": "refeito às 21:56Z a pedido do Adriano: foto desfocada em todos os slides, inclusive a capa"
 }
