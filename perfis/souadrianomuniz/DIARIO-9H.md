@@ -48,7 +48,7 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
 - LAYOUT PADRÃO DO LINKEDIN (pedido do Adriano em 20/12/2026, vale para imagem única E carrossel; substitui o visual
   Playfair/vinho + fotos do Unsplash de 12/12 e 19/12): o modelo é o post dele "Contrate pelo que a pessoa faz, não pelo que
   ela fala." — print em referencias/linkedin-modelo-cards.jpg (OLHE antes de criar). Renderizador: render_linkedin_cards.py.
-  Fundo cinza-claro, SEM FOTO, filete azul + kicker azul em caixa alta ("PESSOAS · CONTRATAÇÃO"), título em sans ExtraBold
+  Fundo cinza-claro, COM IMAGEM ILUSTRATIVA (ver IMAGENS NO LINKEDIN abaixo), filete azul + kicker azul em caixa alta ("PESSOAS · CONTRATAÇÃO"), título em sans ExtraBold
   preto (2 linhas) com complemento regular logo abaixo, 2 a 4 cartões brancos com rótulo azul em negrito + texto, frase de
   conclusão em negrito, rodapé "ADRIANO MUNIZ" / "Gestão · Vendas · IA". Campos do post.json no cabeçalho do renderizador
   (kicker, title, subtitle, cards[{label,text}], num, flow, conclusion, text, cta); exemplo pronto (capa = post
@@ -59,6 +59,17 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
   modelo (título + 3 cartões + conclusão), uma página por ponto (cartões tipo "Erro comum / Faça assim / Por quê"),
   1 página de processo com "flow": true e "num": true quando o tema for passo a passo, e fecho com conclusão + "cta".
   Alterne imagem única e carrossel. render_linkedin.py (Playfair/vinho com fotos) fica só como legado, não use.
+- IMAGENS NO LINKEDIN (pedido do Adriano em 21/12/2026: "só faltou imagens ilustrativas, na de amanhã ilustrar"; vale a partir de 22/12):
+  manter o layout de cartões e pôr imagem ilustrativa na capa, em cada página de ponto e no fecho (na imagem única também).
+  Campo "photo" no slide ("../../../assets/fotos/unsplash-<id>.jpg"); o renderizador ajusta a altura sozinho entre o título e os
+  cartões; use "focus"/"focus_x" para não cortar rostos. Se avisar que sobrou menos de 200px, encurte o texto. Página "flow" com
+  4 passos fica sem foto (não cabe). Uma imagem diferente por página, ligada ao que a página diz, sem repetir em 15 dias.
+  BANCO DE IMAGENS, nunca foto do Adriano, família/crianças ou imagem de IA; sem logos de outras empresas em destaque.
+  Fonte: Unsplash. 1) WebSearch com allowed_domains ["unsplash.com"] e termos em inglês do tema; 2) agente web-fetch nas páginas das
+  fotos: pegar o link images.unsplash.com/photo-..., o fotógrafo e confirmar "Free to use under the Unsplash License" (NUNCA Unsplash+);
+  3) `curl -sS -o assets/fotos/unsplash-<id>.jpg "https://images.unsplash.com/photo-...?w=2000&q=80"` (domínio liberado, testado em 21/12);
+  4) OLHE cada imagem antes de usar; 5) registre em "fotos" do post.json a página, o fotógrafo e a licença. Alternativa: pasta do Drive
+  "Banco de imagens (LinkedIn)" (id 13XGTOtNDekYKtSWrZwLxYihi-eP9QyFB). Se nada funcionar, entregue sem imagem e diga no aviso.
 - CONTEÚDO QUE GERA ALCANCE (pedido do Adriano em 20/12/2026: o conteúdo tem que ser relevante para gerar tantas impressões
   quanto o post modelo). O que o post modelo tem e todo post deve ter:
   1) uma tese curta e contraintuitiva no título, que o gestor reconhece na hora ("Contrate pelo que a pessoa faz, não pelo
@@ -71,7 +82,7 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
 - Texto do post (texto.txt): gancho de 1 a 2 linhas, desenvolvimento em parágrafos curtos/lista, 1 pergunta para gestores comentarem,
   pedido de salvar/compartilhar, 3 a 5 hashtags (#gestao #lideranca #vendas…). 150 a 250 palavras. Sem emoji em excesso.
 - Repositório: posts-9h/AAAA-MM-DD_slug/instagram/ (post.json, legenda.txt) e posts-9h/AAAA-MM-DD_slug/linkedin/ (post.json, texto.txt).
-  Rode `python3 perfis/souadrianomuniz/render_linkedin_cards.py <linkedin/post.json>` (sem fotos).
+  Rode `python3 perfis/souadrianomuniz/render_linkedin_cards.py <linkedin/post.json>` (com imagens no campo "photo").
 - Drive: "AAAA-MM-DD slug" → subpastas "Instagram" (01.png…, legenda.txt) e "LinkedIn" (PDF, 01.png…, texto.txt).
 
 ## Legenda
