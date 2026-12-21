@@ -59,6 +59,22 @@ Fotos de palestrantes e artes de terceiros: dentro de "Eventos e palestras" há 
   modelo (título + 3 cartões + conclusão), uma página por ponto (cartões tipo "Erro comum / Faça assim / Por quê"),
   1 página de processo com "flow": true e "num": true quando o tema for passo a passo, e fecho com conclusão + "cta".
   Alterne imagem única e carrossel. render_linkedin.py (Playfair/vinho com fotos) fica só como legado, não use.
+- O QUE MAIS GEROU INTERAÇÃO NO LINKEDIN (dados que o Adriano mandou em 21/12/2026, comentários por post; amostra pequena, rever a cada semana):
+  19/12 "Time que só é cobrado, uma hora só entrega o mínimo." 9 | 17/12 "Cliente não compra de quem fala melhor. Compra de quem
+  entende melhor." 7 | 21/12 "Pendência não tira férias." 3 (no dia) | 16/12 "Número ruim não é sentença. É informação." 2 |
+  20/12 "IA não arruma operação bagunçada." 1 | 16/12 post de feedback 1.
+  Aplicar daqui em diante:
+  1) TEMA: priorizar a relação do gestor com PESSOAS (time, cobrança, reconhecimento, delegação, contratação) e do vendedor com o
+     CLIENTE (escuta, proposta, follow-up, objeção). Indicadores, IA e processo rendem menos: usar no máximo 1 vez por semana e sempre
+     pelo lado das pessoas ("o time", "o cliente"), não da ferramenta.
+  2) TÍTULO: o Adriano reescreveu os títulos que mais renderam. Siga o jeito dele: frase espelhada ("não compra de quem fala melhor.
+     Compra de quem entende melhor.") ou consequência concreta para o time ("uma hora só entrega o mínimo"), em vez de conceito abstrato.
+     Prefira "operação" a "processo" quando couber. Título que o gestor lê e pensa "isso é o meu time".
+  3) PERGUNTA FINAL: as que mais renderam se respondem em uma palavra e fazem o gestor se posicionar ("o que é mais comum ouvir: o que
+     faltou ou o que andou?", "quem fala mais: o vendedor ou o cliente?"). Evite pergunta que exige pensar muito ("qual dessas perguntas
+     mais falta…", "qual seria a primeira tarefa…").
+  4) Imagens ilustrativas em todas as páginas que couber (os dois mais comentados tinham imagem).
+  Quando o Adriano mandar novos números, atualize esta lista e as regras.
 - IMAGENS NO LINKEDIN (pedido do Adriano em 21/12/2026: "só faltou imagens ilustrativas, na de amanhã ilustrar"; vale a partir de 22/12):
   manter o layout de cartões e pôr imagem ilustrativa na capa, em cada página de ponto e no fecho (na imagem única também).
   Campo "photo" no slide ("../../../assets/fotos/unsplash-<id>.jpg"); o renderizador ajusta a altura sozinho entre o título e os
