@@ -42,3 +42,4 @@ Regra do Adriano: nenhum post sai só com texto. Sempre texto + visual (imagem, 
 - Pasta: linkedin/posts/AAAA-MM-DD_slug/ com post.txt (texto) e, se houver, slides.json + PNGs + documento.pdf.
 - Documento: PNGs do render.py juntados num PDF (Pillow, save_all). No Buffer: assets [{"document": {"url": <pdf raw com SHA>, "title": <título>, "thumbnailUrl": <01.png raw com SHA>}}].
 - Canal Buffer LinkedIn: 69d1d5e4031bfa423ccee02f (organização 69d1d4c5ad39170ebb426745).
+- Desde 21/12/2026 o Buffer pede upload antes: mcp__Buffer__upload_asset (url raw com SHA) e depois create_post com assets por id: {"image": {"id", "metadata": {"altText"}}} ou {"document": {"id", "title"}}. O formato com url direta acima não é mais aceito pela ferramenta.
