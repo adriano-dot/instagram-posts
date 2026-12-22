@@ -1,0 +1,62 @@
+{
+  "slides": [
+    {
+      "kicker": "Passo a passo",
+      "title": ["Quantos clientes", "!você deixou esfriar?"],
+      "body": "Antes de buscar lead novo, olhe para a sua [base].",
+      "photo": "../../assets/fotos/banco/business-phone-call_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O erro comum",
+      "title": ["Lead novo custa.", "Cliente antigo [já confia]."],
+      "body": "Muita empresa investe para atrair quem nunca ouviu falar dela e esquece quem já comprou, já pediu proposta ou já disse [“agora não”]."
+    },
+    {
+      "bg": "light",
+      "kicker": "Passo 1",
+      "title": ["Separe a sua", "[base parada]"],
+      "items": [
+        "[Clientes] que compraram e sumiram",
+        "[Propostas] que ficaram sem resposta",
+        "Leads que disseram [“agora não”]",
+        "Contatos sem conversa há [90 dias]"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "Passo 2",
+      "title": ["Volte com [motivo],", "não com oferta"],
+      "items": [
+        "Pergunte como está o [cenário] dele hoje",
+        "Lembre o [problema] que ele queria resolver",
+        "Traga uma [ideia útil] ou novidade",
+        "Use [áudio ou vídeo] curto, não só texto"
+      ]
+    },
+    {
+      "kicker": "Passo 3",
+      "title": ["Toda resposta vira", "[próximo passo]."],
+      "body": "Respondeu? Marque a data, registre no CRM e defina quem conduz. Sem isso, ele esfria de novo em [janeiro].",
+      "photo": "foto-05-escura.jpg"
+    },
+    {
+      "bg": "light",
+      "kicker": "Passo 4",
+      "title": ["Transforme em", "[rotina]"],
+      "items": [
+        "Revise a base [uma vez por mês]",
+        "Defina [quem] faz o contato",
+        "Use uma [cadência] de 3 toques",
+        "Acompanhe quantos [voltaram a conversar]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Prospecção",
+      "title": ["Sua próxima venda", "pode estar", "!na sua base."],
+      "body": "Salve este passo a passo e mande para o seu time começar ainda este ano.\nQuer ajuda para montar a rotina? Agende o [Diagnóstico Estratégico] gratuito pelo link da bio."
+    }
+  ]
+}
