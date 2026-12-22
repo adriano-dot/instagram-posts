@@ -1,6 +1,6 @@
 # Pauta da semana — @saleselevatoroficial (04 a 28/12/2026)
 Se houver uma linha para a data de hoje, use este tema, formato e CTA (pode ajustar a copy com base na análise do dia).
-Publicação: 17h40.
+Publicação: 17h40, como Reel feito a partir dos slides (desde 22/12 o carrossel não é publicado).
 
 | Data | Pilar | Tema / gancho | Formato | CTA |
 |---|---|---|---|---|
