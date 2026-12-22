@@ -1,0 +1,340 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-22",
+ "formato": "carrossel em documento (PDF, 10 páginas) no layout de cartões",
+ "tema": "32 fórmulas que todo empresário precisa dominar",
+ "fotos": [
+  "Unsplash: https://unsplash.com/photos/a-desk-with-a-calculator-papers-eyeglasses-and-office-supplies-QV5VoI18Ld8 — Berke Citak — Unsplash License (capa)",
+  "Unsplash: https://unsplash.com/photos/person-reviewing-documents-with-calculator-and-laptop-tLqtcDZltPs — Kelly Sikkema — Unsplash License (fecho)"
+ ],
+ "theme": "li",
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "32 formulas do empresario - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Gestão · Números",
+   "title": [
+    "32 fórmulas que todo",
+    "empresário precisa",
+    "dominar."
+   ],
+   "subtitle": "Salve para consultar quando for olhar os números da empresa.",
+   "photo": "../../../assets/fotos/unsplash-QV5VoI18Ld8.jpg",
+   "photo_max": 560,
+   "focus": 0.5,
+   "conclusion": "Resultado, caixa, dívida, retorno e crescimento."
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Resultado",
+   "title": "Resultado",
+   "subtitle": "Quanto sobra de cada venda.",
+   "rows": [
+    {
+     "n": 1,
+     "name": "Margem bruta",
+     "desc": "o que sobra depois do custo do produto",
+     "num": "Receita líquida – CMV",
+     "den": "Receita líquida",
+     "mult": "× 100%"
+    },
+    {
+     "n": 2,
+     "name": "Margem de contribuição",
+     "desc": "o que cada venda deixa para pagar a estrutura",
+     "num": "Receita – Custos e despesas variáveis",
+     "den": "Receita",
+     "mult": "× 100%"
+    },
+    {
+     "n": 3,
+     "name": "Ponto de equilíbrio",
+     "desc": "o faturamento mínimo para não ter prejuízo",
+     "num": "Custos e despesas fixas",
+     "den": "Margem de contribuição (%)"
+    },
+    {
+     "n": 4,
+     "name": "Margem de segurança",
+     "desc": "quanto a receita pode cair antes do prejuízo",
+     "num": "Receita – Ponto de equilíbrio",
+     "den": "Receita",
+     "mult": "× 100%"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Resultado",
+   "title": "Preço e lucro",
+   "subtitle": "Do preço certo ao lucro que fica.",
+   "rows": [
+    {
+     "n": 5,
+     "name": "Preço pelo markup",
+     "desc": "a margem desejada cobre fixos e lucro",
+     "num": "Custo variável unitário",
+     "den": "1 – (% impostos + % desp. variáveis + % margem desejada)"
+    },
+    {
+     "n": 6,
+     "name": "EBITDA",
+     "desc": "o resultado da operação, antes de juros e impostos",
+     "expr": "Lucro operacional (EBIT) + Depreciação e amortização"
+    },
+    {
+     "n": 7,
+     "name": "Margem EBITDA",
+     "desc": "quanto de EBITDA a cada R$ 100 vendidos",
+     "num": "EBITDA",
+     "den": "Receita líquida",
+     "mult": "× 100%"
+    },
+    {
+     "n": 8,
+     "name": "Margem líquida",
+     "desc": "o que fica no fim, a cada R$ 100 vendidos",
+     "num": "Lucro líquido",
+     "den": "Receita líquida",
+     "mult": "× 100%"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Caixa",
+   "title": "Prazos e ciclo",
+   "subtitle": "Quantos dias o seu dinheiro fica parado.",
+   "rows": [
+    {
+     "n": 9,
+     "name": "Prazo médio de recebimento",
+     "desc": "em quantos dias o cliente paga",
+     "num": "Saldo médio a receber de clientes",
+     "den": "Vendas a prazo no ano",
+     "mult": "× 365"
+    },
+    {
+     "n": 10,
+     "name": "Prazo médio de estocagem",
+     "desc": "quantos dias o produto fica parado",
+     "num": "Estoque médio",
+     "den": "CMV do ano",
+     "mult": "× 365"
+    },
+    {
+     "n": 11,
+     "name": "Prazo médio de pagamento",
+     "desc": "em quantos dias você paga o fornecedor",
+     "num": "Saldo médio a pagar a fornecedores",
+     "den": "Compras a prazo no ano",
+     "mult": "× 365"
+    },
+    {
+     "n": 12,
+     "name": "Ciclo financeiro",
+     "desc": "quantos dias o seu caixa banca a operação",
+     "expr": "PMR + PME – PMP"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Caixa",
+   "title": "Giro e liquidez",
+   "subtitle": "Quanto dinheiro a operação prende.",
+   "rows": [
+    {
+     "n": 13,
+     "name": "Necessidade de capital de giro",
+     "desc": "o dinheiro que fica preso na operação",
+     "expr": "Contas a receber + Estoques – Fornecedores"
+    },
+    {
+     "n": 14,
+     "name": "Liquidez corrente",
+     "desc": "abaixo de 1, falta folga no curto prazo",
+     "num": "Ativo circulante",
+     "den": "Passivo circulante"
+    },
+    {
+     "n": 15,
+     "name": "Liquidez seca",
+     "desc": "a mesma conta, sem contar o estoque",
+     "num": "Ativo circulante – Estoques",
+     "den": "Passivo circulante"
+    },
+    {
+     "n": 16,
+     "name": "Fôlego de caixa",
+     "desc": "quantos meses o caixa banca a estrutura",
+     "num": "Caixa disponível",
+     "den": "Desembolsos fixos mensais"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Caixa e dívida",
+   "title": "Caixa e dívida",
+   "subtitle": "O que sobra e quanto se deve.",
+   "rows": [
+    {
+     "n": 17,
+     "name": "Fluxo de caixa livre",
+     "desc": "o que sobra de verdade depois de investir",
+     "expr": "Caixa gerado pela operação – Investimentos"
+    },
+    {
+     "n": 18,
+     "name": "Endividamento",
+     "desc": "capital de terceiros para cada R$ 1 dos sócios",
+     "num": "Passivo circulante + Passivo não circulante",
+     "den": "Patrimônio líquido"
+    },
+    {
+     "n": 19,
+     "name": "Dívida líquida ÷ EBITDA",
+     "desc": "acima de 3x, costuma acender o alerta",
+     "num": "Dívida bruta – Caixa",
+     "den": "EBITDA dos últimos 12 meses"
+    },
+    {
+     "n": 20,
+     "name": "Cobertura de juros",
+     "desc": "quantas vezes o lucro paga os juros",
+     "num": "Lucro operacional (EBIT)",
+     "den": "Despesas com juros"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Retorno",
+   "title": "Retorno",
+   "subtitle": "Quanto o dinheiro investido devolve.",
+   "rows": [
+    {
+     "n": 21,
+     "name": "Retorno sobre o patrimônio (ROE)",
+     "desc": "quanto rende o dinheiro dos sócios",
+     "num": "Lucro líquido",
+     "den": "Patrimônio líquido médio",
+     "mult": "× 100%"
+    },
+    {
+     "n": 22,
+     "name": "Retorno sobre o ativo (ROA)",
+     "desc": "quanto lucro cada real de ativo gera",
+     "num": "Lucro líquido",
+     "den": "Ativo total médio",
+     "mult": "× 100%"
+    },
+    {
+     "n": 23,
+     "name": "Retorno sobre o capital (ROIC)",
+     "desc": "precisa ficar acima do custo do capital",
+     "num": "Lucro operacional após impostos",
+     "den": "Dívida líquida + Patrimônio líquido",
+     "mult": "× 100%"
+    },
+    {
+     "n": 24,
+     "name": "Payback do investimento",
+     "desc": "em quanto tempo o investimento se paga",
+     "num": "Investimento",
+     "den": "Caixa gerado por ano"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Crescimento",
+   "title": "Vendas",
+   "subtitle": "Como a receita cresce.",
+   "rows": [
+    {
+     "n": 25,
+     "name": "Crescimento da receita",
+     "desc": "compare sempre com a inflação do período",
+     "num": "Receita atual – Receita anterior",
+     "den": "Receita anterior",
+     "mult": "× 100%"
+    },
+    {
+     "n": 26,
+     "name": "Ticket médio",
+     "desc": "quanto cada venda traz, em média",
+     "num": "Receita",
+     "den": "Número de vendas"
+    },
+    {
+     "n": 27,
+     "name": "Taxa de conversão",
+     "desc": "de cada 100 oportunidades, quantas fecham",
+     "num": "Vendas fechadas",
+     "den": "Oportunidades",
+     "mult": "× 100%"
+    },
+    {
+     "n": 28,
+     "name": "Custo de aquisição (CAC)",
+     "desc": "quanto custa conquistar um cliente",
+     "num": "Investimento em marketing e vendas",
+     "den": "Clientes novos"
+    }
+   ]
+  },
+  {
+   "t": "formulas",
+   "section": "Fórmulas · Crescimento",
+   "title": "Clientes",
+   "subtitle": "Quanto vale manter quem já comprou.",
+   "rows": [
+    {
+     "n": 29,
+     "name": "Valor do cliente (LTV)",
+     "desc": "a margem que ele deixa enquanto é cliente",
+     "expr": "Receita mensal por cliente × Margem bruta × Meses"
+    },
+    {
+     "n": 30,
+     "name": "LTV ÷ CAC",
+     "desc": "abaixo de 3, revise CAC, margem e retenção",
+     "num": "LTV",
+     "den": "CAC"
+    },
+    {
+     "n": 31,
+     "name": "Payback do CAC",
+     "desc": "em quantos meses o cliente paga o CAC",
+     "num": "CAC",
+     "den": "Receita mensal por cliente × Margem bruta"
+    },
+    {
+     "n": 32,
+     "name": "Churn",
+     "desc": "quantos clientes você perde por período",
+     "num": "Clientes perdidos no período",
+     "den": "Clientes no início do período",
+     "mult": "× 100%"
+    }
+   ]
+  },
+  {
+   "kicker": "Gestão · Números",
+   "title": [
+    "Fórmula não",
+    "decide nada."
+   ],
+   "subtitle": "Mas mostra onde o dono precisa olhar.",
+   "photo": "../../../assets/fotos/unsplash-tLqtcDZltPs.jpg",
+   "focus": 0.5,
+   "text": "Escolha 3 que mais pesam no seu negócio e acompanhe toda semana com o time. As outras, uma vez por mês. Fórmulas simplificadas para uso gerencial. As referências variam conforme o setor e o modelo de negócio.",
+   "cta": "Salve e envie para o seu sócio"
+  }
+ ]
+}
