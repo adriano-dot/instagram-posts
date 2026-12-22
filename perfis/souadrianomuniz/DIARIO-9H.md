@@ -2,6 +2,13 @@
 Automação separada do fluxo da Muse. Todo dia às 9h o Adriano recebe UM post completo (artes + legenda) para ele mesmo postar.
 Objetivo: ABRIR O DIA — energia, direção e reflexão curta para quem acorda empreendendo/gerindo. Nada é publicado por você.
 
+## SÉRIE REFORMA TRIBUTÁRIA (pedido do Adriano em 22/12/2026; vale de 23/12/2026 a 31/01/2027)
+Nesse período cada execução entrega TRÊS posts de Instagram + o LinkedIn: o das 9h (este arquivo, temas de sempre)
+e dois da série da reforma (12h e 18h). O LinkedIn também é da série, pelo ângulo do gestor. Regras, tom, eixos,
+fontes e pauta em REFORMA-TRIBUTARIA.md (LEIA INTEIRO). Tom: informativo, didático e estratégico, nada negativo.
+Pastas: posts-9h/AAAA-MM-DD_slug/instagram/ (9h), reforma-12h/, reforma-18h/, linkedin/.
+Drive: subpasta do dia com "Instagram 9h", "Instagram 12h - Reforma", "Instagram 18h - Reforma" e "LinkedIn".
+
 ## Fotos — quem escolhe aqui é você (Claude), a partir da pasta do Adriano
 Pasta raiz: "Instagram souadrianomuniz - Fotos para o post das 9h" (id 1InGRllOICZRWIbX4kzpZp5A70R85i1RI), com subpastas:
 | Subpasta | id | Linhas que combinam |
