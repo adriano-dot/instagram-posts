@@ -1,0 +1,29 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-23",
+ "formato": "imagem única (1 página, layout de cartões)",
+ "tema": "A reforma não é só do contador. É de quem decide preço, contrato e venda.",
+ "serie": "reforma tributária — ângulo do gestor",
+ "fotos": ["Unsplash MhqUBTxQ3Hw (https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw) — Olena Kholina, Unsplash License (gratuita, não Unsplash+)"],
+ "fontes": [
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/"
+ ],
+ "size": [1080, 1350],
+ "pdf": "A reforma nao e so do contador - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Gestão · Reforma tributária",
+   "title": ["A reforma não é", "só do contador."],
+   "subtitle": "É de quem decide preço, contrato e venda.",
+   "photo": "../../../assets/fotos/unsplash-MhqUBTxQ3Hw.jpg",
+   "focus": 0.45, "focus_x": 0.4,
+   "cards": [
+    {"label": "Em vez de dizer", "text": "\"Isso é com a contabilidade.\""},
+    {"label": "Faça", "text": "1 hora com contador, financeiro e comercial antes da virada do ano"},
+    {"label": "E observe", "text": "quais preços, contratos e cadastros precisam de revisão"}
+   ],
+   "conclusion": "O imposto muda. A decisão continua sendo sua."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-23",
+ "eixo": "Adaptação e estratégia",
+ "formato": "carrossel serifado (5 slides: capa A + B com foto)",
+ "tema": "3 perguntas para levar ao seu contador antes da virada",
+ "fotos": [
+  "G4 Traction v2_f672e26c… (1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r) — Adriano lendo à mesa, blazer claro (acervo FOTOS.md > Fotos Eventos/G4 Traction)"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "handle": true,
+   "zoom": 1.6,
+   "focus_x": 0.0,
+   "focus": 0.25,
+   "dark": 0.38,
+   "text_width": 0.46,
+   "lines": [
+    "Reforma não",
+    "se entende",
+    "sozinho.",
+    "---",
+    "Se entende",
+    "com o seu",
+    "[contador.]"
+   ]
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "focus_x": 0.6,
+   "lines": [
+    "1. MINHA NOTA FISCAL",
+    "!ESTÁ PRONTA?"
+   ],
+   "secondary": "As notas eletrônicas já têm campos para CBS e IBS desde 2026. Pergunte se o seu sistema emissor preenche certo."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "focus_x": 0.6,
+   "lines": [
+    "2. COMO FICA",
+    "!O MEU PREÇO?"
+   ],
+   "secondary": "A CBS substitui PIS e Cofins e é calculada \"por fora\". Veja com ele como isso entra na sua formação de preço."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "focus_x": 0.6,
+   "lines": [
+    "3. QUEM CONFERE",
+    "!A APURAÇÃO?"
+   ],
+   "secondary": "A apuração de CBS e IBS vem pré-preenchida todo mês, a partir das notas. Alguém precisa conferir e ajustar."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "focus_x": 0.6,
+   "lines": [
+    "PERGUNTA BOA ANTES",
+    "!EVITA SUSTO DEPOIS."
+   ],
+   "secondary": "Cada empresa é um caso. Vale sentar com seu contador ainda em dezembro."
+  }
+ ]
+}

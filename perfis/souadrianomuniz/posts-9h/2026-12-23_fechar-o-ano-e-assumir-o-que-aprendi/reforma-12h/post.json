@@ -1,0 +1,39 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-23",
+ "eixo": "O que vai mudar",
+ "formato": "carrossel explicativo (7 slides, condensado C)",
+ "tema": "O que entra e o que sai em 2027",
+ "fotos": ["G4 Traction v2_771aa74f… (1I5QddWoMwwmBmjV8mQIZdJrUtnz1tYrw) — Adriano estudando à mesa, blazer claro (acervo FOTOS.md > Fotos Eventos/G4 Traction); só na capa"],
+ "fontes": [
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3",
+  "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "REFORMA TRIBUTÁRIA", "counter": "01/07",
+   "title": ["O QUE ENTRA", "E O QUE SAI", "!EM 2027."],
+   "subtitle": "O básico da reforma do consumo, sem juridiquês.",
+   "photo": "../../../assets/fotos/1I5QddWoMwwmBmjV8mQIZdJrUtnz1tYrw.jpg", "focus": 0.45, "focus_x": 0.22, "zoom": 1.25, "arrow": true},
+  {"t": "C_point", "num": "01", "counter": "02/07", "label": "ENTRA",
+   "title": "CBS, A CONTRIBUIÇÃO FEDERAL SOBRE BENS E SERVIÇOS.",
+   "text": "Começa em 1º de janeiro de 2027 no lugar de PIS e Cofins. Alíquota-padrão de 10,4% em 2027."},
+  {"t": "C_point", "num": "02", "counter": "03/07", "label": "ENTRA",
+   "title": "IBS, O IMPOSTO DE ESTADOS E MUNICÍPIOS.",
+   "text": "Em 2027 e 2028 é só 0,1%. Ele cresce aos poucos enquanto ICMS e ISS diminuem."},
+  {"t": "C_point", "num": "03", "counter": "04/07", "label": "SAI",
+   "title": "PIS E COFINS DEIXAM DE EXISTIR. O IPI VAI A ZERO.",
+   "text": "O IPI fica zerado para quase tudo. A exceção são produtos com incentivo da Zona Franca de Manaus."},
+  {"t": "C_point", "num": "04", "counter": "05/07", "label": "ENTRA",
+   "title": "IMPOSTO SELETIVO, SÓ PARA UMA LISTA DE PRODUTOS.",
+   "text": "Vale para itens específicos definidos em lei e começa em 2 de fevereiro de 2027."},
+  {"t": "C_point", "num": "05", "counter": "06/07", "label": "FICA, POR ENQUANTO",
+   "title": "ICMS E ISS CONTINUAM ATÉ 2032.",
+   "text": "De 2029 a 2032 caem para 90%, 80%, 70% e 60% das alíquotas atuais. Em 2033 deixam de existir."},
+  {"t": "C_close", "counter": "07/07", "align": "left",
+   "title": "NÃO É SÓ IMPOSTO NOVO. É UM JEITO NOVO DE CALCULAR.",
+   "text": "Salve para consultar na virada. Às 18h: o que levar para o seu contador."}
+ ]
+}

@@ -59,6 +59,21 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 - A conferir na fonte oficial antes de usar (vistos só em escritório de advocacia, Lefosse 21/12/2026): alíquota de
   referência da CBS de 10,5% para 2027 (Resolução do Senado 09/12/2026); regime transitório de recolhimento
   jan–out/2027; Imposto Seletivo com efeitos a partir de 02/02/2027; Cashback Desconto em contas de consumo.
+- 23/12/2026, Agência Senado (09/12/2026): alíquota de referência da CBS para 2027 = 10,5%, aprovada pelo Senado (PRS 76/2026);
+  em 2027 e 2028 a CBS é reduzida em 0,1 p.p. (compensa o IBS de 0,1%). https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027
+  (Câmara/legin lista a Resolução nº 61, de 10/12/2026: https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html — não aberta)
+- 23/12/2026, Cartilha CBS da Receita (atualização 16/12/2026): alíquota-padrão da CBS 10,4% em 2027; IBS 0,1% em 2027 e 2028
+  (0,05% estadual + 0,05% municipal); Imposto Seletivo começa em 02/02/2027 (até 01/02 os itens seguem com IPI); IPI zero exceto
+  produtos da ZFM feitos fora dela; ICMS/ISS a 90%, 80%, 70%, 60% em 2029–2032 e extintos em 2033; notas eletrônicas já têm campos de
+  CBS e IBS desde 2026; CBS/IBS cobrados "por fora"; crédito = desconta o que foi pago nas etapas anteriores (LC 214/2025, art. 47);
+  pagamento mensal da CBS em 2027 em duas etapas (Ato Conjunto RFB/CGIBS nº 15/2026); cashback por depósito a partir de abril/2027.
+  https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/
+- 23/12/2026, Fazenda (18/12/2026), boatos desmentidos: "tudo 10,5% mais caro" (CBS substitui PIS/Cofins já embutidos); "CBS de 26,5%"
+  (26,5% é teto de CBS+IBS em 2033); cesta básica com alíquota zero; "cadastro para cashback" é golpe; CBS não incide sobre Pix/transferências.
+  https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria
+- 23/12/2026, Secom (26/11/2026): apuração assistida mensal com ajustes até o fim do mês seguinte; NFS-e na plataforma nacional; Simples
+  continua (~6,2 mi empresas), MEI segue no DAS; prazo de desistência do híbrido foi 20/12 (vencido).
+- Boato "vou pagar o dobro" NÃO aparece nas fontes oficiais lidas em 23/12: para o mito x verdade de 24/12, usar os boatos acima.
 
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
@@ -74,3 +89,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 | 31/12 | A reforma começa amanhã: o que já está definido | O que eu fiz na minha empresa para virar o ano preparado (sem inventar fatos: em formato de lista do que um dono deve ter feito) |
 
 ## Registro da série (data | horário | eixo | formato | tema | fontes)
+2026-12-23 | 12h | O que vai mudar | carrossel explicativo 7 slides (C, capa com foto 1I5QddWoMwwmBmjV8mQIZdJrUtnz1tYrw) | O que entra e o que sai em 2027 (CBS, IBS 0,1%, PIS/Cofins extintos, IPI zero exceto ZFM, IS em 02/02/2027, ICMS/ISS até 2032) | Secom 26/11/2026; Senado 09/12/2026; Cartilha CBS RFB 16/12/2026; Fazenda 18/12/2026
+2026-12-23 | 18h | Adaptação e estratégia | carrossel serifado 5 slides (capa A + B com foto 1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r) | 3 perguntas para levar ao contador antes da virada (nota fiscal, preço, apuração) | Cartilha CBS RFB 16/12/2026; Secom 26/11/2026
+2026-12-23 | LinkedIn | Adaptação (ângulo do gestor) | imagem única, cartões | A reforma não é só do contador: reunião contador + financeiro + comercial | Secom 26/11/2026; Cartilha CBS RFB 16/12/2026
