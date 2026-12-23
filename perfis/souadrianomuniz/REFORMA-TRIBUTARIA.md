@@ -37,6 +37,11 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   Erro comum do dono · "3 perguntas para o seu contador" · Glossário rápido (CBS, IBS, IS, crédito).
 - Imagem única com frase forte (A com foto do Adriano, ou B/C sobre preto).
 - Público variado: prestador de serviço, comércio, indústria, empresa do Simples, quem vende para empresa (B2B).
+- IMAGENS (pedido do Adriano em 23/12/2026: "Alguns posts sobre o imposto, não precisa ter minha imagem, pode ter gráficos ou banco de
+  imagens"): nos posts da reforma, priorize GRÁFICOS (barras/linha do tempo desenhados em PIL na mesma paleta, com números de fonte
+  oficial e a fonte escrita no slide; ex.: posts-9h/2026-12-23_*/reforma-12h/chart_12h.py) e FOTOS DE BANCO (Unsplash gratuita, mesmo
+  processo do LinkedIn em DIARIO-9H.md; nada de cédulas, políticos, logos ou símbolos religiosos/partidários). Foto do Adriano só de vez em
+  quando, não é obrigatória.
 - Visual: mesma linha do feed (BRAND.md, REGRA Nº 1) via render_v2.py. Slides de conteúdo podem ser sem foto
   (C_point/C_close/B/D_text sobre preto/vinho). Foto do Adriano quando houver, diferente da foto do post das 9h do
   mesmo dia; nesta série pode repetir foto de mais de 30 dias atrás, nunca a mesma foto em 7 dias. Nunca imagem de IA.
@@ -89,6 +94,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 | 31/12 | A reforma começa amanhã: o que já está definido | O que eu fiz na minha empresa para virar o ano preparado (sem inventar fatos: em formato de lista do que um dono deve ter feito) |
 
 ## Registro da série (data | horário | eixo | formato | tema | fontes)
-2026-12-23 | 12h | O que vai mudar | carrossel explicativo 7 slides (C, capa com foto 1I5QddWoMwwmBmjV8mQIZdJrUtnz1tYrw) | O que entra e o que sai em 2027 (CBS, IBS 0,1%, PIS/Cofins extintos, IPI zero exceto ZFM, IS em 02/02/2027, ICMS/ISS até 2032) | Secom 26/11/2026; Senado 09/12/2026; Cartilha CBS RFB 16/12/2026; Fazenda 18/12/2026
-2026-12-23 | 18h | Adaptação e estratégia | carrossel serifado 5 slides (capa A + B com foto 1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r) | 3 perguntas para levar ao contador antes da virada (nota fiscal, preço, apuração) | Cartilha CBS RFB 16/12/2026; Secom 26/11/2026
+2026-12-23 | 12h | O que vai mudar | carrossel explicativo 7 slides (C; refeito às 21:13Z a pedido do Adriano: capa com foto de banco Unsplash xkArbdUcUeE e slide 06 com gráfico ICMS/ISS 2028–2033, sem foto dele) | O que entra e o que sai em 2027 (CBS, IBS 0,1%, PIS/Cofins extintos, IPI zero exceto ZFM, IS em 02/02/2027, ICMS/ISS até 2032) | Secom 26/11/2026; Senado 09/12/2026; Cartilha CBS RFB 16/12/2026; Fazenda 18/12/2026
+2026-12-23 | 18h | Adaptação e estratégia | carrossel serifado 5 slides (capa A + B; refeito às 21:13Z com foto de banco Unsplash MhqUBTxQ3Hw, sem foto dele) | 3 perguntas para levar ao contador antes da virada (nota fiscal, preço, apuração) | Cartilha CBS RFB 16/12/2026; Secom 26/11/2026
 2026-12-23 | LinkedIn | Adaptação (ângulo do gestor) | imagem única, cartões | A reforma não é só do contador: reunião contador + financeiro + comercial | Secom 26/11/2026; Cartilha CBS RFB 16/12/2026

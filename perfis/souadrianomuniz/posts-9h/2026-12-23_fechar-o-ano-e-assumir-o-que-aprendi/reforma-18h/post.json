@@ -2,10 +2,10 @@
  "automacao": "série reforma tributária — 18h",
  "data": "2026-12-23",
  "eixo": "Adaptação e estratégia",
- "formato": "carrossel serifado (5 slides: capa A + B com foto)",
+ "formato": "carrossel serifado (5 slides: capa A + B, foto de banco)",
  "tema": "3 perguntas para levar ao seu contador antes da virada",
  "fotos": [
-  "G4 Traction v2_f672e26c… (1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r) — Adriano lendo à mesa, blazer claro (acervo FOTOS.md > Fotos Eventos/G4 Traction)"
+  "Unsplash MhqUBTxQ3Hw 'Two people reviewing documents at a table' — Olena Kholina — https://unsplash.com/photos/two-people-reviewing-documents-at-a-table-MhqUBTxQ3Hw (Unsplash License); sem foto do Adriano (pedido dele em 23/12)"
  ],
  "fontes": [
   "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
@@ -18,12 +18,12 @@
  "slides": [
   {
    "t": "A",
-   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "photo": "../../../assets/fotos/unsplash-MhqUBTxQ3Hw.jpg",
    "handle": true,
-   "zoom": 1.6,
-   "focus_x": 0.0,
-   "focus": 0.25,
-   "dark": 0.38,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "dark": 0.5,
    "text_width": 0.46,
    "lines": [
     "Reforma não",
@@ -33,11 +33,13 @@
     "Se entende",
     "com o seu",
     "[contador.]"
-   ]
+   ],
+   "grad": 0.9,
+   "grad_reach": 0.85
   },
   {
    "t": "B",
-   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "photo": "../../../assets/fotos/unsplash-MhqUBTxQ3Hw.jpg",
    "blur": 18,
    "dark": 0.72,
    "focus_x": 0.6,
@@ -49,7 +51,7 @@
   },
   {
    "t": "B",
-   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "photo": "../../../assets/fotos/unsplash-MhqUBTxQ3Hw.jpg",
    "blur": 18,
    "dark": 0.72,
    "focus_x": 0.6,
@@ -61,7 +63,7 @@
   },
   {
    "t": "B",
-   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "photo": "../../../assets/fotos/unsplash-MhqUBTxQ3Hw.jpg",
    "blur": 18,
    "dark": 0.72,
    "focus_x": 0.6,
@@ -73,7 +75,7 @@
   },
   {
    "t": "B",
-   "photo": "../../../assets/fotos/1Va38dDkKf2jY1lTvsolGWFqVy1nYql8r.jpg",
+   "photo": "../../../assets/fotos/unsplash-MhqUBTxQ3Hw.jpg",
    "blur": 18,
    "dark": 0.72,
    "focus_x": 0.6,
