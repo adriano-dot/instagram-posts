@@ -1,0 +1,51 @@
+{
+  "slides": [
+    {
+      "kicker": "Checklist",
+      "title": ["Propostas paradas", "!antes do fim do ano?"],
+      "body": "Não dê [desconto no desespero]. Faça isto.",
+      "photo": "../../assets/fotos/banco/businessman-thinking_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O erro comum",
+      "title": ["Dezembro não é", "[hora de implorar]."],
+      "body": "Proposta parada não pede desconto. Pede [próximo passo claro]. Desconto no desespero ensina o cliente a esperar o fim do ano para comprar."
+    },
+    {
+      "bg": "light",
+      "kicker": "Antes do contato",
+      "title": ["Revise cada", "[proposta aberta]"],
+      "items": [
+        "Qual [problema] ela resolve",
+        "Quem [decide] do lado do cliente",
+        "Quando foi o [último contato]",
+        "O que ficou [combinado]"
+      ]
+    },
+    {
+      "kicker": "Na conversa",
+      "title": ["Retome pelo [problema],", "não pelo preço."],
+      "body": "Pergunte se o desafio que ele trouxe ainda existe. Se existe, a proposta ainda faz sentido.",
+      "photo": "../../assets/fotos/banco/business-handshake_2.jpg"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Para fechar",
+      "title": ["Saia com um", "[próximo passo]"],
+      "items": [
+        "Pergunte o que [falta] para decidir",
+        "Ajuste o [escopo], não o preço",
+        "Combine a [data] da resposta",
+        "Registre tudo no [CRM]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Fechamento",
+      "title": ["Proposta parada", "não é proposta", "!perdida."],
+      "body": "Comente [PROPOSTA] que te mandamos este checklist.\nQuer destravar o seu funil? Agende o [Diagnóstico Estratégico] gratuito pelo link da bio."
+    }
+  ]
+}
