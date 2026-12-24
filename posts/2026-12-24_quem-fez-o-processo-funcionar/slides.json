@@ -1,0 +1,71 @@
+{
+  "slides": [
+    {
+      "kicker": "Fim de ano",
+      "title": [
+        "Quem fez o seu",
+        "!processo funcionar?"
+      ],
+      "body": "Não foi só o [vendedor estrela].",
+      "photo": "../../assets/fotos/banco/office-teamwork_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Opinião contrária",
+      "title": [
+        "Reconhecer só quem",
+        "[bateu a meta]",
+        "é pouco."
+      ],
+      "body": "A venda do top 1 passou por quem [respondeu o lead], fez o follow-up e manteve o CRM em dia."
+    },
+    {
+      "bg": "light",
+      "kicker": "Quem quase ninguém vê",
+      "title": [
+        "Os bastidores",
+        "da [venda]"
+      ],
+      "items": [
+        "Quem respondeu o [lead] rápido",
+        "Quem fez o [follow-up] sem cobrança",
+        "Quem manteve o [CRM] atualizado",
+        "Quem treinou o [vendedor novo]"
+      ]
+    },
+    {
+      "kicker": "A virada",
+      "title": [
+        "O que é [reconhecido]",
+        "se repete."
+      ],
+      "body": "Se só o resultado é celebrado, o time aprende que o [processo] não importa.",
+      "photo": "../../assets/fotos/banco/business-team-meeting_3.jpg"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Antes do Natal",
+      "title": [
+        "Reconheça",
+        "[a rotina]"
+      ],
+      "items": [
+        "Agradeça pelo [nome] e pela atitude",
+        "Mostre o que a [rotina] destravou",
+        "Celebre quem seguiu o [processo]",
+        "Leve isso para as [metas] de 2027"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Feliz Natal",
+      "title": [
+        "Mande para quem",
+        "!fez o processo",
+        "funcionar."
+      ],
+      "body": "\"Vendas é processo, não talento.\" — Geovane Araújo, CEO e fundador\nPara estruturar o seu em 2027: [Diagnóstico Estratégico] gratuito no link da bio."
+    }
+  ]
+}
