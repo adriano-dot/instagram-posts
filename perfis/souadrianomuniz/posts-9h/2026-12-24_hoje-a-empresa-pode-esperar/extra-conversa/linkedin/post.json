@@ -1,0 +1,23 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-24",
+ "formato": "imagem única (1 página, layout de cartões)",
+ "tema": "Descobrir tudo sozinho custa caro. Uma conversa certa encurta o caminho.",
+ "fotos": ["Unsplash FXRsHglusO4 'Two businessmen discussing work over coffee' — Vitaly Gariev — https://unsplash.com/photos/two-businessmen-discussing-work-over-coffee-FXRsHglusO4 (Unsplash License)"],
+ "size": [1080, 1350],
+ "pdf": "Descobrir tudo sozinho custa caro - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Gestão · Aprendizado",
+   "title": ["Descobrir tudo", "sozinho custa caro."],
+   "subtitle": "Uma conversa certa encurta o caminho.",
+   "photo": "../../../../assets/fotos/unsplash-FXRsHglusO4.jpg", "focus": 0.35, "focus_x": 0.55,
+   "cards": [
+    {"label": "Em vez de", "text": "testar sozinho por meses até acertar"},
+    {"label": "Faça", "text": "30 minutos com quem já resolveu esse problema, com 3 perguntas prontas"},
+    {"label": "E observe", "text": "quantos erros você deixa de pagar para aprender"}
+   ],
+   "conclusion": "Experiência dos outros também é atalho."
+  }
+ ]
+}

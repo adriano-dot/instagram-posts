@@ -1,0 +1,16 @@
+{
+ "automacao": "post extra (pedido do Adriano em 24/12, ideia a partir de um post de referência de outro perfil; frase reescrita, sem nome ou @ de terceiros)",
+ "data": "2026-12-24",
+ "formato": "imagem única (Template A)",
+ "tema": "Fazer tudo sozinho parece coragem. Quase sempre é só atraso.",
+ "fotos": ["G4 Traction v2_94c5fee6 (1lOwctiUsixYBYd8oh8hB7Ok0X5M4Wi9Y) — Adriano de perfil, camisa branca, escutando com as mãos juntas; recomposta (fundo estendido à esquerda) para o rosto ficar à direita do texto; usada antes em 07/12"],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../../assets/fotos/1lOwct_prep.jpg",
+   "handle": true, "zoom": 1.0, "focus_x": 0.5, "focus": 0.5, "dark": 0.46, "text_width": 0.52, "grad": 0.9, "grad_reach": 0.8,
+   "lines": ["Fazer tudo", "sozinho parece", "coragem.", "---", "Quase sempre", "é só", "[atraso.]"]
+  }
+ ]
+}
