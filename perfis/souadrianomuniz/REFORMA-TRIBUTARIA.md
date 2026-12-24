@@ -80,6 +80,19 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   continua (~6,2 mi empresas), MEI segue no DAS; prazo de desistência do híbrido foi 20/12 (vencido).
 - Boato "vou pagar o dobro" NÃO aparece nas fontes oficiais lidas em 23/12: para o mito x verdade de 24/12, usar os boatos acima.
 
+- 24/12/2026, Cartilha Cashback da Receita (atualização 02/12/2026): direito = família no CadÚnico, renda por pessoa até meio salário
+  mínimo, CPF regular; inclusão automática, sem inscrição; 100% da CBS no botijão até 13 kg e em luz, água, esgoto, gás canalizado e
+  telecom (IBS 20%), 20% de CBS e IBS nas demais compras; cesta básica fora (já tem alíquota zero); CBS desde jan/2027, IBS desde
+  jan/2029; não pagar taxas nem enviar senhas. https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_cashback.pdf/
+- 24/12/2026, Cartilha Medicamentos da Receita (sem data no texto; cita LC 227/2026): redução de 60% nas alíquotas de CBS e IBS para os
+  demais medicamentos; alíquota zero para doenças raras/negligenciadas, câncer, diabetes, cardiovasculares, HIV/ISTs, Farmácia Popular,
+  soros e vacinas; absorventes e coletores com alíquota zero; lista revista a cada 120 dias. https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_medicamentos.pdf/
+- 24/12/2026, reconferidos: Fazenda 18/12/2026 (boatos: 10,5% mais caro; CBS de 26,5%; arroz e feijão taxados; cadastro de cashback é
+  golpe; autônomo virar empresa; Pix) e Cartilha CBS 16/12/2026 (cesta básica alíquota zero item por item; CBS "por fora"; tributo
+  informado na nota "sempre que possível"; nota com CPF para o cashback; primeira devolução do cashback em abril/2027 só na página da Fazenda).
+- 24/12/2026, Fazenda (02/12/2026): Programa Nacional de Conformidade Tributária 2027 — adesão automática; quem age de boa-fé com dúvida
+  real não é penalizado nas obrigações acessórias; vale até 31/12/2027. https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
@@ -87,7 +100,7 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 | 24/12 | Cesta básica, remédios e cashback: o que muda na conta de casa (leve, informativo) | Mito x verdade: "vou pagar o dobro de imposto em 2027" |
 | 25/12 | Glossário de Natal: CBS, IBS, IS em uma frase cada | (leve) A reforma em uma linha do tempo 2027 → 2033 |
 | 26/12 | Crédito: por que o seu fornecedor passa a importar | Como revisar o preço sem susto |
-| 27/12 | Simples Nacional na reforma: o que continua e o que muda | O que o vendedor responde quando o cliente pergunta da reforma |
+| 27/12 | Simples Nacional na reforma: o que continua e o que muda | O que o vendedor responde quando o cliente pergunta da reforma (o LinkedIn de 24/12 já tratou disso: mudar o ângulo, ex.: o que o time interno precisa saber) |
 | 28/12 | Nota fiscal com CBS e IBS: o que aparece | Contratos longos: o que revisar com o jurídico |
 | 29/12 | Apuração pré-preenchida: o que é | Rotina mensal do dono para acompanhar o novo imposto |
 | 30/12 | Antes x depois: comprar e vender em 2026 x 2027 | Checklist da virada |
@@ -97,3 +110,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-23 | 12h | O que vai mudar | carrossel explicativo 7 slides (C; refeito às 21:13Z a pedido do Adriano: capa com foto de banco Unsplash xkArbdUcUeE e slide 06 com gráfico ICMS/ISS 2028–2033, sem foto dele) | O que entra e o que sai em 2027 (CBS, IBS 0,1%, PIS/Cofins extintos, IPI zero exceto ZFM, IS em 02/02/2027, ICMS/ISS até 2032) | Secom 26/11/2026; Senado 09/12/2026; Cartilha CBS RFB 16/12/2026; Fazenda 18/12/2026
 2026-12-23 | 18h | Adaptação e estratégia | carrossel serifado 5 slides (capa A + B; refeito às 21:13Z com foto de banco Unsplash MhqUBTxQ3Hw, sem foto dele) | 3 perguntas para levar ao contador antes da virada (nota fiscal, preço, apuração) | Cartilha CBS RFB 16/12/2026; Secom 26/11/2026
 2026-12-23 | LinkedIn | Adaptação (ângulo do gestor) | imagem única, cartões | A reforma não é só do contador: reunião contador + financeiro + comercial | Secom 26/11/2026; Cartilha CBS RFB 16/12/2026
+2026-12-24 | 12h | O que vai mudar | pergunta e resposta, carrossel serifado 7 slides (capa A + B com foto de banco Unsplash HptP2DTMT1g, sem foto dele) | Cesta básica, remédios e cashback: o que muda na conta de casa | Cartilha CBS 16/12/2026; Cartilha Cashback RFB 02/12/2026; Cartilha Medicamentos RFB; Fazenda 18/12/2026
+2026-12-24 | 18h | Adaptação e estratégia | mito x verdade, carrossel condensado C 7 slides, sem foto | 5 frases sobre a CBS (10,5% mais caro, 26,5%, Pix, autônomo virar empresa = mitos; CBS por fora = verdade) e conferir na fonte antes de repassar ao time/cliente | Fazenda 18/12/2026; Cartilha CBS 16/12/2026
+2026-12-24 | LinkedIn | Adaptação (ângulo do gestor) | carrossel documento 6 páginas, cartões | Seu cliente vai perguntar da reforma: preço, proposta e nota, time comercial | Fazenda 18/12/2026; Cartilha CBS 16/12/2026

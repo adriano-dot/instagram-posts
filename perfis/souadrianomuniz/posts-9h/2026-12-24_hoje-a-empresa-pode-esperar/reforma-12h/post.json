@@ -1,0 +1,62 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-24",
+ "eixo": "O que vai mudar",
+ "formato": "pergunta e resposta, carrossel serifado 7 slides (capa A + B com foto desfocada)",
+ "tema": "Cesta básica, remédios e cashback: o que muda na conta de casa",
+ "fotos": [
+  "Unsplash HptP2DTMT1g 'Inside a small grocery store filled with produce' — Bruno BD — https://unsplash.com/photos/inside-a-small-grocery-store-filled-with-produce-HptP2DTMT1g (Unsplash License); sem foto do Adriano"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
+  "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_cashback.pdf/",
+  "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/cartilhas/cartilha_receita_federal_medicamentos.pdf/",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.6,
+   "focus": 0.5,
+   "dark": 0.5,
+   "text_width": 0.6,
+   "grad": 0.92,
+   "grad_reach": 0.9,
+   "lines": ["A reforma", "também chega", "na conta", "de casa.", "---", "O que muda no", "[mercado.]"]
+  },
+  {
+   "t": "B", "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg", "blur": 18, "dark": 0.74,
+   "lines": ["CESTA BÁSICA", "!PAGA CBS?"],
+   "secondary": "Não. Os alimentos da Cesta Básica Nacional têm alíquota zero de CBS e de IBS. A lista está na lei, item por item: arroz, feijão, leite, café, carnes, pão francês..."
+  },
+  {
+   "t": "B", "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg", "blur": 18, "dark": 0.74,
+   "lines": ["E OS", "!REMÉDIOS?"],
+   "secondary": "Os da lista de alíquota zero (câncer, diabetes, doenças cardiovasculares, HIV, doenças raras, Farmácia Popular) ficam sem CBS e IBS. Os demais têm redução de 60% nas alíquotas."
+  },
+  {
+   "t": "B", "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg", "blur": 18, "dark": 0.74,
+   "lines": ["O QUE É O", "!CASHBACK?"],
+   "secondary": "A devolução de parte da CBS para famílias do CadÚnico com renda de até meio salário mínimo por pessoa. Contam as compras feitas a partir de janeiro de 2027."
+  },
+  {
+   "t": "B", "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg", "blur": 18, "dark": 0.74,
+   "lines": ["QUANTO", "!VOLTA?"],
+   "secondary": "100% da CBS no botijão de até 13 kg e nas contas de luz, água, esgoto, gás canalizado e telecom. 20% nas demais compras. A cesta básica não entra: já tem alíquota zero."
+  },
+  {
+   "t": "B", "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg", "blur": 18, "dark": 0.74,
+   "lines": ["PRECISA SE", "!CADASTRAR?"],
+   "secondary": "Não. Quem tem direito entra automaticamente. Para o cálculo, vale pedir a nota com o CPF de alguém da família. Link pedindo cadastro ou taxa é golpe."
+  },
+  {
+   "t": "B", "photo": "../../../assets/fotos/unsplash-HptP2DTMT1g.jpg", "blur": 18, "dark": 0.8,
+   "lines": ["INFORMAÇÃO CERTA", "!VALE MAIS QUE BOATO."],
+   "secondary": "Fontes: Receita Federal e Ministério da Fazenda, dezembro de 2026. Às 18h: mito ou verdade sobre a CBS."
+  }
+ ]
+}

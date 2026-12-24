@@ -1,0 +1,52 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-24",
+ "formato": "carrossel 5 slides (C_cover com foto + C_point + C_close)",
+ "linha": "Família (véspera de Natal, quinta)",
+ "tema": "Hoje a empresa pode esperar. A mesa, não.",
+ "fotos": [
+  "IMG-20260208-WA0007 (1lgFdvfzbMXSOXDjzU-0CM4yrmrw8O5r6) — Adriano sorrindo de terno claro ao lado de uma mulher de branco, parede vermelha V4 (acervo FOTOS.md > Fotos Trajetória/TBT/Fotos V4 Company; sem fotos novas na pasta 9h; fotos da pasta 9h já usadas em 30 dias). Ninguém identificado por nome."
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "VÉSPERA DE NATAL",
+   "counter": "01/05",
+   "title": ["HOJE A EMPRESA", "PODE ESPERAR.", "!A MESA, NÃO."],
+   "subtitle": "Três coisas que eu levo para a noite de hoje.",
+   "photo": "../../../assets/fotos/1lgFdvfzbMXSOXDjzU-0CM4yrmrw8O5r6.jpg",
+   "focus": 0.08,
+   "focus_x": 0.5,
+   "arrow": true
+  },
+  {
+   "t": "C_point",
+   "num": "01",
+   "counter": "02/05",
+   "title": "A PENDÊNCIA FICA NO PAPEL, NÃO NA CABEÇA.",
+   "text": "O que ficou para depois vai anotado, com data. Assim eu consigo estar onde estou."
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "counter": "03/05",
+   "title": "ESCUTO MAIS DO QUE CONTO.",
+   "text": "O ano inteiro eu falo de meta, time e cliente. Hoje a pergunta é outra: como foi o seu ano?"
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "counter": "04/05",
+   "title": "AGRADEÇO EM VOZ ALTA.",
+   "text": "Quem segura a casa enquanto eu seguro a empresa merece ouvir isso. Não só supor que eu sinto."
+  },
+  {
+   "t": "C_close",
+   "counter": "05/05",
+   "align": "left",
+   "title": "SUCESSO QUE NÃO CHEGA EM CASA NÃO ESTÁ COMPLETO.",
+   "text": "Feliz Natal para você e para quem está à sua mesa."
+  }
+ ]
+}

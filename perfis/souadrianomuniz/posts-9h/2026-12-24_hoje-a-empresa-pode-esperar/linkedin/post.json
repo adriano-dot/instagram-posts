@@ -1,0 +1,167 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-24",
+ "formato": "carrossel em documento (PDF, 6 páginas) no layout de cartões",
+ "tema": "Seu cliente vai perguntar da reforma. O vendedor precisa responder com fato, não com boato.",
+ "serie": "reforma tributária — ângulo do gestor (time comercial, preço, proposta)",
+ "fotos": [
+  "Unsplash GInTp0NE14w 'Customers interact with a cashier at a store' — Vitaly Gariev — https://unsplash.com/photos/customers-interact-with-a-cashier-at-a-store-GInTp0NE14w (Unsplash License) — capa",
+  "Unsplash LgE3whpa5VA 'A calculator sitting on top of a table next to a laptop' — Jakub Żerdzicki — https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-table-next-to-a-laptop-LgE3whpa5VA (Unsplash License) — página 02",
+  "Unsplash Oyf1-w0lxbE 'Man and woman talking in front of gray tabletop inside shop' — Toa Heftiba — https://unsplash.com/photos/man-and-woman-talking-in-front-of-gray-tabletop-inside-shop-Oyf1-w0lxbE (Unsplash License) — página 03",
+  "Unsplash dspKrJYp644 'Desk with calculator, charts and pencil' — Cht Gsml — https://unsplash.com/photos/desk-with-calculator-charts-and-pencil-dspKrJYp644 (Unsplash License) — página 04",
+  "Unsplash WcFw7p_Jh0w 'People interacting at a modern retail counter' — Madeline Liu — https://unsplash.com/photos/people-interacting-at-a-modern-retail-counter-WcFw7p_Jh0w (Unsplash License) — fecho"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Seu cliente vai perguntar da reforma - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Vendas · Reforma tributária",
+   "title": [
+    "Seu cliente vai",
+    "perguntar da reforma."
+   ],
+   "subtitle": "Responda com fato, não com boato.",
+   "photo": "../../../assets/fotos/unsplash-GInTp0NE14w.jpg",
+   "focus": 0.35,
+   "focus_x": 0.6,
+   "cards": [
+    {
+     "label": "Em vez de dizer",
+     "text": "\"Vai ficar tudo 10,5% mais caro.\""
+    },
+    {
+     "label": "Responda",
+     "text": "\"A CBS entra no lugar de PIS e Cofins. Vou te mostrar o que muda no seu pedido.\""
+    },
+    {
+     "label": "E observe",
+     "text": "a conversa voltar para a compra"
+    }
+   ],
+   "conclusion": "Quem explica com calma vende com confiança."
+  },
+  {
+   "kicker": "Vendas · Reforma tributária",
+   "title": [
+    "Preço"
+   ],
+   "subtitle": "Não reajuste pelo boato.",
+   "photo": "../../../assets/fotos/unsplash-LgE3whpa5VA.jpg",
+   "focus": 0.5,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Subir tudo \"por garantia\" em janeiro."
+    },
+    {
+     "label": "Faça assim",
+     "text": "Refaça a conta com o contador: o que sai (PIS e Cofins) e o que entra (CBS, calculada por fora)."
+    },
+    {
+     "label": "Por quê",
+     "text": "Reajuste sem conta afasta cliente e não protege a margem."
+    }
+   ],
+   "conclusion": "Preço se defende com conta."
+  },
+  {
+   "kicker": "Vendas · Reforma tributária",
+   "title": [
+    "Proposta e nota"
+   ],
+   "subtitle": "Mostre o imposto com clareza.",
+   "photo": "../../../assets/fotos/unsplash-Oyf1-w0lxbE.jpg",
+   "focus": 0.4,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Mandar a proposta sem dizer como o imposto vai aparecer."
+    },
+    {
+     "label": "Faça assim",
+     "text": "Combine com o financeiro como a CBS aparece na proposta e na nota."
+    },
+    {
+     "label": "Por quê",
+     "text": "Cliente que entende o valor não se assusta com a nota."
+    }
+   ],
+   "conclusion": "Clareza na proposta evita atrito no fechamento."
+  },
+  {
+   "kicker": "Vendas · Reforma tributária",
+   "title": [
+    "Time comercial"
+   ],
+   "subtitle": "Uma resposta só, para todos.",
+   "photo": "../../../assets/fotos/unsplash-dspKrJYp644.jpg",
+   "focus": 0.5,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Cada vendedor explicando a reforma do seu jeito."
+    },
+    {
+     "label": "Faça assim",
+     "text": "15 minutos na reunião: o que muda, o que não muda e quando chamar o financeiro."
+    },
+    {
+     "label": "Por quê",
+     "text": "Resposta desencontrada passa insegurança para o cliente."
+    }
+   ],
+   "conclusion": "Time alinhado transmite segurança."
+  },
+  {
+   "kicker": "Vendas · Reforma tributária",
+   "title": [
+    "O roteiro dos",
+    "15 minutos"
+   ],
+   "flow": true,
+   "num": true,
+   "cards": [
+    {
+     "label": "O fato",
+     "text": "A CBS entra no lugar de PIS e Cofins."
+    },
+    {
+     "label": "Os boatos",
+     "text": "Não é 10,5% a mais em tudo. Não incide sobre Pix."
+    },
+    {
+     "label": "O nosso caso",
+     "text": "O que muda nos nossos preços."
+    },
+    {
+     "label": "O limite",
+     "text": "Dúvida técnica vai para o contador."
+    }
+   ],
+   "conclusion": "Ninguém precisa virar contador."
+  },
+  {
+   "kicker": "Vendas · Reforma tributária",
+   "title": [
+    "Reforma também",
+    "é assunto de vendas."
+   ],
+   "subtitle": "Quem explica melhor, vende melhor.",
+   "photo": "../../../assets/fotos/unsplash-WcFw7p_Jh0w.jpg",
+   "focus": 0.6,
+   "focus_x": 0.5,
+   "text": "O imposto muda em janeiro. A confiança do cliente se constrói agora, na primeira pergunta que ele fizer.",
+   "cta": "Salve e mande para o seu time comercial"
+  }
+ ]
+}

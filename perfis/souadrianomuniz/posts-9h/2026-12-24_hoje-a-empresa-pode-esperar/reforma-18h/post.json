@@ -1,0 +1,55 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-24",
+ "eixo": "Adaptação e estratégia (o que o time e o cliente vão ouvir)",
+ "formato": "mito x verdade, carrossel condensado 7 slides (C, sem foto)",
+ "tema": "Mito ou verdade: 5 frases sobre a CBS que já circulam",
+ "fotos": ["sem foto (slides de texto sobre preto/vinho)"],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "REFORMA TRIBUTÁRIA",
+   "counter": "01/07",
+   "title": ["MITO", "OU VERDADE?", "!5 FRASES SOBRE A CBS."],
+   "subtitle": "O que já circula por aí e o que dizem a Receita Federal e a Fazenda.",
+   "arrow": true
+  },
+  {
+   "t": "C_point", "label": "MITO", "counter": "02/07",
+   "title": "“EM JANEIRO, TUDO VAI FICAR 10,5% MAIS CARO.”",
+   "text": "A CBS entra no lugar de PIS e Cofins, que já estão no preço. A alíquota-padrão em 2027 é 10,4%, e muitos itens têm alíquota menor ou zero."
+  },
+  {
+   "t": "C_point", "label": "MITO", "counter": "03/07",
+   "title": "“A CBS VAI SER DE 26,5%.”",
+   "text": "26,5% é o teto da soma de CBS e IBS quando o sistema estiver completo, em 2033. Em 2027: CBS de 10,4% e IBS de 0,1%."
+  },
+  {
+   "t": "C_point", "label": "MITO", "counter": "04/07",
+   "title": "“VAI TER IMPOSTO NOVO SOBRE O PIX.”",
+   "text": "A CBS incide sobre a venda de bens e serviços, não sobre transferência de dinheiro."
+  },
+  {
+   "t": "C_point", "label": "MITO", "counter": "05/07",
+   "title": "“AUTÔNOMO VAI TER QUE VIRAR EMPRESA.”",
+   "text": "O CNPJ da pessoa física só é obrigatório nas atividades previstas na lei, serve para cadastro e não transforma ninguém em empresa."
+  },
+  {
+   "t": "C_point", "label": "VERDADE", "counter": "06/07",
+   "title": "A CBS É CALCULADA “POR FORA”.",
+   "text": "Ela não entra no próprio cálculo, e o valor do tributo deve aparecer na nota sempre que possível. Vale revisar como isso entra no seu preço."
+  },
+  {
+   "t": "C_close",
+   "counter": "07/07",
+   "align": "left",
+   "title": "ANTES DE REPASSAR, CONFIRA NA FONTE.",
+   "text": "Seu time e seu cliente vão perguntar. Quem responde com informação oficial ganha confiança. Fontes: Receita Federal e Fazenda, dez/2026."
+  }
+ ]
+}
