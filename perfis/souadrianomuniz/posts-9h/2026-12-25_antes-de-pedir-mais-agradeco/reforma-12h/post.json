@@ -1,0 +1,60 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-25",
+ "eixo": "O que vai mudar (atualização: adiamento do início para 01/03/2027)",
+ "formato": "pergunta e resposta, carrossel condensado 7 slides (C_cover com foto de banco + C_point + C_close)",
+ "tema": "A reforma mudou de data: CBS, IBS e Imposto Seletivo começam em 1º de março de 2027",
+ "nota": "Substitui na pauta o 'glossário' previsto para 25/12: o comunicado conjunto RFB/CGIBS de 23/12 mudou a data de início e os posts de 23 e 24/12 falavam em 1º de janeiro.",
+ "fotos": ["Unsplash 7ja5zM7PBu8 'An open planner with a pen on a wooden desk' — Cabri Caldwell — https://unsplash.com/photos/an-open-planner-with-a-pen-on-a-wooden-desk-7ja5zM7PBu8 (Unsplash License, não Unsplash+); sem foto do Adriano"],
+ "fontes": [
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "REFORMA TRIBUTÁRIA",
+   "counter": "01/07",
+   "title": ["A REFORMA", "MUDOU DE DATA:", "!1º DE MARÇO."],
+   "subtitle": "O que muda e o que continua em janeiro e fevereiro de 2027, em 5 perguntas.",
+   "photo": "../../../assets/fotos/unsplash-7ja5zM7PBu8.jpg",
+   "focus": 0.5,
+   "focus_x": 0.4,
+   "arrow": true
+  },
+  {
+   "t": "C_point", "label": "O QUE FOI ADIADO?", "counter": "02/07",
+   "title": "A COBRANÇA DA CBS, DO IBS E DO IMPOSTO SELETIVO.",
+   "text": "O início passa de 1º de janeiro para 1º de março de 2027."
+  },
+  {
+   "t": "C_point", "label": "E EM JANEIRO E FEVEREIRO?", "counter": "03/07",
+   "title": "TUDO COMO HOJE.",
+   "text": "PIS, Cofins, IPI e IOF-Seguros seguem com as mesmas regras e obrigações até 28 de fevereiro. ICMS e ISS também."
+  },
+  {
+   "t": "C_point", "label": "A NOTA FISCAL MUDA?", "counter": "04/07",
+   "title": "CBS E IBS NA NOTA, SÓ COMO TESTE.",
+   "text": "A partir de janeiro, com as alíquotas reais (CBS 10,4% e IBS 0,1%), mas sem cobrança nem recolhimento até 28 de fevereiro."
+  },
+  {
+   "t": "C_point", "label": "QUEM JÁ ESTAVA PRONTO ADIANTA?", "counter": "05/07",
+   "title": "NÃO. TODO MUNDO COMEÇA EM 1º DE MARÇO.",
+   "text": "O comunicado pede que todas as empresas deixem a operação com CBS e IBS para essa data."
+  },
+  {
+   "t": "C_point", "label": "POR QUE MUDOU?", "counter": "06/07",
+   "title": "ACORDO HOMOLOGADO NO STF.",
+   "text": "União, Comitê Gestor do IBS e confederações do setor produtivo fecharam um acordo. A decisão já vale e ainda vai ao plenário do Supremo."
+  },
+  {
+   "t": "C_close",
+   "counter": "07/07",
+   "align": "left",
+   "title": "DOIS MESES A MAIS PARA TESTAR COM CALMA.",
+   "text": "Fonte: comunicado conjunto Receita Federal e Comitê Gestor do IBS, 23/12/2026. Às 18h: a linha do tempo completa."
+  }
+ ]
+}

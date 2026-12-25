@@ -1,0 +1,15 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-25",
+ "eixo": "Como vai ser + adaptação e estratégia (uma ação do dono em cada fase)",
+ "formato": "imagem única, linha do tempo desenhada em PIL (timeline_18h.py, mesma paleta do Template C), sem foto",
+ "tema": "A linha do tempo da reforma (atualizada com o adiamento) e o que o dono faz em cada fase",
+ "render": "python3 timeline_18h.py (nesta pasta) — não usa render_v2.py",
+ "fotos": ["sem foto"],
+ "fontes": [
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/",
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+ ],
+ "size": [1080, 1350]
+}

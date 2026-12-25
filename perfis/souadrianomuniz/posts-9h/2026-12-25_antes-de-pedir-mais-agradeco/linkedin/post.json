@@ -1,0 +1,29 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-25",
+ "formato": "imagem única (1 página, layout de cartões)",
+ "tema": "Prazo adiado não é prazo cancelado: use janeiro e fevereiro como ensaio geral da reforma",
+ "serie": "reforma tributária — ângulo do gestor (time e operação)",
+ "fotos": ["Unsplash rgKX4o2xSqI (https://unsplash.com/photos/team-collaborating-around-a-whiteboard-during-a-meeting-rgKX4o2xSqI) — Vitaly Gariev, Unsplash License (gratuita, não Unsplash+)"],
+ "fontes": [
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "pdf": "Prazo adiado nao e prazo cancelado - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Gestão · Reforma tributária",
+   "title": ["Prazo adiado não é", "prazo cancelado."],
+   "subtitle": "Janeiro e fevereiro viraram o ensaio geral.",
+   "photo": "../../../assets/fotos/unsplash-rgKX4o2xSqI.jpg",
+   "focus": 0.12, "focus_x": 0.5,
+   "cards": [
+    {"label": "Em vez de dizer ao time", "text": "\"Adiou, agora é só em março.\""},
+    {"label": "Use os dois meses para", "text": "emitir nota com CBS e IBS em teste e revisar preço e contratos com o contador"},
+    {"label": "E observe", "text": "onde o sistema, o cadastro e o time travam, enquanto o erro ainda não custa"}
+   ],
+   "conclusion": "Ensaio geral serve para errar antes da estreia."
+  }
+ ]
+}

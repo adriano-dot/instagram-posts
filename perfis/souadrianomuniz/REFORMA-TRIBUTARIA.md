@@ -93,12 +93,33 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 - 24/12/2026, Fazenda (02/12/2026): Programa Nacional de Conformidade Tributária 2027 — adesão automática; quem age de boa-fé com dúvida
   real não é penalizado nas obrigações acessórias; vale até 31/12/2027. https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria
 
+- 25/12/2026, ADIAMENTO (muda a série): comunicado conjunto Receita Federal + Comitê Gestor do IBS de 23/12/2026 (republicado pela
+  Receita em 24/12): início "definitivo e improrrogável" da incidência e cobrança da CBS, do IBS e do Imposto Seletivo passa para
+  01/03/2027; até 28/02/2027 PIS/Cofins, IPI e IOF-Seguros seguem com o mesmo regime e obrigações (ICMS/ISS pela legislação local);
+  notas continuam com destaque de CBS e IBS como teste, sem recolhimento até 28/02, com as alíquotas reais (CBS 10,4%, IBS 0,1%) desde
+  01/01/2027; destaque do IS só a partir de 01/03/2027 (até lá, IPI); PIS/Cofins de jan/fev poderá ser apropriado no cálculo da CBS a
+  partir de março; cashback para compras a partir de março/2027; Programa de Conformidade prorrogado até 28/02/2027; "todas as empresas
+  devem postergar o início da operação com a CBS e IBS para 01/03/2027". Motivo: acordo União + CGIBS + confederações nas ADIs 8.053 e
+  8.071, homologado por Toffoli em 21/12 (eficácia imediata), sujeito a referendo; Dino pediu destaque em 21/12 e o caso vai ao
+  plenário presencial, sem data (imprensa: Migalhas, Metrópoles, Assertif — pista, não oficial). Fazenda 19/12/2026: "o acordo não
+  suspende a exigibilidade de tributos"; em 2027 prioridade para orientação e regularização.
+  https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+  https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs
+  https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria
+  ATENÇÃO: a Cartilha CBS (16/12) ainda fala em 01/01/2027 e IS em 02/02/2027 — está desatualizada nesse ponto. Daqui em diante usar
+  01/03/2027 e acompanhar o julgamento no plenário do STF. Posts de 23 e 24/12 falavam em 1º de janeiro.
+- 25/12/2026, reconferidos na Cartilha CBS (16/12/2026): CBS-padrão 10,4% em 2027 (referência 10,5% − 0,1 p.p.); IBS 0,1% em 2027 e
+  2028; ICMS/ISS a 90%, 80%, 70% e 60% em 2029–2032 (ADCT art. 128) e extintos em 2033; 26,5% = teto CBS+IBS em 2033; "por fora";
+  crédito = tributo pago nas compras que a empresa desconta. Glossário RTC da Receita (versão III, maio/2026): CBS federal, IBS de
+  estados/DF/municípios, IS sobre produtos prejudiciais à saúde e ao meio ambiente, cobrança no destino, split payment sem data oficial.
+  https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/glossario-rtc-versao-iii-maio-de-2026.pdf
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
 | 23/12 | O que entra e o que sai em 2027 (carrossel, o que muda) | 3 perguntas para levar ao contador antes do dia 1º (imagem única ou carrossel curto) |
 | 24/12 | Cesta básica, remédios e cashback: o que muda na conta de casa (leve, informativo) | Mito x verdade: "vou pagar o dobro de imposto em 2027" |
-| 25/12 | Glossário de Natal: CBS, IBS, IS em uma frase cada | (leve) A reforma em uma linha do tempo 2027 → 2033 |
+| 25/12 | (feito: adiamento para 01/03/2027 em pergunta e resposta; o glossário fica para outro dia) | Linha do tempo atualizada + ação do dono em cada fase |
 | 26/12 | Crédito: por que o seu fornecedor passa a importar | Como revisar o preço sem susto |
 | 27/12 | Simples Nacional na reforma: o que continua e o que muda | O que o vendedor responde quando o cliente pergunta da reforma (o LinkedIn de 24/12 já tratou disso: mudar o ângulo, ex.: o que o time interno precisa saber) |
 | 28/12 | Nota fiscal com CBS e IBS: o que aparece | Contratos longos: o que revisar com o jurídico |
@@ -113,3 +134,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-24 | 12h | O que vai mudar | pergunta e resposta, carrossel serifado 7 slides (capa A + B com foto de banco Unsplash HptP2DTMT1g, sem foto dele) | Cesta básica, remédios e cashback: o que muda na conta de casa | Cartilha CBS 16/12/2026; Cartilha Cashback RFB 02/12/2026; Cartilha Medicamentos RFB; Fazenda 18/12/2026
 2026-12-24 | 18h | Adaptação e estratégia | mito x verdade, carrossel condensado C 7 slides, sem foto | 5 frases sobre a CBS (10,5% mais caro, 26,5%, Pix, autônomo virar empresa = mitos; CBS por fora = verdade) e conferir na fonte antes de repassar ao time/cliente | Fazenda 18/12/2026; Cartilha CBS 16/12/2026
 2026-12-24 | LinkedIn | Adaptação (ângulo do gestor) | carrossel documento 6 páginas, cartões | Seu cliente vai perguntar da reforma: preço, proposta e nota, time comercial | Fazenda 18/12/2026; Cartilha CBS 16/12/2026
+2026-12-25 | 12h | O que vai mudar (adiamento) | pergunta e resposta, carrossel condensado C 7 slides (capa com foto de banco Unsplash 7ja5zM7PBu8) | A reforma mudou de data: CBS, IBS e IS começam em 01/03/2027; jan–fev com regras atuais e nota em teste | Comunicado conjunto RFB/CGIBS 23/12/2026; Fazenda 19/12/2026
+2026-12-25 | 18h | Como vai ser + adaptação | imagem única, linha do tempo desenhada (timeline_18h.py), sem foto | Linha do tempo 2027–2033 atualizada e o que o dono faz em cada fase | Comunicado conjunto RFB/CGIBS 23/12/2026; Cartilha CBS RFB 16/12/2026
+2026-12-25 | LinkedIn | Adaptação (ângulo do gestor) | imagem única, cartões | Prazo adiado não é prazo cancelado: usar jan–fev como ensaio geral (nota em teste, preço/contratos, time que atende cliente) | Comunicado conjunto RFB/CGIBS 23/12/2026; Fazenda 19/12/2026

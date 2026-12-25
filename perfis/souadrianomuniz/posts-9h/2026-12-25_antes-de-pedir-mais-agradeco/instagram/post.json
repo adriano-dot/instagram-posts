@@ -1,0 +1,37 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-25",
+ "formato": "imagem única (tipo A)",
+ "linha": "Pessoal/mentalidade (Natal, sexta)",
+ "tema": "Antes de pedir mais para 2027, agradeço o que 2026 já me deu.",
+ "fotos": [
+  "20260206_191742 (1UeJL7ptOo00qMCsTIhjMI2o4K5fF6c_z) — Adriano sorrindo de terno claro, mãos no bolso, tapete vermelho em evento V4 (acervo FOTOS.md > Fotos Trajetória/TBT/Fotos V4 Company; sem fotos novas na pasta 9h; fotos do Adriano da pasta 9h já usadas em 30 dias e as de Muay Thai são de grupo, com crianças)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1UeJL7ptOo00qMCsTIhjMI2o4K5fF6c_z.jpg",
+   "zoom": 1.75,
+   "focus_x": 0.12,
+   "focus": 0.17,
+   "dark": 0.5,
+   "text_width": 0.5,
+   "lines": [
+    "Antes de",
+    "pedir mais",
+    "para 2027,",
+    "---",
+    "agradeço",
+    "o que 2026",
+    "já me",
+    "[deu.]"
+   ],
+   "grad": 0.95,
+   "grad_reach": 0.8
+  }
+ ]
+}
