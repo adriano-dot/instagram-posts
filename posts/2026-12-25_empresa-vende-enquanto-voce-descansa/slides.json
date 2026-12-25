@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kicker": "Feliz Natal",
+      "title": [
+        "Sua empresa vende",
+        "!enquanto você descansa?"
+      ],
+      "body": "Hoje é um bom dia para [responder com sinceridade].",
+      "photo": "../../assets/fotos/banco/entrepreneur-laptop_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "A pergunta",
+      "title": [
+        "Se você parar,",
+        "o [comercial] para?"
+      ],
+      "body": "Se a resposta é sim, você não tem um processo. Tem um [dono que vende]."
+    },
+    {
+      "bg": "light",
+      "kicker": "A resposta",
+      "title": [
+        "Empresa que vende",
+        "[sem o dono] tem:"
+      ],
+      "items": [
+        "Lead respondido [na hora], até no recesso",
+        "[Follow-up] com data e responsável",
+        "Funil e metas [no CRM], não na cabeça",
+        "Time que sabe [o que fazer] amanhã"
+      ]
+    },
+    {
+      "kicker": "A virada",
+      "title": [
+        "Descanso é",
+        "[resultado] do processo."
+      ],
+      "body": "Não é sorte. É método que roda mesmo quando você não está na frente.",
+      "photo": "../../assets/fotos/banco/sales-team_2.jpg"
+    },
+    {
+      "bg": "orange",
+      "kicker": "Para 2027",
+      "title": [
+        "Salve para",
+        "!reler em janeiro."
+      ],
+      "body": "Comece o ano pelo [Diagnóstico Estratégico] gratuito: link na bio.\n+320 empresas atendidas. +R$47 milhões em receita gerada."
+    }
+  ]
+}
