@@ -1,0 +1,139 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-26",
+ "formato": "carrossel 6 slides (capa A + internos A com blur/dark)",
+ "linha": "Rotina (sábado, entre o Natal e o Ano Novo)",
+ "tema": "Promessa de Ano Novo dura até fevereiro. Hábito pequeno dura o ano.",
+ "fotos": [
+  "Cópia de LETSMIDIA_15042024_4BLUE_PUBLICO_256 (1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb) — retrato do Adriano sorrindo, suéter preto, fundo azul de estúdio (acervo FOTOS.md > Fotos Trajetória/TBT/Fotos V4 Company; sem fotos novas na pasta 9h; fotos do Adriano da pasta 9h já usadas em 30 dias e as de Muay Thai são de grupo, com crianças); logo 4blue do rodapé fica fora do recorte"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb_wide.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.48,
+   "focus": 0.0,
+   "dark": 0.42,
+   "text_width": 0.45,
+   "grad": 0.95,
+   "grad_reach": 0.8,
+   "lines": [
+    "Promessa",
+    "de Ano Novo",
+    "dura até",
+    "fevereiro.",
+    "---",
+    "Hábito",
+    "pequeno",
+    "dura o",
+    "[ano.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb_wide.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.48,
+   "focus": 0.0,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "lines": [
+    "Lista grande",
+    "no dia 1º",
+    "cansa no",
+    "[dia 15.]"
+   ],
+   "top": 0.27
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb_wide.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.48,
+   "focus": 0.0,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "lines": [
+    "Prefiro uma",
+    "coisa pequena",
+    "que eu cumpro",
+    "*todo dia.*~"
+   ],
+   "top": 0.27
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb_wide.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.48,
+   "focus": 0.0,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "lines": [
+    "Dez minutos",
+    "de treino.",
+    "Uma página.",
+    "Uma conversa",
+    "[sem celular.]"
+   ],
+   "top": 0.27
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb_wide.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.48,
+   "focus": 0.0,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "lines": [
+    "Não espero",
+    "a segunda-feira",
+    "nem o dia 1º.",
+    "---",
+    "Começo",
+    "[hoje.]"
+   ],
+   "top": 0.27
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1pgchjhANnxZjz5OEAsoM31pZD9WY71Fb_wide.jpg",
+   "zoom": 1.3,
+   "focus_x": 0.48,
+   "focus": 0.0,
+   "dark": 0.42,
+   "text_width": 0.45,
+   "grad": 0.95,
+   "grad_reach": 0.8,
+   "lines": [
+    "O ano novo",
+    "não muda",
+    "a minha",
+    "rotina.",
+    "---",
+    "A minha",
+    "rotina muda",
+    "o meu",
+    "[ano.]"
+   ]
+  }
+ ]
+}

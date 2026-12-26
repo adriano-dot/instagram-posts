@@ -1,0 +1,80 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-26",
+ "formato": "carrossel em documento (PDF, 5 páginas) no layout de cartões",
+ "tema": "O fornecedor mais barato nem sempre é o que custa menos: o comprador do seu time precisa negociar custo, não só preço",
+ "serie": "reforma tributária — ângulo do gestor (compras, fornecedor, time)",
+ "fotos": [
+  "Unsplash _BHlEskTT4c 'Four professionals in a business meeting around a table' — Vitaly Gariev — https://unsplash.com/photos/four-professionals-in-a-business-meeting-around-a-table-_BHlEskTT4c (Unsplash License) — capa",
+  "Unsplash oovoC0zQjxw 'A woman standing in front of a counter' — Omar Lopez — https://unsplash.com/photos/a-woman-standing-in-front-of-a-counter-oovoC0zQjxw (Unsplash License) — página 03",
+  "Unsplash FKnEYIEVOyI 'Two businessmen signing a document at a table' — Vitaly Gariev — https://unsplash.com/photos/two-businessmen-signing-a-document-at-a-table-FKnEYIEVOyI (Unsplash License) — fecho",
+  "páginas 02 e 04 sem imagem (texto e fluxo)"
+ ],
+ "fontes": [
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025: art. 12 §2º I; art. 47 caput, §1º II, §2º I e §9º II)",
+  "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "pdf": "O fornecedor mais barato nem sempre custa menos - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Compras · Reforma tributária",
+   "title": ["Fornecedor mais barato", "nem sempre custa menos."],
+   "subtitle": "Em 2027, quem compra precisa olhar o crédito.",
+   "photo": "../../../assets/fotos/unsplash-_BHlEskTT4c.jpg",
+   "focus": 0.3, "focus_x": 0.5,
+   "cards": [
+    {"label": "Em vez de perguntar", "text": "\"Qual é o menor preço?\""},
+    {"label": "Pergunte", "text": "\"Quanto fica o meu custo depois do crédito de CBS e IBS?\""},
+    {"label": "E observe", "text": "qual proposta realmente pesa menos na margem"}
+   ],
+   "conclusion": "Preço é o que você paga. Custo é o que fica."
+  },
+  {
+   "kicker": "Compras · Reforma tributária",
+   "title": ["A nota do fornecedor"],
+   "subtitle": "Sem nota certa, não tem crédito.",
+   "cards": [
+    {"label": "Erro comum", "text": "Fechar com quem é mais barato e descobrir depois que a nota não vem como deveria."},
+    {"label": "Faça assim", "text": "Antes de março, confirme com cada fornecedor relevante que a nota eletrônica vai destacar a CBS e o IBS."},
+    {"label": "Por quê", "text": "Pela lei, o crédito depende de nota fiscal eletrônica idônea, com os valores destacados."}
+   ],
+   "conclusion": "Cadastro de fornecedor virou assunto de margem."
+  },
+  {
+   "kicker": "Compras · Reforma tributária",
+   "title": ["Fornecedor do Simples"],
+   "subtitle": "Gera crédito, mas não do mesmo tamanho.",
+   "photo": "../../../assets/fotos/unsplash-oovoC0zQjxw.jpg",
+   "focus": 0.3, "focus_x": 0.5,
+   "cards": [
+    {"label": "Erro comum", "text": "Trocar ou manter fornecedor sem saber em que regime ele recolhe."},
+    {"label": "Faça assim", "text": "Pergunte o regime e peça ao contador a conta do custo líquido de cada opção."},
+    {"label": "Por quê", "text": "Comprando de optante do Simples, o crédito é o valor devido por esse regime."}
+   ],
+   "conclusion": "Parceria boa também se mede no custo líquido."
+  },
+  {
+   "kicker": "Compras · Reforma tributária",
+   "title": ["3 perguntas para o", "comprador levar"],
+   "subtitle": "Em janeiro e fevereiro, antes da cobrança começar.",
+   "flow": true,
+   "num": true,
+   "cards": [
+    {"label": "O preço é com ou sem imposto?", "text": "CBS e IBS são cobrados por fora. Compare propostas do mesmo jeito."},
+    {"label": "A nota vai destacar CBS e IBS?", "text": "Sem destaque correto, o crédito não acontece."},
+    {"label": "Em que regime você recolhe?", "text": "Regime regular ou Simples muda o tamanho do crédito."}
+   ],
+   "conclusion": "Comprador treinado protege a margem."
+  },
+  {
+   "kicker": "Compras · Reforma tributária",
+   "title": ["Quem negocia preço", "agora negocia custo."],
+   "subtitle": "A cobrança da CBS e do IBS começa em 1º de março de 2027.",
+   "photo": "../../../assets/fotos/unsplash-FKnEYIEVOyI.jpg",
+   "focus": 0.35, "focus_x": 0.5,
+   "text": "Use os próximos dois meses para treinar quem compra e revisar os fornecedores principais com o contador. Cada empresa tem a sua conta.",
+   "cta": "Salve e envie para quem cuida das compras"
+  }
+ ]
+}

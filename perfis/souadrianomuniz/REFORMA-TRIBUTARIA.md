@@ -114,13 +114,25 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   estados/DF/municípios, IS sobre produtos prejudiciais à saúde e ao meio ambiente, cobrança no destino, split payment sem data oficial.
   https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/glossario-rtc-versao-iii-maio-de-2026.pdf
 
+- 26/12/2026, LC 214/2025 compilada no Planalto (lida hoje): crédito de CBS/IBS quando o débito da operação anterior é extinto (art. 47
+  caput), exceto uso ou consumo pessoal (art. 57: ex. imóvel residencial e veículo do sócio, §1º; vedado o crédito, §5º); depende de
+  documento fiscal eletrônico idôneo (art. 47 §1º II) e corresponde ao valor destacado na nota de aquisição (art. 47 §2º I; art. 48
+  parágrafo único: destaque correto); a exigência de extinção é dispensada enquanto split payment/recolhimento pelo adquirente não
+  estiverem implementados (art. 48); compras imunes, isentas, alíquota zero, diferimento ou suspensão não geram crédito (art. 49);
+  fornecedor do Simples sem opção pelo regime regular: crédito "em montante equivalente ao devido por meio desse regime" (art. 47 §9º II);
+  CBS e IBS não integram a própria base (art. 12 §2º I). https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm
+- 26/12/2026, Agência Gov (21/12/2026): acordo homologado por Toffoli fixa 01/03/2027 como data "excepcional e improrrogável" para o início
+  da cobrança da CBS, do IBS e do IS; até lá, regime vigente em 31/12/2026; decisão com eficácia imediata e "será submetida a referendo do
+  Plenário do STF". https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria
+  (cgibs.gov.br e a Cartilha CBS não abriram hoje pelo leitor; nada novo encontrado na busca depois de 23/12.)
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
 | 23/12 | O que entra e o que sai em 2027 (carrossel, o que muda) | 3 perguntas para levar ao contador antes do dia 1º (imagem única ou carrossel curto) |
 | 24/12 | Cesta básica, remédios e cashback: o que muda na conta de casa (leve, informativo) | Mito x verdade: "vou pagar o dobro de imposto em 2027" |
 | 25/12 | (feito: adiamento para 01/03/2027 em pergunta e resposta; o glossário fica para outro dia) | Linha do tempo atualizada + ação do dono em cada fase |
-| 26/12 | Crédito: por que o seu fornecedor passa a importar | Como revisar o preço sem susto |
+| 26/12 | (feito) Crédito: por que o seu fornecedor passa a importar | (feito) Como revisar o preço sem susto |
 | 27/12 | Simples Nacional na reforma: o que continua e o que muda | O que o vendedor responde quando o cliente pergunta da reforma (o LinkedIn de 24/12 já tratou disso: mudar o ângulo, ex.: o que o time interno precisa saber) |
 | 28/12 | Nota fiscal com CBS e IBS: o que aparece | Contratos longos: o que revisar com o jurídico |
 | 29/12 | Apuração pré-preenchida: o que é | Rotina mensal do dono para acompanhar o novo imposto |
@@ -137,3 +149,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-25 | 12h | O que vai mudar (adiamento) | pergunta e resposta, carrossel condensado C 7 slides (capa com foto de banco Unsplash 7ja5zM7PBu8) | A reforma mudou de data: CBS, IBS e IS começam em 01/03/2027; jan–fev com regras atuais e nota em teste | Comunicado conjunto RFB/CGIBS 23/12/2026; Fazenda 19/12/2026
 2026-12-25 | 18h | Como vai ser + adaptação | imagem única, linha do tempo desenhada (timeline_18h.py), sem foto | Linha do tempo 2027–2033 atualizada e o que o dono faz em cada fase | Comunicado conjunto RFB/CGIBS 23/12/2026; Cartilha CBS RFB 16/12/2026
 2026-12-25 | LinkedIn | Adaptação (ângulo do gestor) | imagem única, cartões | Prazo adiado não é prazo cancelado: usar jan–fev como ensaio geral (nota em teste, preço/contratos, time que atende cliente) | Comunicado conjunto RFB/CGIBS 23/12/2026; Fazenda 19/12/2026
+2026-12-26 | 12h | Como vai ser (crédito) | carrossel explicativo serifado 6 slides (capa A + B com foto de banco Unsplash RVP3wAw9gJY desfocada, fecho B sobre preto), sem foto dele | Crédito: por que o seu fornecedor pesa no seu imposto (o que é, o que fica de fora, nota idônea, fornecedor do Simples) | LC 214/2025 (Planalto, arts. 12, 47, 49, 57); Agência Gov 21/12/2026
+2026-12-26 | 18h | Adaptação e estratégia | checklist, carrossel condensado C 7 slides, sem foto | Revisar o preço sem susto: 5 passos para jan–fev (preço x imposto, custo com crédito, nota do fornecedor, simular com contador, tabela e proposta) | LC 214/2025 (arts. 12 e 47); Agência Gov 21/12/2026; comunicado RFB/CGIBS 23/12/2026
+2026-12-26 | LinkedIn | Adaptação (ângulo do gestor: compras) | carrossel documento 5 páginas, cartões | Fornecedor mais barato nem sempre custa menos: o comprador negocia custo | LC 214/2025 (arts. 12 e 47); Agência Gov 21/12/2026

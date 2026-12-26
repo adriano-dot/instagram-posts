@@ -1,0 +1,28 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-26",
+ "eixo": "Como vai ser (mecânica do crédito)",
+ "formato": "carrossel explicativo serifado 6 slides (capa A + internos B com foto de banco desfocada + fecho B sobre preto)",
+ "tema": "Crédito: por que o seu fornecedor passa a pesar no seu imposto",
+ "fotos": ["Unsplash RVP3wAw9gJY 'Cardboard boxes and packaging supplies in a warehouse' — Guilherme Mendes — https://unsplash.com/photos/cardboard-boxes-and-packaging-supplies-in-a-warehouse-RVP3wAw9gJY (Unsplash License, não Unsplash+); sem foto do Adriano"],
+ "fontes": [
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025: art. 12 §2º I; art. 47 caput, §1º II, §2º I, §9º; art. 49; art. 57)",
+  "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "A", "photo": "../../../assets/fotos/unsplash-RVP3wAw9gJY.jpg", "handle": true, "zoom": 1.0, "focus_x": 0.75, "focus": 0.5, "dark": 0.55, "text_width": 0.62, "grad": 0.95, "grad_reach": 0.95,
+   "lines": ["Na reforma,", "o seu fornecedor", "pesa no seu", "imposto.", "---", "Entenda o", "[crédito.]"]},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RVP3wAw9gJY.jpg", "blur": 18, "dark": 0.74, "lines": ["O QUE É", "!CRÉDITO?"],
+   "secondary": "É a CBS e o IBS que vieram destacados na nota de compra. A sua empresa desconta esse valor do que deve sobre as próprias vendas."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RVP3wAw9gJY.jpg", "blur": 18, "dark": 0.74, "lines": ["QUASE TUDO", "QUE A EMPRESA COMPRA", "!GERA CRÉDITO"],
+   "secondary": "Ficam de fora o que a lei chama de uso ou consumo pessoal (como imóvel residencial e veículo para o sócio) e as compras isentas, imunes ou com alíquota zero."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RVP3wAw9gJY.jpg", "blur": 18, "dark": 0.74, "lines": ["SEM NOTA CERTA,", "!SEM CRÉDITO"],
+   "secondary": "O crédito depende de nota fiscal eletrônica idônea, com a CBS e o IBS destacados. Cadastro e nota do fornecedor passam a ser assunto do dono."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RVP3wAw9gJY.jpg", "blur": 18, "dark": 0.74, "lines": ["E O FORNECEDOR", "!DO SIMPLES?"],
+   "secondary": "Gera crédito, no valor que ele recolhe pelo Simples, que costuma ser menor do que no regime regular. Vale fazer a conta com o seu contador."},
+  {"t": "B", "lines": ["PREÇO DE COMPRA", "AGORA SE COMPARA", "!COM O CRÉDITO"],
+   "secondary": "A cobrança começa em 1º de março de 2027. Fonte: LC 214/2025 (arts. 47, 49 e 57). Às 18h: como revisar o seu preço sem susto."}
+ ]
+}

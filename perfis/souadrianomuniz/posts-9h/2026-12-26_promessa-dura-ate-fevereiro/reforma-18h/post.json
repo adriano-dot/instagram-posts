@@ -1,0 +1,30 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-26",
+ "eixo": "Adaptação e estratégia",
+ "formato": "checklist, carrossel condensado C 7 slides (C_cover + C_point numerados + C_close), sem foto",
+ "tema": "Como revisar o preço sem susto: 5 passos para janeiro e fevereiro",
+ "fotos": ["sem foto"],
+ "fontes": [
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025: art. 12 §2º I — CBS e IBS fora da própria base; art. 47 §2º I e §9º — crédito pelo destaque na nota e regra do Simples)",
+  "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "REFORMA TRIBUTÁRIA", "counter": "01/07", "title": ["REVISAR O PREÇO", "SEM SUSTO:", "!5 PASSOS."],
+   "subtitle": "Para usar janeiro e fevereiro com calma, antes de a cobrança da CBS e do IBS começar em 1º de março de 2027.", "arrow": true},
+  {"t": "C_point", "num": "01", "counter": "02/07", "title": "SEPARE O PREÇO DO IMPOSTO.",
+   "text": "A CBS e o IBS são calculados por fora: não entram na própria base. Pense no seu preço líquido e no tributo somado a ele."},
+  {"t": "C_point", "num": "02", "counter": "03/07", "title": "REFAÇA O CUSTO COM O CRÉDITO.",
+   "text": "O imposto destacado nas notas de compra vira crédito. O custo que importa é o que sobra depois dele."},
+  {"t": "C_point", "num": "03", "counter": "04/07", "title": "OLHE A NOTA DE CADA FORNECEDOR.",
+   "text": "Sem nota eletrônica com CBS e IBS destacados, não há crédito. Fornecedor do Simples gera crédito no valor que recolhe pelo Simples."},
+  {"t": "C_point", "num": "04", "counter": "05/07", "title": "SIMULE COM O SEU CONTADOR.",
+   "text": "Preço atual, custo novo e margem lado a lado, produto por produto ou serviço por serviço. Cada empresa tem a sua conta."},
+  {"t": "C_point", "num": "05", "counter": "06/07", "title": "REVEJA TABELA E PROPOSTA.",
+   "text": "O que vale depois de 1º de março precisa deixar claro se o preço é com ou sem CBS e IBS. Cliente entende o que está escrito."},
+  {"t": "C_close", "counter": "07/07", "align": "left", "title": "PREÇO REVISADO COM CALMA NÃO VIRA SUSTO PARA O CLIENTE.",
+   "text": "Fontes: LC 214/2025 (arts. 12 e 47); comunicado conjunto Receita Federal e Comitê Gestor do IBS, 23/12/2026."}
+ ]
+}
