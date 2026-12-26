@@ -1,0 +1,40 @@
+{
+  "slides": [
+    {
+      "kicker": "Recesso de fim de ano",
+      "title": ["Quem responde", "!o seu lead no recesso?"],
+      "body": "2 mitos que fazem a empresa [perder venda] entre o Natal e o Ano-Novo.",
+      "photo": "../../assets/fotos/banco/business-phone-call_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 1",
+      "title": ["“No fim de ano", "ninguém [compra].”"],
+      "body": "Verdade: tem gente pesquisando e pedindo orçamento agora. Quem responde primeiro já começa janeiro [na frente]."
+    },
+    {
+      "bg": "light",
+      "kicker": "Mito 2",
+      "title": ["“Respondo tudo", "em [janeiro].”", "!Lead não tira férias."],
+      "body": "Quem pediu orçamento hoje e só ouviu de você em janeiro provavelmente já [falou com outro]."
+    },
+    {
+      "bg": "dark",
+      "kicker": "Na prática",
+      "title": ["Para não perder", "lead no [recesso]:"],
+      "items": [
+        "Resposta imediata com [prazo real]",
+        "Plantão com [responsável] definido",
+        "[Qualificação] já no 1º contato",
+        "Retorno agendado na [1ª semana]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "SDR IA",
+      "title": ["Lead respondido", "!até no recesso."],
+      "body": "Quer ver como um SDR IA responde, qualifica e agenda no seu WhatsApp 24/7?\nComente [SDR]."
+    }
+  ]
+}
