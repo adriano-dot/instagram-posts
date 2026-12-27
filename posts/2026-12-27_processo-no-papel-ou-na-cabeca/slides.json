@@ -1,0 +1,60 @@
+{
+  "slides": [
+    {
+      "kicker": "Playbook comercial",
+      "title": [
+        "Seu processo está",
+        "!no papel ou na cabeça?"
+      ],
+      "body": "Se só uma pessoa sabe vender, a empresa [depende dela].",
+      "photo": "../../assets/fotos/banco/businessman-thinking_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Antes",
+      "title": [
+        "Processo na",
+        "[cabeça] de alguém"
+      ],
+      "items": [
+        "Cada vendedor aborda [do seu jeito]",
+        "Vendedor novo leva meses para [render]",
+        "Ninguém sabe [onde o lead trava]",
+        "Saiu a pessoa, saiu o [método]"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Depois",
+      "title": [
+        "Processo no",
+        "[playbook]"
+      ],
+      "items": [
+        "Etapas do funil com [critério claro]",
+        "Roteiro e [objeções] documentados",
+        "Cadência de [follow-up] definida",
+        "Metas e indicadores [por etapa]"
+      ]
+    },
+    {
+      "kicker": "A virada",
+      "title": [
+        "Método não pode",
+        "[sair pela porta]."
+      ],
+      "body": "“Venda não é improviso. É método, processo e execução.”\n— Janderson Santos, sócio da Sales Elevator",
+      "photo": "foto-04-escura.jpg"
+    },
+    {
+      "bg": "orange",
+      "kicker": "Arquitetura Comercial",
+      "title": [
+        "Tire o processo",
+        "!da cabeça."
+      ],
+      "body": "Quer saber o que um playbook comercial precisa ter?\nComente [PLAYBOOK]."
+    }
+  ]
+}
