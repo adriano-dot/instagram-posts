@@ -1,16 +1,37 @@
 {
  "automacao": "post do dia 9h",
  "data": "2026-12-27",
- "formato": "imagem única (tipo A)",
+ "formato": "imagem única sem foto (frase sobre preto, render_frase.py; refeita às 13:54Z a pedido do Adriano: \"deixe sem imagem minha, deixe padrão quando fazemos sem imagem\")",
  "linha": "Saúde, corpo e mente (domingo, entre o Natal e o Ano Novo)",
  "tema": "Domingo é para esvaziar a cabeça. A segunda-feira agradece.",
  "fotos": [
-  "20260924_093146 (1az-uBJTCqcRXEJ96vLsn9bsViIDVQA5Z) — Adriano sozinho, selfie no espelho de um saguão, jaqueta e calça pretas, tênis claro (acervo FOTOS.md > Vídeos Brutos/Video Retorno Viagem; sem fotos novas na pasta 9h; fotos do Adriano da pasta 9h já usadas em 30 dias e as de Muay Thai são de grupo, com crianças); versão _wide com margem desfocada à esquerda para o texto não cobrir o rosto"
+  "sem foto (antes: 1az-uBJTCqcRXEJ96vLsn9bsViIDVQA5Z, liberada)"
  ],
- "size": [1080, 1350],
+ "size": [
+  1080,
+  1350
+ ],
  "slides": [
-  {"t": "A", "photo": "../../../assets/fotos/1az-uBJTCqcRXEJ96vLsn9bsViIDVQA5Z_wide.jpg", "handle": true,
-   "zoom": 1.0, "focus_x": 0.5, "focus": 0.0, "dark": 0.4, "text_width": 0.5, "grad": 0.95, "grad_reach": 0.75,
-   "lines": ["Domingo é", "para esvaziar", "a cabeça.", "---", "A segunda", "[agradece.]"]}
- ]
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1az-uBJTCqcRXEJ96vLsn9bsViIDVQA5Z_wide.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.0,
+   "dark": 0.4,
+   "text_width": 0.5,
+   "grad": 0.95,
+   "grad_reach": 0.75,
+   "lines": [
+    "Domingo é",
+    "para esvaziar",
+    "a cabeça.",
+    "---",
+    "A segunda",
+    "[agradece.]"
+   ]
+  }
+ ],
+ "arte_atual": "render_frase.py nesta pasta (o slide A abaixo é a versão anterior, com foto)"
 }
