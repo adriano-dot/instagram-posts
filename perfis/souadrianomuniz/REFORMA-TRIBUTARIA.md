@@ -126,6 +126,17 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   Plenário do STF". https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria
   (cgibs.gov.br e a Cartilha CBS não abriram hoje pelo leitor; nada novo encontrado na busca depois de 23/12.)
 
+- 27/12/2026, Simples Nacional: Serpro (01/09/2026) — opção facultativa de recolher CBS e IBS fora do DAS ("Simples híbrido"); a partir de 2027 a
+  opção ou renúncia pode ser feita nos meses de março e setembro; a adesão não precisa ser renovada a cada semestre; próxima janela em março/2027
+  com efeito no 2º semestre de 2027; no regime regular a empresa pode transferir créditos integrais de IBS e CBS.
+  https://www.serpro.gov.br/menu/noticias/noticias-2026/simples-no-regime-regular — CGIBS (30/09/2026): opção para jan–jun/2027 de 01/09 a
+  30/10/2026; cancelamento de 03/11 a 20/12/2026 (vencidos; Resolução CGSN nº 194). https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao
+  Receita (11/08/2026): CBS e IBS entram na lista de tributos do Simples (no DAS, por padrão); MEI com emissão obrigatória de nota.
+  https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo
+  (Datas exatas da janela de março — 1 a 31/03/2027, cancelamento até 31/05 — só em resumo da página de agosto: reconferir antes de usar.)
+  STF: sessão virtual extraordinária do plenário para referendar o adiamento foi aberta em 21/12 com fim previsto em 22/12 (Brasil 247 e
+  SuperVarejo, imprensa); resultado NÃO confirmado em fonte oficial hoje — seguir falando em "acordo homologado, cobrança a partir de 01/03/2027".
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
@@ -152,3 +163,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-26 | 12h | Como vai ser (crédito) | carrossel explicativo serifado 6 slides (capa A + B com foto de banco Unsplash RVP3wAw9gJY desfocada, fecho B sobre preto), sem foto dele | Crédito: por que o seu fornecedor pesa no seu imposto (o que é, o que fica de fora, nota idônea, fornecedor do Simples) | LC 214/2025 (Planalto, arts. 12, 47, 49, 57); Agência Gov 21/12/2026
 2026-12-26 | 18h | Adaptação e estratégia | checklist, carrossel condensado C 7 slides, sem foto | Revisar o preço sem susto: 5 passos para jan–fev (preço x imposto, custo com crédito, nota do fornecedor, simular com contador, tabela e proposta) | LC 214/2025 (arts. 12 e 47); Agência Gov 21/12/2026; comunicado RFB/CGIBS 23/12/2026
 2026-12-26 | LinkedIn | Adaptação (ângulo do gestor: compras) | carrossel documento 5 páginas, cartões | Fornecedor mais barato nem sempre custa menos: o comprador negocia custo | LC 214/2025 (arts. 12 e 47); Agência Gov 21/12/2026
+2026-12-27 | 12h | O que vai mudar (Simples Nacional) | o que continua x o que muda, carrossel condensado C 6 slides (capa com foto de banco Unsplash 1FBkxz3tbtc), sem foto dele | Simples Nacional na reforma: Simples, DAS e MEI continuam; CBS/IBS no DAS; opção do Simples híbrido; crédito do cliente empresa; próxima janela em março/2027 | Serpro 01/09/2026; CGIBS 30/09/2026; Receita 11/08/2026; LC 214/2025 (art. 47 §9º II); Secom 26/11/2026
+2026-12-27 | 18h | Adaptação e estratégia (time interno) | mapa por área, carrossel serifado 6 slides (capa A + B com foto de banco Unsplash RdEFWm0N84o desfocada + fecho B sobre preto), sem foto dele | O que financeiro, compras, faturamento e comercial precisam saber antes de março | comunicado RFB/CGIBS 23/12/2026; Secom 26/11/2026; LC 214/2025 (art. 47); Fazenda 18/12/2026
+2026-12-27 | LinkedIn | Adaptação (ângulo do gestor: vendas B2B) | imagem única, cartões | Cliente empresa não compra só o seu preço: compra o crédito da nota (empresa do Simples que vende para empresa) | LC 214/2025 (art. 47 §9º II); Serpro 01/09/2026

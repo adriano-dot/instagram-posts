@@ -1,0 +1,29 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-27",
+ "formato": "imagem única (1 página) no layout de cartões",
+ "tema": "Empresa do Simples que vende para empresa: o cliente vai comparar preço e crédito, e o vendedor precisa saber responder",
+ "serie": "reforma tributária — ângulo do gestor (vendas B2B, preço, cliente)",
+ "fotos": ["Unsplash 5txln04Cx7I 'Business professionals in a meeting around a table' — Vitaly Gariev — https://unsplash.com/photos/business-professionals-in-a-meeting-around-a-table-5txln04Cx7I (Unsplash License, não Unsplash+)"],
+ "fontes": [
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025, art. 47 §9º II: crédito de quem compra do Simples = valor devido por esse regime)",
+  "https://www.serpro.gov.br/menu/noticias/noticias-2026/simples-no-regime-regular (Serpro 01/09/2026: no regime regular a empresa do Simples pode transferir créditos integrais; janelas de opção em março e setembro a partir de 2027)",
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (cobrança a partir de 01/03/2027)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "kicker": "Vendas B2B · Reforma tributária",
+   "title": ["Cliente empresa não compra", "só o seu preço."],
+   "subtitle": "Compra também o crédito que vem na sua nota.",
+   "photo": "../../../assets/fotos/unsplash-5txln04Cx7I.jpg",
+   "focus": 0.35, "focus_x": 0.5,
+   "cards": [
+    {"label": "Em vez de responder", "text": "\"Sou do Simples, meu preço é esse.\""},
+    {"label": "Leve pronto", "text": "quanto de crédito de CBS e IBS a sua nota gera para ele, feito com o contador"},
+    {"label": "E observe", "text": "se a negociação sai do desconto e vai para o custo final dele"}
+   ],
+   "conclusion": "Quem explica o crédito briga menos no preço."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-27",
+ "eixo": "O que vai mudar (Simples Nacional)",
+ "formato": "o que continua x o que muda, carrossel condensado C 6 slides (C_cover com foto de banco + C_point + C_close)",
+ "tema": "Simples Nacional na reforma: o que continua e o que muda",
+ "fotos": ["Unsplash 1FBkxz3tbtc 'Shallow focus photography of man using cash register inside counter area' — Zachary Staines — https://unsplash.com/photos/shallow-focus-photography-of-man-using-cash-register-inside-counter-area-1FBkxz3tbtc (Unsplash License, não Unsplash+); sem foto do Adriano"],
+ "fontes": [
+  "https://www.serpro.gov.br/menu/noticias/noticias-2026/simples-no-regime-regular (Serpro 01/09/2026: Simples híbrido, opção facultativa, janelas em março e setembro a partir de 2027, adesão não precisa ser renovada, transferência de créditos integrais)",
+  "https://www.cgibs.gov.br/embora-os-periodos-sejam-parecidos-tratam-de-escolhas-diferentes-por-isso-e-importante-entender-cada-situacao (CGIBS 30/09/2026: prazos da opção para o 1º semestre de 2027, já encerrados)",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/cgsn-atualiza-regras-do-simples-nacional-para-adequacao-a-reforma-tributaria-do-consumo (Receita 11/08/2026: CBS e IBS na lista de tributos do Simples, recolhidos no DAS)",
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025, art. 47 §9º II: crédito de quem compra do Simples = valor devido por esse regime)",
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3 (Secom 26/11/2026: Simples continua; MEI segue no DAS)",
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (cobrança a partir de 01/03/2027)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "REFORMA TRIBUTÁRIA", "counter": "01/06", "title": ["SIMPLES NACIONAL", "NA REFORMA:", "O QUE CONTINUA,", "!O QUE MUDA."],
+   "subtitle": "Para quem é do Simples e para quem compra de empresa do Simples. A cobrança da CBS e do IBS começa em 1º de março de 2027.",
+   "photo": "../../../assets/fotos/unsplash-1FBkxz3tbtc.jpg", "focus": 0.4, "focus_x": 0.55, "arrow": true},
+  {"t": "C_point", "label": "CONTINUA", "counter": "02/06", "title": "O SIMPLES CONTINUA EXISTINDO.",
+   "text": "A empresa segue pagando os tributos em uma guia única, o DAS. O MEI também continua no DAS."},
+  {"t": "C_point", "label": "CONTINUA", "counter": "03/06", "title": "A CBS E O IBS ENTRAM NA MESMA GUIA.",
+   "text": "Por padrão, quem fica no Simples recolhe a CBS e o IBS dentro do DAS, junto com os demais tributos do regime."},
+  {"t": "C_point", "label": "MUDA", "counter": "04/06", "title": "DÁ PARA RECOLHER A CBS E O IBS POR FORA.",
+   "text": "É o chamado Simples híbrido: o restante continua no DAS, e a CBS e o IBS seguem as regras do regime regular. A escolha é opcional."},
+  {"t": "C_point", "label": "MUDA", "counter": "05/06", "title": "O CLIENTE EMPRESA OLHA O CRÉDITO.",
+   "text": "Quem compra de empresa do Simples aproveita crédito no valor que ela recolhe pelo Simples. No híbrido, a empresa pode repassar o crédito integral."},
+  {"t": "C_close", "counter": "06/06", "align": "left", "title": "SIMPLES OU HÍBRIDO? A RESPOSTA ESTÁ NA CONTA, NÃO NO ACHISMO.",
+   "text": "A próxima janela de escolha é março de 2027, valendo para o 2º semestre. Vale sentar com seu contador. Fontes: LC 214/2025 (art. 47); Serpro, 01/09/2026; CGIBS, 30/09/2026."}
+ ]
+}

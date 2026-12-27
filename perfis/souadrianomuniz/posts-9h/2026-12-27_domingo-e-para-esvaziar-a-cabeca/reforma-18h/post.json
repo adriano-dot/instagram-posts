@@ -1,0 +1,29 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-27",
+ "eixo": "Adaptação e estratégia (time interno)",
+ "formato": "mapa por área, carrossel serifado 6 slides (capa A + internos B com foto de banco desfocada + fecho B sobre preto)",
+ "tema": "O que cada área do seu time precisa saber antes de março (financeiro, compras, faturamento, comercial)",
+ "fotos": ["Unsplash RdEFWm0N84o 'Six colleagues collaborating around a conference table with laptops' — Ngital — https://unsplash.com/photos/six-colleagues-collaborating-around-a-conference-table-with-laptops-RdEFWm0N84o (Unsplash License, não Unsplash+); sem foto do Adriano"],
+ "fontes": [
+  "https://cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado RFB/CGIBS 23/12/2026: cobrança a partir de 01/03/2027; notas com destaque de CBS e IBS em teste, sem recolhimento até 28/02/2027)",
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3 (Secom 26/11/2026: apuração assistida mensal)",
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025, art. 47 §1º II e §2º I: crédito depende de nota eletrônica idônea com destaque)",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria (Fazenda 18/12/2026: CBS substitui PIS/Cofins já embutidos)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "A", "photo": "../../../assets/fotos/unsplash-RdEFWm0N84o.jpg", "handle": true, "zoom": 1.0, "focus_x": 0.8, "focus": 0.5, "dark": 0.55, "text_width": 0.6, "grad": 0.95, "grad_reach": 0.95,
+   "lines": ["A reforma", "começa em", "março.", "---", "Seu time", "precisa saber", "antes do", "[cliente.]"]},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RdEFWm0N84o.jpg", "blur": 18, "dark": 0.74, "lines": ["FINANCEIRO:", "!A CONTA DO MÊS"],
+   "secondary": "A apuração da CBS e do IBS passa a ser mensal e assistida: a conta vem pré-calculada para conferir. Quem confere precisa saber ler."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RdEFWm0N84o.jpg", "blur": 18, "dark": 0.74, "lines": ["COMPRAS:", "!NOTA E CRÉDITO"],
+   "secondary": "Sem nota eletrônica com a CBS e o IBS destacados, não há crédito. Quem compra precisa cobrar isso do fornecedor desde já."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RdEFWm0N84o.jpg", "blur": 18, "dark": 0.74, "lines": ["FATURAMENTO:", "!A NOTA QUE SAI"],
+   "secondary": "Em janeiro e fevereiro, as notas já destacam CBS e IBS em teste, sem cobrança. É o momento de conferir se o sistema está acertando."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-RdEFWm0N84o.jpg", "blur": 18, "dark": 0.74, "lines": ["COMERCIAL:", "!A PERGUNTA DO CLIENTE"],
+   "secondary": "\"Vai ficar mais caro?\" A resposta certa começa pelo fato: a CBS substitui o PIS e a Cofins, que já estão no preço. Ela não se soma a eles."},
+  {"t": "B", "lines": ["TIME INFORMADO", "!NÃO ESPALHA BOATO"],
+   "secondary": "Uma conversa de 30 minutos em janeiro evita muita confusão em março. Fontes: comunicado Receita Federal e Comitê Gestor do IBS, 23/12/2026; Secom, 26/11/2026; LC 214/2025 (art. 47); Fazenda, 18/12/2026."}
+ ]
+}
