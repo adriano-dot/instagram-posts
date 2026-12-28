@@ -1,0 +1,47 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-28",
+ "extra": "segundo post do LinkedIn do dia, pedido do Adriano (~12:35Z): escala 5x2 / fim da 6x1",
+ "formato": "imagem única (1 página) no layout de cartões",
+ "tema": "Escala 5x2: menos dias na semana não pode virar mais pressão no time; montar turnos a partir do mapa da operação",
+ "fotos": [
+  "Unsplash 2cGIkBSspFM 'A man pays a smiling woman at a cafe counter' — SpotOn — https://unsplash.com/photos/a-man-pays-a-smiling-woman-at-a-cafe-counter-2cGIkBSspFM (Unsplash License, confirmar na página; card sem selo Unsplash+)"
+ ],
+ "fontes": [
+  "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1 (EC 141/2026; 5x2 e 42h a partir de 15/12/2026; 40h em 14 meses; compensação por acordo/convenção coletiva no mesmo mês)",
+  "https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-escala-6x1-1 (dois dias de repouso, um preferencialmente aos domingos; sem redução salarial)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Escala 5x2 - Adriano Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Pessoas · Escala 5x2",
+   "title": [
+    "Menos dias na escala",
+    "não é mais pressão no time."
+   ],
+   "subtitle": "Desde 15/12, vale a 5x2 com até 42 horas semanais.",
+   "photo": "../../../assets/fotos/unsplash-2cGIkBSspFM.jpg",
+   "focus": 0.2,
+   "focus_x": 0.65,
+   "cards": [
+    {
+     "label": "Em vez de",
+     "text": "tirar um dia da escala antiga e cobrar mais"
+    },
+    {
+     "label": "Mapeie",
+     "text": "os picos e monte os turnos com o time"
+    },
+    {
+     "label": "E observe",
+     "text": "onde sobra gente e onde falta cobertura"
+    }
+   ],
+   "conclusion": "Escala boa nasce da operação, não do calendário."
+  }
+ ]
+}
