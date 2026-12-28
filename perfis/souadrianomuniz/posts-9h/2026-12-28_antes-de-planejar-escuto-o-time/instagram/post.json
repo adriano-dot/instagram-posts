@@ -1,0 +1,26 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-28",
+ "formato": "carrossel 6 slides (C_cover com foto + C_point + C_close)",
+ "linha": "Gestão de pessoas (segunda: direção da última semana do ano)",
+ "tema": "Antes de planejar 2027, escuto quem fez 2026.",
+ "fotos": [
+  "equipe-assembleia-estrategica-2026-01.jpg (1xyCckylOEJrlkeVqtLR2vi4zXl0B__4R) — Adriano no centro, camiseta preta, braço erguido com o troféu V4, comemorando com o time ao ar livre (pasta 9h > Trabalho, foto NOVA de 28/12/2026)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "DIREÇÃO DA SEMANA", "counter": "01/06", "title": ["ANTES DE PLANEJAR 2027,", "!ESCUTO QUEM FEZ 2026."],
+   "subtitle": "Última semana do ano. Antes de qualquer meta nova, três perguntas para o meu time.",
+   "photo": "../../../assets/fotos/1xyCckylOEJrlkeVqtLR2vi4zXl0B__4R.jpg", "focus": 0.35, "focus_x": 0.5, "arrow": true},
+  {"t": "C_point", "label": "POR QUÊ", "counter": "02/06", "title": "PLANEJAMENTO FEITO SÓ NA SALA DO DONO VIRA LISTA DE DESEJO.",
+   "text": "Quem está na operação todo dia vê o que eu não vejo da minha mesa."},
+  {"t": "C_point", "num": "01", "counter": "03/06", "title": "O QUE MAIS ATRAPALHOU O SEU TRABALHO EM 2026?",
+   "text": "A resposta mostra onde a operação trava. Não é hora de me defender. É hora de anotar."},
+  {"t": "C_point", "num": "02", "counter": "04/06", "title": "O QUE VOCÊ FARIA DIFERENTE SE A DECISÃO FOSSE SUA?",
+   "text": "Quem é convidado a pensar como dono começa a agir como dono."},
+  {"t": "C_point", "num": "03", "counter": "05/06", "title": "O QUE EU, COMO LÍDER, PRECISO PARAR DE FAZER?",
+   "text": "É a pergunta mais difícil de ouvir. E a que mais me ensina."},
+  {"t": "C_close", "counter": "06/06", "title": "META QUE O TIME AJUDOU A CONSTRUIR, O TIME DEFENDE.",
+   "text": "Esta semana eu escuto. Em janeiro, a gente decide junto."}
+ ]
+}

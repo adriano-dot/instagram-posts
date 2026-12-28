@@ -1,0 +1,94 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-28",
+ "eixo": "O que vai mudar / como vai ser (nota fiscal)",
+ "formato": "carrossel explicativo serifado 6 slides (capa A com foto de banco + internos B com a mesma foto desfocada + fecho B sobre preto), sem foto do Adriano",
+ "tema": "Nota fiscal com CBS e IBS: o que aparece em janeiro e fevereiro",
+ "fotos": [
+  "Unsplash _1QHMYHNeN0 'Calculator and papers in a folder on a dark surface' — Kelly Sikkema — https://unsplash.com/photos/calculator-and-papers-in-a-folder-on-a-dark-surface-_1QHMYHNeN0 (Unsplash License, não Unsplash+); sem foto do Adriano"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado conjunto RFB/CGIBS, 23/12/2026: destaque de CBS 10,4% e IBS 0,1% desde 01/01/2027, em teste até 28/02/2027 sem incidência ou recolhimento; PIS/Cofins, IPI e IOF-Seguros até 28/02; IS destacado só a partir de 01/03/2027; Simples Nacional 'puro' sem obrigatoriedade de destaque até 28/02; sem responsabilização por erros na transição, cumpridos os requisitos do Programa de Conformidade)",
+  "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresas-terao-que-destacar-cbs-e-ibs-em-janeiro-e-fevereiro-mesmo-com-adiamento-da-tributaria/ (CNN 28/12/2026, pista: confirma os mesmos pontos e que a homologação segue válida até decisão do plenário do STF)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/unsplash-_1QHMYHNeN0.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.6,
+   "focus": 0.5,
+   "dark": 0.68,
+   "text_width": 0.62,
+   "grad": 0.95,
+   "grad_reach": 0.95,
+   "lines": [
+    "Em janeiro,",
+    "a CBS e o IBS",
+    "aparecem na nota",
+    "com a alíquota real.",
+    "---",
+    "Mas ainda é",
+    "[teste.]"
+   ]
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-_1QHMYHNeN0.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "CBS E IBS",
+    "!DESTACADOS"
+   ],
+   "secondary": "A partir de 1º de janeiro de 2027, o destaque na nota passa a usar as alíquotas reais: CBS de 10,4% e IBS de 0,1%."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-_1QHMYHNeN0.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "EM TESTE ATÉ",
+    "!28 DE FEVEREIRO"
+   ],
+   "secondary": "O destaque é um ensaio: não há cobrança nem recolhimento da CBS e do IBS até essa data. A cobrança começa em 1º de março."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-_1QHMYHNeN0.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "PIS, COFINS E IPI",
+    "!SEGUEM ATÉ MARÇO"
+   ],
+   "secondary": "Em janeiro e fevereiro, eles continuam sendo cobrados como hoje. O Imposto Seletivo só aparece na nota a partir de 1º de março; até lá, vale o IPI."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-_1QHMYHNeN0.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "E QUEM É",
+    "!DO SIMPLES?"
+   ],
+   "secondary": "Empresa do Simples Nacional que não optou pelo regime regular não precisa destacar CBS e IBS até 28 de fevereiro."
+  },
+  {
+   "t": "B",
+   "lines": [
+    "USE O TESTE",
+    "PARA CONFERIR",
+    "!A SUA NOTA"
+   ],
+   "secondary": "Erro no período de transição não gera punição para quem segue o Programa de Conformidade. Fonte: comunicado conjunto Receita Federal e Comitê Gestor do IBS, 23/12/2026. Às 18h: contratos longos."
+  }
+ ]
+}

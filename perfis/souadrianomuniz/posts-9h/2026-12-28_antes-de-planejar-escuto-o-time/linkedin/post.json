@@ -1,0 +1,172 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-28",
+ "formato": "carrossel em documento (PDF, 6 páginas) no layout de cartões",
+ "tema": "Nota em teste não é nota sem dono: janeiro e fevereiro são o ensaio, e alguém do time precisa conferir",
+ "serie": "reforma tributária — ângulo do gestor (time, faturamento, compras, comercial)",
+ "fotos": [
+  "Unsplash zQXdDfmkevA 'Two colleagues reviewing documents at an office desk' — Vitaly Gariev — https://unsplash.com/photos/two-colleagues-reviewing-documents-at-an-office-desk-zQXdDfmkevA (Unsplash License) — capa",
+  "Unsplash SxaGgDQl2rU 'A man works at a computer in an office' — TECNIC Bioprocess Solutions — https://unsplash.com/photos/a-man-works-at-a-computer-in-an-office-SxaGgDQl2rU (Unsplash License) — página 02",
+  "Unsplash wR56AUlEsE4 'Four people reviewing documents at a wooden table' — Andreea Avramescu — https://unsplash.com/photos/people-reviewing-documents-in-workspace-wR56AUlEsE4 (Unsplash License) — página 03",
+  "Unsplash 4mEyvORkbN0 'Two people shaking hands over a piece of paper' — Amina Atar — https://unsplash.com/photos/two-people-shaking-hands-over-a-piece-of-paper-4mEyvORkbN0 (Unsplash License) — página 04",
+  "Unsplash 8XrYtOYQDRU 'Hands holding tax forms with calculator and laptop' — Kelly Sikkema — https://unsplash.com/photos/hands-holding-tax-forms-with-calculator-and-laptop-8XrYtOYQDRU (Unsplash License) — fecho",
+  "página 05 (fluxo) sem imagem"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado conjunto RFB/CGIBS 23/12/2026: destaque com CBS 10,4% e IBS 0,1% desde 01/01/2027, em teste até 28/02 sem recolhimento; cobrança a partir de 01/03/2027; Simples puro sem obrigatoriedade de destaque até 28/02; sem responsabilização por erros na transição, cumpridos os requisitos do Programa de Conformidade)",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria (Fazenda 18/12/2026: CBS substitui PIS/Cofins, não é 10,5% a mais — conferida em 23 e 24/12)",
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025, art. 47: crédito depende de nota eletrônica idônea com o valor destacado — conferido em 26/12)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "pdf": "Nota-em-teste-nao-e-nota-sem-dono-Adriano-Muniz.pdf",
+ "slides": [
+  {
+   "kicker": "Gestão · Reforma tributária",
+   "title": [
+    "Nota em teste",
+    "não é nota sem dono."
+   ],
+   "subtitle": "Janeiro e fevereiro são o ensaio.",
+   "photo": "../../../assets/fotos/unsplash-zQXdDfmkevA.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Em vez de dizer",
+     "text": "\"O sistema já atualizou, está tudo certo.\""
+    },
+    {
+     "label": "Escolha",
+     "text": "uma pessoa para conferir as notas de janeiro"
+    },
+    {
+     "label": "E observe",
+     "text": "o que sai errado enquanto o erro ainda não custa"
+    }
+   ],
+   "conclusion": "Ensaio sem ninguém olhando não prepara."
+  },
+  {
+   "kicker": "Faturamento · Notas emitidas",
+   "title": [
+    "O que a sua",
+    "empresa emite"
+   ],
+   "subtitle": "Em janeiro, CBS e IBS aparecem com a alíquota real.",
+   "photo": "../../../assets/fotos/unsplash-SxaGgDQl2rU.jpg",
+   "focus": 0.4,
+   "focus_x": 0.4,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Achar que destaque em teste é detalhe do sistema."
+    },
+    {
+     "label": "Faça assim",
+     "text": "Confira em notas reais: CBS de 10,4% e IBS de 0,1%."
+    },
+    {
+     "label": "Por quê",
+     "text": "Até 28/02 é teste. Em 1º de março, vale de verdade."
+    }
+   ],
+   "conclusion": "Quem emite precisa saber o que emite."
+  },
+  {
+   "kicker": "Compras · Notas recebidas",
+   "title": [
+    "O que a sua",
+    "empresa recebe"
+   ],
+   "subtitle": "A nota do fornecedor vira crédito, ou não.",
+   "photo": "../../../assets/fotos/unsplash-wR56AUlEsE4.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "Lançar a nota sem olhar os campos novos."
+    },
+    {
+     "label": "Faça assim",
+     "text": "Liste os fornecedores que ainda não destacam CBS e IBS."
+    },
+    {
+     "label": "Por quê",
+     "text": "A partir de março, crédito depende de nota com o valor destacado."
+    }
+   ],
+   "conclusion": "Fornecedor organizado protege a sua margem."
+  },
+  {
+   "kicker": "Comercial · Cliente",
+   "title": [
+    "O que o seu",
+    "cliente vê"
+   ],
+   "subtitle": "Ele vai encontrar \"CBS\" e \"IBS\" na nota e vai perguntar.",
+   "photo": "../../../assets/fotos/unsplash-4mEyvORkbN0.jpg",
+   "focus": 0.5,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "O vendedor responder \"não sei, é coisa do fiscal\"."
+    },
+    {
+     "label": "Faça assim",
+     "text": "Dê ao time uma resposta curta: até fevereiro é teste, e a CBS substitui o PIS e a Cofins, não se soma a eles."
+    },
+    {
+     "label": "Por quê",
+     "text": "Dúvida sem resposta vira desconfiança no preço."
+    }
+   ],
+   "conclusion": "Vendedor que explica a nota passa segurança."
+  },
+  {
+   "kicker": "Rotina de janeiro",
+   "title": [
+    "30 minutos por semana",
+    "até o fim de fevereiro"
+   ],
+   "flow": true,
+   "num": true,
+   "cards": [
+    {
+     "label": "Separar",
+     "text": "5 notas emitidas e 5 recebidas da semana."
+    },
+    {
+     "label": "Conferir",
+     "text": "Os campos de CBS e IBS e as alíquotas."
+    },
+    {
+     "label": "Anotar",
+     "text": "O que veio diferente do esperado."
+    },
+    {
+     "label": "Levar ao contador",
+     "text": "A lista, antes de virar problema em março."
+    }
+   ],
+   "conclusion": "Rotina pequena evita correria grande."
+  },
+  {
+   "kicker": "Gestão · Reforma tributária",
+   "title": [
+    "Em março, o erro custa.",
+    "Em janeiro, ensina."
+   ],
+   "subtitle": "Erro no período de transição não gera punição para quem segue o Programa de Conformidade da Receita e do Comitê Gestor do IBS.",
+   "photo": "../../../assets/fotos/unsplash-8XrYtOYQDRU.jpg",
+   "focus": 0.45,
+   "focus_x": 0.55,
+   "text": "Use o ensaio para treinar o time, não para torcer.",
+   "cta": "Salve e mande para quem emite as notas"
+  }
+ ]
+}

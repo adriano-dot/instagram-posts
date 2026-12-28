@@ -137,6 +137,16 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   STF: sessão virtual extraordinária do plenário para referendar o adiamento foi aberta em 21/12 com fim previsto em 22/12 (Brasil 247 e
   SuperVarejo, imprensa); resultado NÃO confirmado em fonte oficial hoje — seguir falando em "acordo homologado, cobrança a partir de 01/03/2027".
 
+- 28/12/2026, comunicado conjunto RFB/CGIBS de 23/12/2026 (página da Fazenda, lida hoje): a partir de 01/01/2027 o destaque de CBS e IBS nas notas
+  usa as alíquotas reais (CBS 10,4%, IBS 0,1%, "aplicando-se eventuais redutores"), "como teste até 28/02/2027, sem incidência ou recolhimento";
+  PIS/Cofins, IPI e IOF-Seguros seguem até 28/02 com as escriturações atuais; destaque do IS só a partir de 01/03/2027 (até lá, IPI); Simples
+  Nacional "puro" sem obrigatoriedade de destaque até 28/02; "não haverá responsabilização para eventuais erros no período de transição" (prorrogado
+  até 28/02/2027), cumpridos os requisitos do Programa de Conformidade (Ato RFB/CGIBS nº 5/2026); destaques regidos pelo Ato Conjunto nº 4/2026
+  (alterado pelos Atos 7 e 27/2026). https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria
+  STF: CNN (28/12/2026, imprensa) diz que a homologação de Toffoli segue válida até decisão do plenário físico, sem data (depende de pauta do
+  presidente, após destaque de Dino). Agência Brasil e notícias do STF não abriram hoje. Contratos privados: nenhuma regra específica confirmada
+  hoje em fonte oficial (Planalto não abriu); o post das 18h ficou no conceito (preço com/sem tributo, cláusula de revisão, transição, nota).
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
@@ -166,3 +176,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-27 | 12h | O que vai mudar (Simples Nacional) | o que continua x o que muda, carrossel condensado C 6 slides (capa com foto de banco Unsplash 1FBkxz3tbtc), sem foto dele | Simples Nacional na reforma: Simples, DAS e MEI continuam; CBS/IBS no DAS; opção do Simples híbrido; crédito do cliente empresa; próxima janela em março/2027 | Serpro 01/09/2026; CGIBS 30/09/2026; Receita 11/08/2026; LC 214/2025 (art. 47 §9º II); Secom 26/11/2026
 2026-12-27 | 18h | Adaptação e estratégia (time interno) | mapa por área, carrossel serifado 6 slides (capa A + B com foto de banco Unsplash RdEFWm0N84o desfocada + fecho B sobre preto), sem foto dele | O que financeiro, compras, faturamento e comercial precisam saber antes de março | comunicado RFB/CGIBS 23/12/2026; Secom 26/11/2026; LC 214/2025 (art. 47); Fazenda 18/12/2026
 2026-12-27 | LinkedIn | Adaptação (ângulo do gestor: vendas B2B) | imagem única, cartões | Cliente empresa não compra só o seu preço: compra o crédito da nota (empresa do Simples que vende para empresa) | LC 214/2025 (art. 47 §9º II); Serpro 01/09/2026
+2026-12-28 | 12h | O que vai mudar / como vai ser (nota fiscal) | carrossel explicativo serifado 6 slides (capa A + B com foto de banco Unsplash _1QHMYHNeN0 desfocada + fecho B sobre preto), sem foto dele | Nota fiscal com CBS e IBS em jan–fev: alíquotas reais, teste sem recolhimento, PIS/Cofins/IPI até março, IS só em março, Simples puro sem destaque | comunicado conjunto RFB/CGIBS 23/12/2026 (Fazenda); CNN 28/12/2026 (pista)
+2026-12-28 | 18h | Adaptação e estratégia (contratos) | imagem única tipo A com foto de banco Unsplash QI6NLgN5XnM + checklist de 4 pontos na legenda | Contrato longo foi escrito para o imposto de antes: revisar com jurídico e contador antes de março | comunicado RFB/CGIBS 23/12/2026; Cartilha CBS 16/12/2026; LC 214/2025 art. 12 §2º I (conferido em 26/12)
+2026-12-28 | LinkedIn | Adaptação (ângulo do gestor: time que emite e recebe nota) | carrossel documento 6 páginas, cartões | Nota em teste não é nota sem dono: faturamento, compras, comercial e rotina de 30 min/semana | comunicado RFB/CGIBS 23/12/2026; Fazenda 18/12/2026; LC 214/2025 art. 47

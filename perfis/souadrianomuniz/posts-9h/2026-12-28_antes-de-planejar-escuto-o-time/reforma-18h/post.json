@@ -1,0 +1,42 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-28",
+ "eixo": "Adaptação e estratégia (contratos)",
+ "formato": "imagem única (tipo A) com foto de banco, frase forte; checklist na legenda",
+ "tema": "Contratos longos: o que revisar com o jurídico antes de março",
+ "fotos": [
+  "Unsplash QI6NLgN5XnM 'Man signing a document with a pen' — Jakub Zerdzicki — https://unsplash.com/photos/man-signing-a-document-with-a-pen-QI6NLgN5XnM (Unsplash License, não Unsplash+); sem foto do Adriano"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (cobrança de CBS, IBS e IS a partir de 01/03/2027)",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/ (Cartilha CBS 16/12/2026: CBS e IBS cobrados 'por fora'; ICMS/ISS reduzidos em 2029–2032 e extintos em 2033 — conferida em 23 e 25/12)",
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025, art. 12 §2º I: CBS e IBS não integram a própria base — conferido em 26/12; não abriu hoje)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/unsplash-QI6NLgN5XnM.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.6,
+   "focus": 0.45,
+   "dark": 0.45,
+   "text_width": 0.6,
+   "grad": 0.95,
+   "grad_reach": 0.9,
+   "lines": [
+    "Contrato longo",
+    "foi escrito",
+    "para o imposto",
+    "de antes.",
+    "---",
+    "Revise antes",
+    "de [março.]"
+   ]
+  }
+ ]
+}
