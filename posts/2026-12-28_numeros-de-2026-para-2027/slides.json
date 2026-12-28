@@ -1,0 +1,60 @@
+{
+  "slides": [
+    {
+      "kicker": "Retrospectiva comercial",
+      "title": [
+        "O que 2026",
+        "!diz sobre 2027?"
+      ],
+      "body": "Antes de planejar o ano, [olhe os seus números].",
+      "photo": "../../assets/fotos/banco/businessman-thinking_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Checklist · funil",
+      "title": [
+        "Pergunte aos",
+        "[seus números]"
+      ],
+      "items": [
+        "Quantos leads entraram [por mês]?",
+        "Em qual etapa o funil [mais perdeu]?",
+        "Quanto demorou o [primeiro contato]?",
+        "Quantas propostas viraram [contrato]?"
+      ]
+    },
+    {
+      "bg": "light",
+      "kicker": "Checklist · receita",
+      "title": [
+        "Agora olhe",
+        "a [receita]"
+      ],
+      "items": [
+        "Quanto veio de cliente [novo] e [antigo]?",
+        "Quanto dependeu de [um só vendedor]?",
+        "Quais meses ficaram [abaixo da meta]?",
+        "Qual canal trouxe os [melhores clientes]?"
+      ]
+    },
+    {
+      "kicker": "A virada",
+      "title": [
+        "Sem resposta,",
+        "2027 vira [chute]."
+      ],
+      "body": "“Pessoas mentem. Números não. Confie no processo e treine as pessoas.”\n— Geovane Araújo, CEO e fundador",
+      "photo": "foto-04-escura.jpg"
+    },
+    {
+      "bg": "orange",
+      "kicker": "Diagnóstico Estratégico",
+      "title": [
+        "Planeje 2027",
+        "!com dados."
+      ],
+      "body": "Quer saber os 3 maiores gargalos do seu funil?\nComente [DIAGNÓSTICO]."
+    }
+  ]
+}

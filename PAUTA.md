@@ -1,6 +1,6 @@
-# Pauta da semana — @saleselevatoroficial (04 a 28/12/2026)
+# Pauta da semana — @saleselevatoroficial (04/12/2026 a 04/01/2027)
 Se houver uma linha para a data de hoje, use este tema, formato e CTA (pode ajustar a copy com base na análise do dia).
-Publicação: 17h40, como Reel feito a partir dos slides (desde 22/12 o carrossel não é publicado).
+Publicação: 17h40 até 28/12; de 29/12 a 04/01, 11h30 (teste da regra 9 do APRENDIZADOS.md), como Reel feito a partir dos slides (desde 22/12 o carrossel não é publicado).
 
 | Data | Pilar | Tema / gancho | Formato | CTA |
 |---|---|---|---|---|
@@ -29,3 +29,10 @@ Publicação: 17h40, como Reel feito a partir dos slides (desde 22/12 o carrosse
 | Sáb 26/12 | Pré-vendas / SDR IA | "Quem responde o seu lead no recesso?" — mitos sobre atendimento no fim de ano | Mito x verdade | Comente SDR |
 | Dom 27/12 | Processo | "Seu processo está no papel ou na cabeça de alguém?" — o que um playbook precisa ter | Antes x depois | Comente PLAYBOOK |
 | Seg 28/12 | CRM e indicadores | "O que os seus números de 2026 dizem sobre 2027?" — retrospectiva comercial em perguntas | Checklist | Comente DIAGNÓSTICO |
+| Ter 29/12 | Fechamento | "Seu vendedor sabe o que fazer depois do 'vou pensar'?" — a objeção mais comum do fim de ano | Pergunta e resposta | Comente OBJEÇÃO |
+| Qua 30/12 | Time comercial | "Sua comissão premia o resultado certo?" — remuneração variável que puxa o comportamento que você quer | Opinião contrária | Salve e mande para o sócio |
+| Qui 31/12 | Erros do empresário | "Qual decisão comercial você vai adiar de novo em 2027?" — véspera de Ano-Novo, tom leve | Pergunta e resposta (5 slides) | Mande para o seu sócio |
+| Sex 01/01 | Processo | "Ano novo, funil novo?" — mitos sobre começar o ano vendendo | Mito x verdade | Salve para a 1ª reunião do ano |
+| Sáb 02/01 | Pré-vendas / SDR IA | "O lead de janeiro chega e ninguém responde" — tempo de resposta na volta do recesso | Antes x depois | Comente SDR |
+| Dom 03/01 | Prospecção | "Os 5 primeiros dias de prospecção do ano" — cadência para a primeira semana | Passo a passo | Comente CADÊNCIA |
+| Seg 04/01 | CRM e indicadores | "A reunião comercial de segunda em 30 minutos" — pauta do ritual semanal | Checklist | Comente RITUAL |
