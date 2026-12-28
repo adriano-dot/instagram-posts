@@ -22,6 +22,19 @@ Pasta raiz: "Instagram souadrianomuniz - Fotos para o post das 9h" (id 1InGRllOI
 | Trajetória (TBT) | 1rmPSlZbjY9zoyBzeor0uKIoFBnjbqV5X | jornada, começo, virada |
 | Outros | 1arwU8F2lnNO6Z658uQIWq_58c23Dp6Wa | livre |
 | Muay Thai (criada pelo Adriano em 13/12) | 1TeG9vMggjm5dWhoz8qCn4Ygf-YNdDV_U | treino, disciplina, saúde; graduação de 13/12 (há fotos com crianças e com família: não usar rostos de crianças desta pasta) |
+ATUALIZAÇÃO DO BANCO DE FOTOS (Adriano, 28/12/2026): banco reorganizado com ~603 fotos reais novas, sem duplicatas (conferido no Drive em 28/12:
+Família 417 novas, Eventos e palestras 154, Pessoal 14, Saúde e bem-estar 11, Trabalho 10). Há subpastas com nome repetido (ex.: duas
+"Família", "Pessoal", "Trabalho", "Saúde e bem-estar", e "Rotina"/"Rotinas"): sempre liste por ancestors da pasta raiz, nunca só pelo id da tabela.
+- Família (419): viagens Maceió e Porto de Galinhas, registro do filho. Uso documental: gratidão, presença. Sem ponte com empresa. Nunca escreva o nome
+  da criança no post nem na legenda (o nome aparece só no nome da pasta/arquivo).
+- Eventos e palestras (154): BGS, 4blue, Assembleia V4 no Beira-Rio em alta resolução, palco com troféu, foto do time em evento. Pasta mais forte para capa de carrossel.
+- Pessoal (14): retratos e momentos dele, inclusive pescaria.
+- Trabalho (10): time Monthly Q2, Assembleia Estratégica, foto de equipe. Poucas: usar com critério e não repetir a mesma em posts próximos.
+- Saúde e bem-estar (11): Fotos Evolução 29/03/2025.
+- Muay Thai, Rotinas e Trajetória (TBT): sem fotos novas nesta leva; não contar com elas por enquanto.
+Regras do Adriano: 1) todo post das 9h com foto real dele, escolhida deste banco conforme o tema (exceção só quando ele pedir arte sem foto, como em 27/12);
+2) não repetir a mesma foto em posts da mesma semana (e segue valendo não repetir em 30 dias no post das 9h); 3) Família só em contexto
+documental/pessoal, nunca ilustrando tema técnico; 4) se não houver foto adequada ao tema, avisar no aviso em vez de usar foto genérica ou gerada.
 O Adriano pode criar novas subpastas: liste tudo que estiver dentro da pasta raiz (search_files com `'1InGRllOICZRWIbX4kzpZp5A70R85i1RI' in ancestors`).
 
 Regra de escolha, todo dia:
