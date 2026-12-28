@@ -195,6 +195,8 @@ def render_slide(s, idx, total):
                     draw_rich_centered(d, y, t, ft, fg)
                 y += lh
         extra = sum(int(size * (0.16 if cond else 0.06)) for i, t in enumerate(title) if i > 0 and t.startswith("!"))
+        if cond and title[-1].startswith("!"):  # tarja na ultima linha (com descendentes como Ç) nao pode cobrir o body
+            extra += int(size * 0.42)
         blocks.append((lh * len(title) + 30 + extra, draw_t))
 
     body = s.get("body")
