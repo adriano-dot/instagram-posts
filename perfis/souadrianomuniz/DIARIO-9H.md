@@ -4,10 +4,48 @@ Objetivo: ABRIR O DIA — energia, direção e reflexão curta para quem acorda 
 
 ## SÉRIE REFORMA TRIBUTÁRIA (pedido do Adriano em 22/12/2026; vale de 23/12/2026 a 31/01/2027)
 Nesse período cada execução entrega TRÊS posts de Instagram + o LinkedIn: o das 9h (este arquivo, temas de sempre)
-e dois da série da reforma (12h e 18h). O LinkedIn também é da série, pelo ângulo do gestor. Regras, tom, eixos,
+e dois da série da reforma (12h e 18h). LinkedIn: desde 29/12 alterna vários temas de empresa (ver AJUSTES DE 29/12 abaixo); a reforma é um dos eixos. Regras, tom, eixos,
 fontes e pauta em REFORMA-TRIBUTARIA.md (LEIA INTEIRO). Tom: informativo, didático e estratégico, nada negativo.
 Pastas: posts-9h/AAAA-MM-DD_slug/instagram/ (9h), reforma-12h/, reforma-18h/, linkedin/.
 Drive: subpasta do dia com "Instagram 9h", "Instagram 12h - Reforma", "Instagram 18h - Reforma" e "LinkedIn".
+
+## AJUSTES DO ADRIANO EM 29/12/2026 (valem a partir de 30/12 e mandam mais que o resto deste arquivo)
+1. LINKEDIN VARIADO (não é mais só a reforma): alternar entre vários temas de empresa, um por dia, sem repetir o mesmo eixo
+   em dois dias seguidos. Eixos (palavras dele: "tudo de uma empresa"):
+   - Reforma tributária (ângulo do gestor; no máximo 2x por semana, mesmas regras de fonte oficial do REFORMA-TRIBUTARIA.md)
+   - Legislação e escala de trabalho (ex.: escala 5x2 / EC 141/2026; só com fonte oficial conferida no dia)
+   - Cultura · Contratação · Liderança · Gestão de pessoas (o que mais rendeu comentário)
+   - Processos · Organização · Gestão (rotina, metas, reunião, indicadores, caixa)
+   - IA NA EMPRESA: como a IA ajuda na tomada de decisão, nos processos, na organização e na centralização da informação
+     (sempre pelo lado do gestor e do time, prático, sem prometer resultado e sem citar ferramenta como propaganda)
+   - Vendas e cliente (escuta, proposta, follow-up, time comercial)
+   Na semana, passar por pelo menos 4 eixos diferentes. Isso substitui a regra antiga "IA no máximo 1x por semana".
+   Confira o eixo dos últimos 3 LinkedIns no Registro antes de escolher. Layout de cartões continua igual.
+2. INSTAGRAM 9H com mais FAMÍLIA e MOTIVAÇÃO, e gestão também. Mistura da semana (7 posts): ~3 Família/pessoal
+   (presença, gratidão, o porquê de trabalhar, viagens, momentos com o filho em registro documental), ~2 Motivação/mentalidade
+   (disciplina, recomeço, coragem, constância; sem clichê vazio) e ~2 Gestão/vendas/liderança. Não repetir a mesma linha em
+   dias seguidos. Família: nunca o nome da criança (os arquivos "registro-do-heitor-*" trazem o nome: ele NUNCA vai para
+   o post, a legenda, o post.json ou o aviso; no post.json/registro escreva "registro do filho"), sem escola/endereço.
+3. FOTOS ESTAVAM MUITO REPETIDAS — NAVEGAR TODAS AS PASTAS. Todo dia:
+   a) Liste TODAS as imagens dentro da pasta raiz das 9h (search_files `'1InGRllOICZRWIbX4kzpZp5A70R85i1RI' in ancestors and
+      mimeType contains 'image/'` com pageSize 1000 e paginação; em 29/12 eram 714) e monte a lista por subpasta e por SESSÃO
+      (prefixo do nome do arquivo). Inventário de 29/12 (quase nada usado ainda):
+      | Subpasta (id) | Sessões | Fotos |
+      |---|---|---|
+      | Família (1qKQmczG1Btu0TnOp_JCKm_eUc27t5g4r) | registro do filho 233 · viagem-porto-de-galinhas 103 · viagem-maceio 80 · IMG- 5 | 422 |
+      | Eventos e palestras (12J4JWt1MraZ6n6-ArSZ7ZeZhi-MSrbUh) | fotos-social-media 51 · psc-ibc 50 · evento-4blue 24 · ASSEMBLEIA_V4 18 · bgs 8 · premio-v4-palco 2 · equipe-v4-palco 1 | 154 |
+      | Muay Thai (1TeG9vMggjm5dWhoz8qCn4Ygf-YNdDV_U) | treino/graduação (há crianças: só fotos dele sozinho ou com adultos) | 67 |
+      | Pessoal (1MW7BMiIl6RGZFUHj3cFarphzXBqhb6eF) | psc-ibc 12 · pescaria-tilapia 1 · fotos-social-media 1 | 14 |
+      | Saúde e bem-estar (1s50OTmaRRNX4AYG2U-J-iSwVlt8xH2Z1) | fotos-evolucao-2025-03-29 | 11 |
+      | Trabalho (1FmZNlJdt3DP98_aEQUaNa8-gGir0Iy_f) | equipe (monthly Q2, assembleia, evento) + fotos-social-media | 10 |
+      | Acelerador Summit 2026 - Adriano (1TsejQwotp2VAPDuLPURnppXUvHJK7jho) | backdrop do evento (as 5 já usadas em dez) | 5 |
+      Pastas Rotina, Rotinas, Outros, Trajetória e a segunda "Família" (1qYD0vXUuQeoCO9WMySabqzabf2YPhjnF) estavam vazias; confira de novo.
+   b) ROTAÇÃO: não usar a mesma SUBPASTA em dois dias seguidos nem a mesma SESSÃO em menos de 5 dias; nunca a mesma foto em 30 dias.
+      Varie também o visual (roupa, cenário, enquadramento): evite dois posts seguidos de "blazer claro em evento" ou "retrato de estúdio azul".
+   c) O acervo antigo do FOTOS.md (G4 Traction, V4 Company/TBT, retratos 4blue) foi o que mais repetiu em dezembro: PAUSADO até 31/01/2027,
+      só se nenhuma foto da pasta das 9h servir ao tema (e diga no aviso).
+   d) Escolha olhando de 3 a 6 candidatas de SUBPASTAS DIFERENTES. Fotos acima de 10 MB não baixam pelo conector: pule.
+   e) No Registro, anote subpasta + sessão da foto (ex.: "Família > viagem-maceio-012").
 
 ## Fotos — quem escolhe aqui é você (Claude), a partir da pasta do Adriano
 Pasta raiz: "Instagram souadrianomuniz - Fotos para o post das 9h" (id 1InGRllOICZRWIbX4kzpZp5A70R85i1RI), com subpastas:

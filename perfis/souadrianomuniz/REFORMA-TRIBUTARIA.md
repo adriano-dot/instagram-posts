@@ -7,6 +7,8 @@ Vale de 23/12/2026 até 31/01/2027. A partir de 01/02/2027 a rotina volta a 1 po
 - 9h = post de sempre (DIARIO-9H.md: rotina, família, saúde, trabalho, liderança...). NÃO é sobre a reforma.
 - 12h e 18h = série da reforma tributária.
 - LinkedIn do dia também entra na série, pelo ângulo do gestor (layout de cartões, render_linkedin_cards.py).
+- ATUALIZAÇÃO 29/12/2026 (Adriano): o LinkedIn NÃO é mais sempre da série; alterna vários temas de empresa (DIARIO-9H.md,
+  "AJUSTES DO ADRIANO EM 29/12"). A reforma entra no LinkedIn no máximo 2x por semana.
 - Tom (palavras dele): "Não vamos falar só disso de forma negativa: ser informativos, ensinar, ser estratégicos." E variar.
 
 ## Tom e posicionamento
