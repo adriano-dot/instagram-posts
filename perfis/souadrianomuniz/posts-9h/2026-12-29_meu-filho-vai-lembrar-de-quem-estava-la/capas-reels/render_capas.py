@@ -17,7 +17,7 @@ CAPAS = [
  dict(out="capa-loja-sem-porta.png", photo="unsplash-VIQKDL6-TpU.jpg", fx=0.5, dark=0.25, pos="top", split=True,
       label="VENDAS", title=["A LOJA QUE", "MAIS CRESCE", "NÃO TEM", "!PORTA."],
       sub="O que o TikTok Shop ensina para qualquer empresa."),
- dict(out="capa-farmacia-recorrencia.png", photo="unsplash-8OhsDA_dMUY.jpg", fx=0.75, dark=0.3, pos="top", box=(0.55, 0.26, 1.0, 0.793),
+ dict(out="capa-farmacia-recorrencia.png", photo="unsplash-gqv_RSh8jWg.jpg", fx=0.5, dark=0.2, pos="top", split=True,
       label="RECORRÊNCIA", title=["O MERCADO CRESCE.", "A FARMÁCIA", "!DE BAIRRO FECHA."],
       sub="Não falta cliente. Falta método para ele voltar."),
 ]
