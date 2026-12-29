@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kicker": "Fechamento",
+      "title": [
+        "O cliente disse",
+        "!\"vou pensar\". E agora?"
+      ],
+      "body": "Seu vendedor sabe [o que fazer]?",
+      "photo": "../../assets/fotos/banco/business-handshake_1.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "O erro comum",
+      "title": [
+        "\"Fico no aguardo\"",
+        "não é [follow-up]."
+      ],
+      "body": "Quem só espera deixa a decisão [esfriar] e a conversa morrer."
+    },
+    {
+      "bg": "light",
+      "kicker": "Pergunta e resposta",
+      "title": [
+        "Antes de desligar,",
+        "[pergunte]:"
+      ],
+      "items": [
+        "Pensar em [quê], exatamente?",
+        "O que falta para [decidir]?",
+        "Quem mais [participa] da decisão?",
+        "Quando [falamos de novo]?"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "A virada",
+      "title": [
+        "\"Vou pensar\"",
+        "!é uma dúvida sem nome."
+      ],
+      "body": "Com processo, o vendedor [descobre qual é]."
+    },
+    {
+      "bg": "orange",
+      "kicker": "Treinamento Comercial",
+      "title": [
+        "Objeção se trata",
+        "!com método."
+      ],
+      "body": "Quer o roteiro para o \"vou pensar\"?\nComente [OBJEÇÃO]."
+    }
+  ]
+}
