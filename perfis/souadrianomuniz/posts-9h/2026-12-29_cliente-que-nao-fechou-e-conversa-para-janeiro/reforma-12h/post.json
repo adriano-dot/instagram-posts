@@ -1,0 +1,31 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-29",
+ "eixo": "Como vai ser (apuração pré-preenchida)",
+ "formato": "pergunta e resposta, carrossel condensado C 6 slides (capa com foto de banco), sem foto do Adriano",
+ "tema": "Apuração pré-preenchida: o que é, quem faz, com base em quê, o que a empresa faz e onde fica",
+ "fotos": [
+  "Unsplash RLGVfefASPo 'Man looking at laptop and paper in colorful room' — Vitaly Gariev — https://unsplash.com/photos/man-looking-at-laptop-and-paper-in-colorful-room-RLGVfefASPo (Unsplash License, não Unsplash+)"
+ ],
+ "fontes": [
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3 (Secom 26/11/2026: Receita e Comitê Gestor disponibilizam mensalmente a apuração pré-preenchida de CBS e IBS, elaborada com base nas notas fiscais eletrônicas emitidas; ajustes corrigindo documentos ou com notas de crédito/débito, até o término do mês seguinte; portal consumo.tributos.gov.br) — lida em 29/12",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/abril/regulamento-detalha-as-regras-que-apresentam-sistema-mais-simples-transparente-e-previsivel-para-cidadaos-e-empresas (Fazenda 30/04/2026, atualizada 26/10/2026: apuração assistida com todos os documentos fiscais emitidos; o contribuinte ajusta os próprios documentos, sem declarações posteriores) — lida em 29/12",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado RFB/CGIBS 23/12/2026: cobrança a partir de 01/03/2027; jan–fev notas com CBS/IBS em teste) — conferido em 28/12"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "REFORMA TRIBUTÁRIA", "counter": "01/06", "title": ["APURAÇÃO", "PRÉ-PREENCHIDA:", "!O QUE É?"],
+   "subtitle": "Quatro perguntas sobre a conta mensal da CBS e do IBS. A cobrança começa em 1º de março de 2027.",
+   "photo": "../../../assets/fotos/unsplash-RLGVfefASPo.jpg", "focus": 0.35, "focus_x": 0.3, "arrow": true},
+  {"t": "C_point", "label": "QUEM FAZ A CONTA?", "counter": "02/06", "title": "A RECEITA E O COMITÊ GESTOR DO IBS.",
+   "text": "Todo mês, eles colocam à disposição da empresa uma apuração da CBS e do IBS já preenchida."},
+  {"t": "C_point", "label": "COM BASE EM QUÊ?", "counter": "03/06", "title": "NAS NOTAS FISCAIS ELETRÔNICAS.",
+   "text": "A conta sai dos documentos fiscais da empresa. Nota certa, conta certa. Nota errada, conta errada."},
+  {"t": "C_point", "label": "O QUE A EMPRESA FAZ?", "counter": "04/06", "title": "CONFERE E AJUSTA, SE PRECISAR.",
+   "text": "O ajuste é feito corrigindo a nota ou emitindo nota de crédito ou de débito, até o fim do mês seguinte."},
+  {"t": "C_point", "label": "ONDE FICA?", "counter": "05/06", "title": "NO PORTAL CONSUMO.TRIBUTOS.GOV.BR.",
+   "text": "É o portal oficial da tributação sobre o consumo. O seu contador acompanha a apuração com você."},
+  {"t": "C_close", "counter": "06/06", "align": "left", "title": "A CONTA CHEGA PRONTA. A CONFERÊNCIA CONTINUA SENDO SUA.",
+   "text": "O lado bom: menos declaração para preencher. Em janeiro e fevereiro as notas já mostram CBS e IBS em teste: dá para treinar. Fontes: Secom, 26/11/2026; Fazenda, 30/04/2026; Receita e Comitê Gestor do IBS, 23/12/2026."}
+ ]
+}

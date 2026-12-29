@@ -1,0 +1,31 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-29",
+ "eixo": "Adaptação e estratégia (rotina mensal do dono)",
+ "formato": "checklist, carrossel serifado 6 slides (capa A + B com foto de banco desfocada + fecho B sobre preto), sem foto do Adriano",
+ "tema": "Rotina mensal do dono para acompanhar o novo imposto: notas que saem, notas que entram, conta pronta, preço e margem",
+ "fotos": [
+  "Unsplash ob1oe1CGQ1s 'Business professionals collaborating around a conference table' — Vitaly Gariev — https://unsplash.com/photos/business-professionals-collaborating-around-a-conference-table-ob1oe1CGQ1s (Unsplash License, não Unsplash+)"
+ ],
+ "fontes": [
+  "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3 (apuração pré-preenchida mensal com base nas notas emitidas; ajustes até o fim do mês seguinte) — lida em 29/12",
+  "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp214compilado.htm (LC 214/2025, art. 47 §1º II e §2º I: crédito depende de documento fiscal eletrônico idôneo e corresponde ao valor destacado — conferido em 26/12)",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (cobrança a partir de 01/03/2027; jan–fev notas em teste) — conferido em 28/12"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "A", "photo": "../../../assets/fotos/unsplash-ob1oe1CGQ1s.jpg", "handle": true, "zoom": 1.0, "focus_x": 0.75, "focus": 0.5,
+   "dark": 0.55, "text_width": 0.56, "grad": 0.95, "grad_reach": 0.95,
+   "lines": ["O imposto novo", "pede rotina,", "não susto.", "---", "Quatro passos", "por [mês.]"]},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-ob1oe1CGQ1s.jpg", "blur": 18, "dark": 0.74, "lines": ["1. AS NOTAS", "!QUE SAÍRAM"],
+   "secondary": "Confira por amostra se as notas emitidas destacam a CBS e o IBS do jeito certo. É delas que sai a apuração do mês."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-ob1oe1CGQ1s.jpg", "blur": 18, "dark": 0.74, "lines": ["2. AS NOTAS", "!QUE ENTRARAM"],
+   "secondary": "O crédito depende de nota eletrônica válida, com o imposto destacado certo. Nota errada do fornecedor é conversa no mesmo mês."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-ob1oe1CGQ1s.jpg", "blur": 18, "dark": 0.74, "lines": ["3. A CONTA", "!QUE CHEGA PRONTA"],
+   "secondary": "A partir de março, abra a apuração pré-preenchida com o contador e marque o que precisa de ajuste. O prazo vai até o fim do mês seguinte."},
+  {"t": "B", "photo": "../../../assets/fotos/unsplash-ob1oe1CGQ1s.jpg", "blur": 18, "dark": 0.74, "lines": ["4. O PREÇO", "!E A MARGEM"],
+   "secondary": "Veja se algum produto ou serviço perdeu margem e ajuste tabela e proposta antes de o vendedor descobrir na frente do cliente."},
+  {"t": "B", "lines": ["ROTINA SIMPLES", "!EVITA SURPRESA"],
+   "secondary": "Janeiro e fevereiro, com as notas em teste, são o ensaio. Vale sentar com seu contador para montar a sua. Fontes: Secom, 26/11/2026; LC 214/2025 (art. 47); Receita e Comitê Gestor do IBS, 23/12/2026."}
+ ]
+}

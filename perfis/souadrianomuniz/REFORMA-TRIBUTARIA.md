@@ -147,6 +147,18 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   presidente, após destaque de Dino). Agência Brasil e notícias do STF não abriram hoje. Contratos privados: nenhuma regra específica confirmada
   hoje em fonte oficial (Planalto não abriu); o post das 18h ficou no conceito (preço com/sem tributo, cláusula de revisão, transição, nota).
 
+- 29/12/2026, Secom (26/11/2026, lida hoje): Receita e Comitê Gestor "disponibilizam mensalmente a apuração pré-preenchida de CBS e IBS",
+  "elaborada com base nas notas fiscais eletrônicas emitidas"; o contribuinte faz os ajustes, se houver necessidade, corrigindo os documentos
+  fiscais ou emitindo notas de crédito/débito (há também "módulo de ajuste simplificado"), "até o término do mês seguinte ao do período de
+  apuração"; portal https://consumo.tributos.gov.br/; o contador deve conferir. Fazenda (30/04/2026, atualizada 26/10/2026): apuração assistida
+  "com todos os documentos fiscais emitidos"; o contribuinte ajusta só os próprios documentos, "sem necessidade de realizar declarações posteriores".
+  https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/abril/regulamento-detalha-as-regras-que-apresentam-sistema-mais-simples-transparente-e-previsivel-para-cidadaos-e-empresas
+  Ato Conjunto RFB/CGIBS nº 15 (14/12/2026; anterior ao adiamento): regime transitório de recolhimento jan–out/2027 (estimativa até o último dia
+  útil do mês seguinte; saldo no 2º mês seguinte) e diz que RFB/CGIBS "poderão disponibilizar" a apuração assistida do saldo estimado.
+  https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf — com o adiamento para 01/03/2027, NÃO usar
+  esses prazos de pagamento até haver ato novo; nenhuma página oficial lida hoje diz como fica a apuração de jan–fev. Nenhuma diz o que acontece
+  se a empresa não ajustar. STF: nada oficial novo hoje (busca só traz imprensa de 21–22/12).
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
@@ -179,3 +191,6 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-28 | 12h | (TROCADO a pedido do Adriano às ~12:10Z: saiu da série; o post de nota fiscal com CBS/IBS NÃO foi usado e fica livre para outro dia) | carrossel serifado 6 slides, foto de banco Unsplash X_bbCAYzlTs | A escala 6x1 acabou: EC 141/2026, 5x2 e 42h desde 15/12/2026, 40h em dez/2027, compensação por acordo/convenção coletiva | Agência Senado 14/10/2026; Rádio Senado 16/10/2026; Agência Brasil 16/10/2026
 2026-12-28 | 18h | Adaptação e estratégia (contratos) | imagem única tipo A com foto de banco Unsplash QI6NLgN5XnM + checklist de 4 pontos na legenda | Contrato longo foi escrito para o imposto de antes: revisar com jurídico e contador antes de março | comunicado RFB/CGIBS 23/12/2026; Cartilha CBS 16/12/2026; LC 214/2025 art. 12 §2º I (conferido em 26/12)
 2026-12-28 | LinkedIn | Adaptação (ângulo do gestor: time que emite e recebe nota) | carrossel documento 6 páginas, cartões | Nota em teste não é nota sem dono: faturamento, compras, comercial e rotina de 30 min/semana | comunicado RFB/CGIBS 23/12/2026; Fazenda 18/12/2026; LC 214/2025 art. 47
+2026-12-29 | 12h | Como vai ser (apuração pré-preenchida) | pergunta e resposta, carrossel condensado C 6 slides (capa com foto de banco Unsplash RLGVfefASPo), sem foto dele | Apuração pré-preenchida: quem faz a conta, com base em quê, o que a empresa faz, onde fica; menos declaração | Secom 26/11/2026; Fazenda 30/04/2026; comunicado RFB/CGIBS 23/12/2026
+2026-12-29 | 18h | Adaptação e estratégia (rotina mensal) | checklist, carrossel serifado 6 slides (capa A + B com foto de banco Unsplash ob1oe1CGQ1s desfocada + fecho B sobre preto), sem foto dele | Rotina mensal do dono: notas que saíram, notas que entraram, conta pronta (a partir de março), preço e margem | Secom 26/11/2026; LC 214/2025 art. 47; comunicado RFB/CGIBS 23/12/2026
+2026-12-29 | LinkedIn | Adaptação (ângulo do gestor: time e conferência) | imagem única, cartões | Imposto pré-preenchido não é imposto conferido: faturamento, compras e contador | Secom 26/11/2026; LC 214/2025 art. 47; comunicado RFB/CGIBS 23/12/2026
