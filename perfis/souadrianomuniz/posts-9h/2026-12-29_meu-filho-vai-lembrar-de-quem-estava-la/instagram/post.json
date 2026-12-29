@@ -1,0 +1,35 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-29",
+ "formato": "imagem única (tipo A)",
+ "linha": "Família (refeito a pedido do Adriano em 29/12 com as regras novas; substitui 'Cliente que não fechou em 2026 não está perdido')",
+ "tema": "Meu filho não vai lembrar do faturamento de 2026. Vai lembrar de quem estava lá.",
+ "fotos": [
+  "registro do filho 031 (1mcYg5nXtyCq_bKtl4GRtUeb8C-H3ZXXV) — Adriano de camiseta vermelha sentado no jardim, segurando o filho bebê no colo (pasta 9h > Família, sessão 'registro do filho', nunca usada); versão _wide com margem desfocada à esquerda para o texto não cobrir os rostos"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1mcYg5nXtyCq_bKtl4GRtUeb8C-H3ZXXV_wide.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "dark": 0.5,
+   "text_width": 0.44,
+   "grad": 0.95,
+   "grad_reach": 0.75,
+   "lines": [
+    "Meu filho",
+    "não vai lembrar",
+    "do faturamento",
+    "de 2026.",
+    "---",
+    "Vai lembrar",
+    "de quem",
+    "estava [lá.]"
+   ]
+  }
+ ]
+}

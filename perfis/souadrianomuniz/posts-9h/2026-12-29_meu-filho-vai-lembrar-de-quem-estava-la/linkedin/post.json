@@ -1,0 +1,43 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-29",
+ "eixo": "IA na empresa (centralização da informação e decisão)",
+ "formato": "imagem única (1 página) no layout de cartões",
+ "tema": "IA não decide por você. Organiza o que você precisa para decidir. (refeito a pedido do Adriano em 29/12; substitui 'Imposto pré-preenchido não é imposto conferido', que fica para outro dia)",
+ "fotos": [
+  "Unsplash UikYLDQj9_I 'Team collaborating around a computer in an office' — Vitaly Gariev — https://unsplash.com/photos/team-collaborating-around-a-computer-in-an-office-UikYLDQj9_I (Unsplash License, não Unsplash+)"
+ ],
+ "fontes": [],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "kicker": "Gestão · IA na empresa",
+   "title": [
+    "IA não decide por você.",
+    "Organiza para você decidir."
+   ],
+   "subtitle": "Só funciona com a informação em um lugar só.",
+   "photo": "../../../assets/fotos/unsplash-UikYLDQj9_I.jpg",
+   "focus": 0.35,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Em vez de",
+     "text": "pedir um resumo da semana a cada gestor"
+    },
+    {
+     "label": "Centralize",
+     "text": "vendas, caixa e atendimento num só lugar"
+    },
+    {
+     "label": "E peça à IA",
+     "text": "o que mudou e o que fugiu do normal"
+    }
+   ],
+   "conclusion": "Informação espalhada atrasa decisão."
+  }
+ ]
+}
