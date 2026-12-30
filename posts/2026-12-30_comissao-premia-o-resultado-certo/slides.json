@@ -1,0 +1,59 @@
+{
+  "slides": [
+    {
+      "kicker": "Time comercial",
+      "title": [
+        "Sua comissão premia",
+        "!o resultado certo?"
+      ],
+      "body": "Ou só o [volume] do mês?",
+      "photo": "../../assets/fotos/banco/business-team-meeting_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Opinião contrária",
+      "title": [
+        "Comissão só por",
+        "[faturamento] é um erro."
+      ],
+      "body": "O vendedor faz exatamente o que você [paga] para ele fazer."
+    },
+    {
+      "bg": "light",
+      "kicker": "O que ela premia",
+      "title": [
+        "Sem perceber,",
+        "você paga por:"
+      ],
+      "items": [
+        "Desconto para [fechar rápido]",
+        "Cliente errado que [cancela] logo",
+        "Venda concentrada no [fim do mês]",
+        "Ninguém querendo [prospectar]"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "A virada",
+      "title": [
+        "Remunere o que",
+        "!quer ver repetido."
+      ],
+      "items": [
+        "Variável por [margem], não só volume",
+        "Peso para a [retenção] do cliente",
+        "Meta de [atividade] na prospecção"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Arquitetura Comercial",
+      "title": [
+        "Comissão é",
+        "!estratégia."
+      ],
+      "body": "Salve e mande para o seu sócio\nantes de fechar o plano de [2027]."
+    }
+  ]
+}
