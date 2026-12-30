@@ -161,6 +161,19 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   esses prazos de pagamento até haver ato novo; nenhuma página oficial lida hoje diz como fica a apuração de jan–fev. Nenhuma diz o que acontece
   se a empresa não ajustar. STF: nada oficial novo hoje (busca só traz imprensa de 21–22/12).
 
+- 30/12/2026, reconferidos (páginas lidas hoje pelo leitor, cópias de 29–30/12): comunicado RFB/CGIBS 23/12/2026 (atualizado 28/12) — CBS, IBS e IS
+  começam em 01/03/2027; até 28/02 seguem PIS/Cofins, IPI e IOF-Seguros; destaque de CBS (10,4%) e IBS (0,1%) nas notas desde 01/01/2027 "como teste
+  até 28/02/2027, sem incidência ou recolhimento"; Programa de Conformidade (Ato Conjunto nº 5/2026) prorrogado até 28/02/2027 "sem responsabilização
+  por eventuais erros", cumpridos os requisitos. PGFN (nota de 23/12/2026, atualizada 29/12): 01/03/2027 é "marco excepcional, único e improrrogável";
+  suspensão de 01/01 a 28/02/2027; decisão de Toffoli ad referendum do Plenário, com eficácia imediata; destaque de Dino interrompeu o plenário virtual
+  sem suspender a vigência. https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo
+  Cartilha CBS (PDF, atualização 16/12/2026): PIS e Cofins "vêm embutidos no preço"; nem CBS nem IBS entram no próprio cálculo; crédito = tributo já
+  pago nas compras que a empresa desconta; "cada empresa da cadeia paga só sobre o valor que acrescenta"; acaba o efeito cascata; IS não gera crédito.
+  https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_cbs.pdf/@@download/file
+  Fazenda 18/12/2026 (atualizada 29/12): boato "tudo 10,5% mais caro" — a CBS ocupa o lugar de tributos já embutidos nos preços; "cadastro" de cashback é golpe.
+  Divergência a lembrar: a Cartilha CBS ainda diz IS em 02/02/2027; o comunicado diz destaque do IS só a partir de 01/03/2027 (vale o comunicado).
+  Obs.: o leitor só abriu páginas que apareceram na busca do dia; URLs copiadas deste arquivo foram recusadas (permissão não respondida).
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
@@ -196,3 +209,5 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-29 | 12h | Como vai ser (apuração pré-preenchida) | pergunta e resposta, carrossel condensado C 6 slides (capa com foto de banco Unsplash RLGVfefASPo), sem foto dele | Apuração pré-preenchida: quem faz a conta, com base em quê, o que a empresa faz, onde fica; menos declaração | Secom 26/11/2026; Fazenda 30/04/2026; comunicado RFB/CGIBS 23/12/2026
 2026-12-29 | 18h | Adaptação e estratégia (rotina mensal) | checklist, carrossel serifado 6 slides (capa A + B com foto de banco Unsplash ob1oe1CGQ1s desfocada + fecho B sobre preto), sem foto dele | Rotina mensal do dono: notas que saíram, notas que entraram, conta pronta (a partir de março), preço e margem | Secom 26/11/2026; LC 214/2025 art. 47; comunicado RFB/CGIBS 23/12/2026
 2026-12-29 | LinkedIn | (TROCADO às 15:24Z a pedido do Adriano por um LinkedIn de IA na empresa; este NÃO foi usado e fica livre) | imagem única, cartões | Imposto pré-preenchido não é imposto conferido: faturamento, compras e contador | Secom 26/11/2026; LC 214/2025 art. 47; comunicado RFB/CGIBS 23/12/2026
+2026-12-30 | 12h | Como vai ser (antes x depois) | antes x depois, carrossel serifado 6 slides (capa A + B com foto de banco Unsplash qlLIFT8cceo desfocada + fecho B sobre preto), sem foto dele | Comprar e vender na reforma: preço (embutido x por fora), nota (teste jan–fev, vale a partir de 01/03/2027), compra (crédito), cadeia (fim do efeito cascata) | comunicado RFB/CGIBS 23/12/2026; Cartilha CBS RFB 16/12/2026; PGFN 23/12/2026 (atualizada 29/12)
+2026-12-30 | 18h | Adaptação e estratégia (erros do dono) | erro comum do dono, carrossel condensado C 6 slides, sem foto | 4 erros na virada: adiado não é cancelado, não somar o imposto novo ao preço, nota do fornecedor, testar já (Programa de Conformidade até 28/02) | comunicado RFB/CGIBS 23/12/2026; Fazenda 18/12/2026; Cartilha CBS RFB 16/12/2026; PGFN 23/12/2026

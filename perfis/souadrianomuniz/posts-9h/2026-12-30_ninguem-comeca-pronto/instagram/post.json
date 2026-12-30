@@ -1,0 +1,139 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-30",
+ "formato": "carrossel 6 slides (capa A + internos A com blur/dark)",
+ "linha": "Motivação/mentalidade (quarta, véspera da virada; ontem Família)",
+ "tema": "Ninguém começa pronto. A gente fica pronto fazendo.",
+ "fotos": [
+  "psc-ibc-001 (11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F) — Adriano sozinho em selfie no espelho do elevador, camiseta marrom e mochila (pasta 9h > Pessoal, sessão psc-ibc, nunca usada; sem fotos novas na pasta em 30/12); versão _wide com a foto à direita e margem desfocada à esquerda para o texto não cobrir o rosto"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F_wide.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "dark": 0.45,
+   "text_width": 0.42,
+   "grad": 0.95,
+   "grad_reach": 0.75,
+   "lines": [
+    "Ninguém",
+    "começa",
+    "pronto.",
+    "---",
+    "A gente",
+    "fica pronto",
+    "[fazendo.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F_wide.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "“Quando eu",
+    "estiver pronto”",
+    "é o jeito mais",
+    "educado de",
+    "[adiar.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F_wide.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "Toda primeira",
+    "vez foi feita",
+    "por alguém",
+    "*sem experiência.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F_wide.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "O medo",
+    "não some",
+    "antes do passo.",
+    "---",
+    "Ele diminui",
+    "[depois.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F_wide.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "O preparo",
+    "vem do caminho,",
+    "não da",
+    "*espera.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/11nPX9KBA0ovt4nkcag2gSgcqEMM29v0F_wide.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.5,
+   "dark": 0.45,
+   "text_width": 0.42,
+   "grad": 0.95,
+   "grad_reach": 0.75,
+   "lines": [
+    "Pronto",
+    "não é",
+    "condição",
+    "para",
+    "começar.",
+    "---",
+    "É o que",
+    "o começo",
+    "[constrói.]"
+   ]
+  }
+ ]
+}

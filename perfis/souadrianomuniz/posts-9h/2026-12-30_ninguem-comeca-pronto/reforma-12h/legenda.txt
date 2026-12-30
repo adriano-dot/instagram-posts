@@ -1,0 +1,14 @@
+A mesma venda vai ter outra conta. O que muda, do antes para o depois:
+
+1. Preço: hoje PIS e Cofins vêm embutidos. Com a reforma, CBS e IBS aparecem separados, por fora.
+2. Nota: em janeiro e fevereiro ela já mostra CBS e IBS, só como teste. A cobrança começa em 1º de março de 2027.
+3. Compra: a empresa desconta o imposto que já veio nas compras. É o crédito.
+4. Cadeia: cada empresa paga só sobre o que acrescenta. Acaba o imposto sobre imposto.
+
+Vale simular o seu preço com o contador.
+
+Às 18h: 4 erros do dono na virada.
+
+Na sua empresa, o preço de 2027 já foi simulado: sim ou não?
+
+#reformatributaria #gestao #precificacao

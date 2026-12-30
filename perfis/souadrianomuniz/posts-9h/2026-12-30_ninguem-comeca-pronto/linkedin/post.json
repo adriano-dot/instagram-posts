@@ -1,0 +1,156 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-30",
+ "eixo": "Liderança / gestão de pessoas (metas)",
+ "formato": "carrossel em documento (PDF 6 páginas) no layout de cartões",
+ "tema": "Meta que o time não entende, o time não persegue.",
+ "pdf": "Meta que o time nao entende - Adriano Muniz.pdf",
+ "fotos": [
+  "Unsplash CdTQI-Nh7J4 'Team collaborating around a whiteboard in an office' — Vitaly Gariev (capa)",
+  "Unsplash W7aXY5F2pBo 'Man and woman talking inside office' — Amy Hirschi (p. 2)",
+  "Unsplash UUcgVSq2m3g 'Two colleagues collaborating on a project at a desk' — Vitaly Gariev (p. 3)",
+  "Unsplash aoweP90-XwM 'Two women talking at a desk in an office' — Vitaly Gariev (p. 4)",
+  "Unsplash yd_RKGH_RH4 'Diverse team collaborating around a laptop in office' — Vitaly Gariev (fecho)",
+  "todas: Unsplash License (não Unsplash+), páginas lidas em 30/12; página 5 (flow) sem foto"
+ ],
+ "fontes": [],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "kicker": "Liderança · Metas",
+   "title": [
+    "Meta que o time",
+    "não entende,"
+   ],
+   "subtitle": "o time não persegue.",
+   "photo": "../../../assets/fotos/unsplash-CdTQI-Nh7J4.jpg",
+   "focus": 0.4,
+   "cards": [
+    {
+     "label": "Em vez de",
+     "text": "mostrar o número de 2027 num slide e seguir a reunião"
+    },
+    {
+     "label": "Traduza",
+     "text": "no que cada pessoa faz por semana para chegar lá"
+    },
+    {
+     "label": "E peça",
+     "text": "que cada um explique a meta com as próprias palavras"
+    }
+   ],
+   "conclusion": "Meta clara é a que o time sabe repetir."
+  },
+  {
+   "kicker": "Liderança · Metas",
+   "title": [
+    "Número sozinho",
+    "não orienta ninguém."
+   ],
+   "photo": "../../../assets/fotos/unsplash-W7aXY5F2pBo.jpg",
+   "focus": 0.4,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "\"Vamos crescer em 2027\" e acabou a explicação"
+    },
+    {
+     "label": "Faça assim",
+     "text": "mostre de onde vem: quantos clientes, que ticket, que canal"
+    },
+    {
+     "label": "Por quê",
+     "text": "quem entende a conta enxerga onde pode ajudar"
+    }
+   ]
+  },
+  {
+   "kicker": "Liderança · Metas",
+   "title": [
+    "Meta anual",
+    "some em março."
+   ],
+   "photo": "../../../assets/fotos/unsplash-UUcgVSq2m3g.jpg",
+   "focus": 0.35,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "falar da meta em janeiro e voltar a ela só em dezembro"
+    },
+    {
+     "label": "Faça assim",
+     "text": "quebre em marcos mensais e olhe no ritual da semana"
+    },
+    {
+     "label": "Por quê",
+     "text": "o que não é acompanhado vira enfeite na parede"
+    }
+   ]
+  },
+  {
+   "kicker": "Liderança · Metas",
+   "title": [
+    "Meta de todos",
+    "é meta de ninguém."
+   ],
+   "photo": "../../../assets/fotos/unsplash-aoweP90-XwM.jpg",
+   "focus": 0.35,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "uma meta só da empresa, sem dono em cada parte"
+    },
+    {
+     "label": "Faça assim",
+     "text": "cada área com 1 ou 2 números que ela consegue mexer"
+    },
+    {
+     "label": "Por quê",
+     "text": "ninguém se compromete com o que não controla"
+    }
+   ]
+  },
+  {
+   "kicker": "Liderança · Metas",
+   "title": [
+    "A reunião da meta",
+    "em 30 minutos."
+   ],
+   "flow": true,
+   "num": true,
+   "cards": [
+    {
+     "label": "O porquê",
+     "text": "Conte por que essa meta e não outra."
+    },
+    {
+     "label": "A conta",
+     "text": "Mostre de onde o número sai."
+    },
+    {
+     "label": "Os combinados",
+     "text": "Defina o que cada área faz na semana."
+    },
+    {
+     "label": "A primeira revisão",
+     "text": "Marque a data antes de sair da sala."
+    }
+   ],
+   "conclusion": "Meta apresentada não é meta combinada."
+  },
+  {
+   "kicker": "Liderança · Metas",
+   "title": [
+    "A meta não é do líder.",
+    "É do time que vai buscar."
+   ],
+   "photo": "../../../assets/fotos/unsplash-yd_RKGH_RH4.jpg",
+   "focus": 0.35,
+   "text": "Antes de cobrar o número em 2027, confira se o time entende o caminho até ele.",
+   "cta": "Salve para a reunião de planejamento"
+  }
+ ]
+}

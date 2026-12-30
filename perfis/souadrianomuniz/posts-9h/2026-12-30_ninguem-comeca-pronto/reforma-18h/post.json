@@ -1,0 +1,68 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2026-12-30",
+ "eixo": "Adaptação e estratégia (erros do dono na virada)",
+ "formato": "erro comum do dono, carrossel condensado C 6 slides, sem foto",
+ "tema": "4 erros do dono na virada: achar que adiado é cancelado, somar o imposto novo ao preço, ignorar a nota do fornecedor, esperar março para testar com o contador",
+ "fotos": [],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado RFB/CGIBS 23/12/2026, atualizado 28/12: CBS, IBS e IS começam em 01/03/2027; até 28/02 PIS/Cofins, IPI e IOF-Seguros seguem; destaque de CBS e IBS nas notas como teste até 28/02, sem incidência ou recolhimento) — lida em 30/12",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo (PGFN 23/12/2026, atualizada 29/12: 01/03/2027 marco 'excepcional, único e improrrogável'; suspensão de 01/01 a 28/02/2027; decisão com eficácia imediata ad referendum do Plenário) — lida em 30/12",
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria (Fazenda 18/12/2026, atualizada 29/12: boato 'tudo vai ficar 10,5% mais caro' — a CBS ocupa o lugar de tributos que já estão embutidos nos preços) — lida em 30/12",
+  "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_cbs.pdf/@@download/file (Cartilha CBS, atualização 16/12/2026: PIS e Cofins vêm embutidos no preço; nem CBS nem IBS entram no próprio cálculo; crédito = tributo já pago nas compras que a empresa desconta; cada empresa paga só sobre o valor que acrescenta; acaba o efeito cascata) — lida em 30/12 (crédito; CBS ocupa o lugar do PIS e da Cofins)",
+  "comunicado RFB/CGIBS 23/12/2026, item 4: Programa de Conformidade (Ato Conjunto RFB/CGIBS nº 5/2026) prorrogado até 28/02/2027, sem responsabilização por eventuais erros, cumpridos os requisitos — lido em 30/12"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "REFORMA TRIBUTÁRIA",
+   "counter": "01/06",
+   "title": [
+    "4 ERROS DO DONO",
+    "NA VIRADA",
+    "!DO ANO"
+   ],
+   "subtitle": "Janeiro e fevereiro são teste. A cobrança de CBS e IBS começa em 1º de março de 2027.",
+   "arrow": true
+  },
+  {
+   "t": "C_point",
+   "label": "ERRO 1",
+   "counter": "02/06",
+   "title": "ACHAR QUE ADIADO É CANCELADO.",
+   "text": "A data mudou, a reforma não. A partir de janeiro, as notas trazem CBS e IBS destacados, em teste, sem cobrança até 28 de fevereiro."
+  },
+  {
+   "t": "C_point",
+   "label": "ERRO 2",
+   "counter": "03/06",
+   "title": "SOMAR O IMPOSTO NOVO AO PREÇO DE HOJE.",
+   "text": "A CBS ocupa o lugar do PIS e da Cofins, que já estão embutidos no preço. Reajuste no susto vira preço errado."
+  },
+  {
+   "t": "C_point",
+   "label": "ERRO 3",
+   "counter": "04/06",
+   "title": "IGNORAR A NOTA DO FORNECEDOR.",
+   "text": "O crédito é o imposto já pago nas compras, que a empresa desconta do que deve. Ele depende de nota certa."
+  },
+  {
+   "t": "C_point",
+   "label": "ERRO 4",
+   "counter": "05/06",
+   "title": "DEIXAR PARA TESTAR EM MARÇO.",
+   "text": "Até 28 de fevereiro, quem cumpre o Programa de Conformidade não é responsabilizado por erros. É a hora de errar no teste, não na cobrança."
+  },
+  {
+   "t": "C_close",
+   "counter": "06/06",
+   "align": "left",
+   "title": "O TESTE É AGORA. A CONTA É EM MARÇO.",
+   "text": "Use janeiro e fevereiro para conferir nota, preço e fornecedor com o seu contador. Fontes: Receita Federal e Comitê Gestor do IBS, 23/12/2026; Fazenda, 18/12/2026; Cartilha CBS da Receita, 16/12/2026."
+  }
+ ]
+}

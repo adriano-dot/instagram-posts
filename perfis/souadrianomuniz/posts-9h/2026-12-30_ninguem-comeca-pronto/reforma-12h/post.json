@@ -1,0 +1,93 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2026-12-30",
+ "eixo": "Como vai ser (antes x depois)",
+ "formato": "antes x depois, carrossel serifado 6 slides (capa A + B com foto de banco desfocada + fecho B sobre preto), sem foto do Adriano",
+ "tema": "Antes x depois: o que muda no preço, na nota, na compra e na cadeia quando CBS e IBS passam a valer (01/03/2027)",
+ "fotos": [
+  "Unsplash qlLIFT8cceo 'Two businessmen collaborating over a tablet and laptop' — Vitaly Gariev — https://unsplash.com/photos/two-businessmen-collaborating-over-a-tablet-and-laptop-qlLIFT8cceo (Unsplash License, não Unsplash+)"
+ ],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado RFB/CGIBS 23/12/2026, atualizado 28/12: CBS, IBS e IS começam em 01/03/2027; até 28/02 PIS/Cofins, IPI e IOF-Seguros seguem; destaque de CBS e IBS nas notas como teste até 28/02, sem incidência ou recolhimento) — lida em 30/12",
+  "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_cbs.pdf/@@download/file (Cartilha CBS, atualização 16/12/2026: PIS e Cofins vêm embutidos no preço; nem CBS nem IBS entram no próprio cálculo; crédito = tributo já pago nas compras que a empresa desconta; cada empresa paga só sobre o valor que acrescenta; acaba o efeito cascata) — lida em 30/12",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo (PGFN 23/12/2026, atualizada 29/12: 01/03/2027 marco 'excepcional, único e improrrogável'; suspensão de 01/01 a 28/02/2027; decisão com eficácia imediata ad referendum do Plenário) — lida em 30/12"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/unsplash-qlLIFT8cceo.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.75,
+   "focus": 0.5,
+   "dark": 0.55,
+   "text_width": 0.5,
+   "grad": 0.95,
+   "grad_reach": 0.95,
+   "lines": [
+    "Comprar",
+    "e vender",
+    "na reforma:",
+    "---",
+    "o antes",
+    "e o [depois.]"
+   ]
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-qlLIFT8cceo.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "1. O PREÇO",
+    "!ANTES E DEPOIS"
+   ],
+   "secondary": "Antes: PIS e Cofins vêm embutidos no preço. Depois: CBS e IBS aparecem separados, por fora, e não entram no próprio cálculo."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-qlLIFT8cceo.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "2. A NOTA",
+    "!ANTES E DEPOIS"
+   ],
+   "secondary": "Janeiro e fevereiro: a nota já mostra CBS e IBS, só como teste, sem cobrança. A partir de 1º de março de 2027, o destaque passa a valer."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-qlLIFT8cceo.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "3. A COMPRA",
+    "!ANTES E DEPOIS"
+   ],
+   "secondary": "Depois: a empresa desconta do que deve o imposto que já veio nas compras. É o crédito. Nota certa do fornecedor passa a pesar no custo."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-qlLIFT8cceo.jpg",
+   "blur": 18,
+   "dark": 0.74,
+   "lines": [
+    "4. A CADEIA",
+    "!ANTES E DEPOIS"
+   ],
+   "secondary": "Depois: cada empresa paga só sobre o valor que acrescenta. Acaba o imposto sobre imposto, o chamado efeito cascata."
+  },
+  {
+   "t": "B",
+   "lines": [
+    "MESMA VENDA,",
+    "!OUTRA CONTA"
+   ],
+   "secondary": "Até 28 de fevereiro vale o regime de hoje: use o teste para ver como fica o seu preço. Vale sentar com seu contador. Fontes: Receita Federal e Comitê Gestor do IBS, 23/12/2026; Cartilha CBS da Receita, 16/12/2026."
+  }
+ ]
+}
