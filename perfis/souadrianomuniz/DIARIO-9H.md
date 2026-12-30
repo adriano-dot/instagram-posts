@@ -9,6 +9,20 @@ fontes e pauta em REFORMA-TRIBUTARIA.md (LEIA INTEIRO). Tom: informativo, didát
 Pastas: posts-9h/AAAA-MM-DD_slug/instagram/ (9h), reforma-12h/, reforma-18h/, linkedin/.
 Drive: subpasta do dia com "Instagram 9h", "Instagram 12h - Reforma", "Instagram 18h - Reforma" e "LinkedIn".
 
+## PEDIDO DO ADRIANO EM 30/12/2026 PARA 31/12/2026 (vale só para a execução de 31/12; manda mais que o resto deste arquivo nesse dia)
+Palavras dele: "Postagens de amanhã deixa mais reflexivo, mais retrospectivo, pessoal, motivacional. LinkedIn mantém como está."
+- Em 31/12 os TRÊS posts de Instagram (9h, 12h e 18h) saem no tom da virada do ano: reflexivo, retrospectivo, pessoal e motivacional.
+  A série da reforma PAUSA só em 31/12 (12h e 18h não falam da reforma) e volta normal em 01/01/2027.
+- Os três com ângulos e formatos diferentes entre si (ex.: 9h retrospectiva pessoal do ano; 12h o que fica de 2026 / gratidão às pessoas;
+  18h motivacional para 2027), sem repetir temas dos últimos 30 dias (25/12 agradecer o que 2026 deu, 23/12 assumir o que aprendi,
+  26/12 promessa x hábito, 30/12 ninguém começa pronto, 29/12 filho/presença). Sem inventar fatos, números ou conquistas da vida dele:
+  em forma de reflexão e aprendizado.
+- Fotos reais dele da pasta das 9h nos três (subpastas e sessões diferentes entre si; Família pode entrar em um deles, em tom documental),
+  seguindo a rotação. Nos 12h/18h desse dia não vale a regra de foto de banco da série.
+- Pastas: posts-9h/2026-12-31_slug/instagram/, instagram-12h/, instagram-18h/, linkedin/; no Drive "Instagram 9h", "Instagram 12h",
+  "Instagram 18h" e "LinkedIn". No Registro do REFORMA-TRIBUTARIA.md anote "31/12: série pausada a pedido do Adriano".
+- LinkedIn: mantém como está (eixo de empresa, layout de cartões, regras dos AJUSTES DE 29/12).
+
 ## AJUSTES DO ADRIANO EM 29/12/2026 (valem a partir de 30/12 e mandam mais que o resto deste arquivo)
 1. LINKEDIN VARIADO (não é mais só a reforma): alternar entre vários temas de empresa, um por dia, sem repetir o mesmo eixo
    em dois dias seguidos. Eixos (palavras dele: "tudo de uma empresa"):

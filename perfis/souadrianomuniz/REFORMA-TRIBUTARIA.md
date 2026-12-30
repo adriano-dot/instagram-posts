@@ -185,7 +185,7 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 | 28/12 | Nota fiscal com CBS e IBS: o que aparece | Contratos longos: o que revisar com o jurídico |
 | 29/12 | Apuração pré-preenchida: o que é | Rotina mensal do dono para acompanhar o novo imposto |
 | 30/12 | Antes x depois: comprar e vender em 2026 x 2027 | Checklist da virada |
-| 31/12 | A reforma começa amanhã: o que já está definido | O que eu fiz na minha empresa para virar o ano preparado (sem inventar fatos: em formato de lista do que um dono deve ter feito) |
+| 31/12 | PAUSA a pedido do Adriano (30/12): 12h e 18h no tom de virada (ver DIARIO-9H.md); estes temas ficam para janeiro → A reforma começa amanhã: o que já está definido | O que eu fiz na minha empresa para virar o ano preparado (sem inventar fatos: em formato de lista do que um dono deve ter feito) |
 
 ## Registro da série (data | horário | eixo | formato | tema | fontes)
 2026-12-23 | 12h | O que vai mudar | carrossel explicativo 7 slides (C; refeito às 21:13Z a pedido do Adriano: capa com foto de banco Unsplash xkArbdUcUeE e slide 06 com gráfico ICMS/ISS 2028–2033, sem foto dele) | O que entra e o que sai em 2027 (CBS, IBS 0,1%, PIS/Cofins extintos, IPI zero exceto ZFM, IS em 02/02/2027, ICMS/ISS até 2032) | Secom 26/11/2026; Senado 09/12/2026; Cartilha CBS RFB 16/12/2026; Fazenda 18/12/2026
