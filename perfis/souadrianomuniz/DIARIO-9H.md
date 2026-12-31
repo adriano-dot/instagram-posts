@@ -9,6 +9,32 @@ fontes e pauta em REFORMA-TRIBUTARIA.md (LEIA INTEIRO). Tom: informativo, didát
 Pastas: posts-9h/AAAA-MM-DD_slug/instagram/ (9h), reforma-12h/, reforma-18h/, linkedin/.
 Drive: subpasta do dia com "Instagram 9h", "Instagram 12h - Reforma", "Instagram 18h - Reforma" e "LinkedIn".
 
+## FORMATOS: ESTÁTICO ÚNICO, CARROSSEL E GIF (pedido do Adriano em 31/12/2026; vale a partir de 01/01/2027 e manda mais que as regras de formato abaixo)
+Palavras dele: "vamos alternar entre: estático único, carrosséis, GIF".
+- Instagram passa a rodar TRÊS formatos: imagem única (tipo A/B), carrossel (5 a 7 slides) e GIF (painel animado).
+- Enquanto houver 3 posts por dia (série da reforma, até 31/01/2027): cada dia tem UM de cada formato (9h, 12h e 18h),
+  girando o horário do GIF (ex.: dia 1 GIF às 9h, dia 2 às 12h, dia 3 às 18h). A partir de 01/02 (só o post das 9h):
+  alternar dia a dia estático → carrossel → GIF, sem repetir o formato do dia anterior.
+  Isto substitui "alternar imagem única e carrossel (no mínimo 2 carrosséis por semana)".
+- COMO FAZER O GIF (modelo: gif/painel-funil/index.html, entregue em 31/12): página HTML 800x1000 que expõe
+  window.render(quadro) e redesenha tudo a partir do número do quadro (0 a 119). Rode na raiz do repo
+  `node perfis/souadrianomuniz/gif/render_gif.js <pasta-do-gif>`: grava 120 quadros (10 fps, 12 s, loop) e gera
+  painel.gif (800x1000) e painel.mp4 (1080x1350). Pasta: posts-9h/AAAA-MM-DD_slug/<horário>-gif/ (index.html + legenda.txt;
+  GIF, MP4 e quadros não vão para o Git). OLHE 6 quadros numa folha de contato antes de entregar (números, relógio, nada cortado).
+- Roteiro do GIF: título fixo no topo (Playfair, palavra-chave em vinho) + chamada fixa embaixo; no meio um painel que
+  "acontece" (semana passando, números subindo em cascata, gráfico se desenhando, um destaque em vinho surgindo) e
+  os últimos ~3 s parados no resultado final para leitura. Visual: fundo claro #F2F0EC, preto, branco e vinho #A6192E,
+  Playfair + Open Sans/Oswald (pasta fonts/).
+- Regras do GIF: dados marcados "números de exemplo" (nunca como resultado real dele ou de cliente); sem fotos de pessoas
+  reais no painel (iniciais ou "Vendedor A"); na série da reforma, só datas/regras conferidas em fonte oficial no dia,
+  com a fonte escrita no painel. A chamada "Comente PALAVRA" só se houver algo real para mandar; senão use
+  "Salve para…"/"Mande para…".
+- Entrega: no Instagram vai o MP4 (o Instagram não roda GIF); suba no Drive painel.mp4, painel.gif e legenda.txt
+  (MP4: contentMimeType video/mp4; GIF: image/gif). No aviso, diga "GIF (postar o MP4 no Instagram)".
+- O post das 9h em formato GIF continua na linha do dia (família, motivação, gestão): ex.: semana do gestor, rotina,
+  hábitos, metas, funil. A foto real dele não é obrigatória no dia de GIF.
+- LinkedIn não mudou (layout de cartões); se um dia o GIF for de tema de empresa, ele pode ir também no LinkedIn (lá o GIF roda).
+
 ## PEDIDO DO ADRIANO EM 30/12/2026 PARA 31/12/2026 (vale só para a execução de 31/12; manda mais que o resto deste arquivo nesse dia)
 Palavras dele: "Postagens de amanhã deixa mais reflexivo, mais retrospectivo, pessoal, motivacional. LinkedIn mantém como está."
 - Em 31/12 os TRÊS posts de Instagram (9h, 12h e 18h) saem no tom da virada do ano: reflexivo, retrospectivo, pessoal e motivacional.
