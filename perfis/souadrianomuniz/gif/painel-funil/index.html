@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:UI;src:url(../../fonts/OpenSans-Variable.ttf);font-weight:300 800}
+@font-face{font-family:PF;src:url(../../fonts/PlayfairDisplay.ttf);font-weight:400 900}
+@font-face{font-family:PF;font-style:italic;src:url(../../fonts/PlayfairDisplay-Italic.ttf);font-weight:400 900}
+@font-face{font-family:OS;src:url(../../fonts/Oswald.ttf);font-weight:200 700}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--wine:#A6192E;--ink:#111;--grey:#8a8a8a;--line:#e6e3df;--ok:#1f7a4d}
+body{width:800px;height:1000px;background:#F2F0EC;font-family:UI;color:var(--ink);overflow:hidden;position:relative}
+.top{padding:30px 34px 0}
+h1{font-family:PF;font-weight:700;font-size:46px;line-height:1.02;letter-spacing:-.5px}
+h1 i{font-weight:600;color:var(--wine)}
+.sub{font-family:PF;font-style:italic;font-size:30px;color:#7d7d7d;margin-top:4px}
+.badge{position:absolute;right:34px;top:96px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;color:#666}
+.badge b{color:var(--ink)}
+.panel{position:absolute;left:24px;right:24px;top:158px;height:732px;background:#fff;border-radius:22px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.06);padding:20px 22px}
+.ph{display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:50%;background:var(--ink);display:flex;align-items:flex-end;justify-content:center;gap:3px;padding-bottom:12px}
+.logo i{width:4px;background:#fff;border-radius:2px}
+.ph .t{font-weight:700;font-size:18px}.ph .s{font-size:12.5px;color:var(--grey)}
+.live{margin-left:auto;font-family:OS;font-weight:500;letter-spacing:1.5px;font-size:14px;color:var(--wine);display:flex;align-items:center;gap:7px}
+.live:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--wine);opacity:var(--blink,1)}
+.clock{font-family:OS;font-size:20px;margin-left:22px;min-width:118px;text-align:right}
+.bar{margin:14px 0 4px;height:5px;background:#eee;border-radius:3px;position:relative}
+.bar .f{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:3px}
+.bar .k{position:absolute;top:50%;width:15px;height:15px;border:3px solid var(--ink);background:#fff;border-radius:50%;transform:translate(-50%,-50%)}
+.days{display:flex;justify-content:space-between;font-size:12px;color:var(--grey);padding:0 2px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:11px 13px 9px;position:relative;height:84px}
+.kpi .l{font-size:11px;letter-spacing:1.4px;color:#777;font-weight:600}
+.kpi .v{font-family:OS;font-weight:500;font-size:34px;line-height:1.1;margin-top:4px}
+.kpi svg{position:absolute;right:10px;bottom:12px}
+.kpi.hot{border-color:var(--wine);background:#fbf3f4}
+.sec{margin-top:14px;font-size:12.5px;color:#666}
+.sec b{color:var(--ink)}
+.mid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:10px}
+.box{background:#F7F6F3;border-radius:16px;padding:14px}
+.stage{display:flex;align-items:center;gap:10px;height:46px}
+.stage .n{width:92px;font-size:13px;font-weight:600}
+.stage .track{flex:1;height:26px;background:#ebe8e3;border-radius:7px;position:relative;overflow:hidden}
+.stage .fill{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:7px}
+.stage .num{position:absolute;right:8px;top:3px;font-family:OS;font-size:15px;color:#fff;mix-blend-mode:difference}
+.conv{display:flex;align-items:center;gap:8px;height:24px;padding-left:102px;font-size:12px;color:#777}
+.conv .p{font-family:OS;font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.conv.bad .p{background:var(--wine);color:#fff;border-color:var(--wine)}
+.conv .tag{font-family:OS;letter-spacing:1px;font-size:12px;color:var(--wine);font-weight:600}
+.vend{display:flex;align-items:center;gap:10px;height:57px;border-bottom:1px solid #ebe8e3}
+.vend:last-child{border:0}
+.av{width:32px;height:32px;border-radius:50%;background:#ddd;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;color:#fff}
+.vend .nm{font-size:13px;font-weight:600;line-height:1.1}.vend .nm small{display:block;font-weight:400;color:var(--grey);font-size:11px}
+.vend .ct{margin-left:auto;font-family:OS;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1px 9px;min-width:44px;text-align:center}
+.vend.late .ct{border-color:var(--wine);color:var(--wine)}
+.bottom{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:14px}
+.chart{border:1px solid var(--line);border-radius:16px;padding:12px 14px;height:168px;position:relative}
+.chart .l{font-size:11px;letter-spacing:1.4px;color:#777;font-weight:600}
+.verdict{border-radius:16px;background:#fbf3f4;border:1px solid #efd3d8;padding:14px 16px;text-align:center;height:168px;display:flex;flex-direction:column;justify-content:center}
+.verdict .l{font-size:11px;letter-spacing:1.6px;color:var(--wine);font-weight:700}
+.verdict .big{font-family:PF;font-weight:700;font-size:27px;line-height:1.1;margin:6px 0 4px}
+.verdict .big i{color:var(--wine)}
+.verdict .s{font-size:12.5px;color:#555}
+.cta{position:absolute;left:24px;right:24px;bottom:22px;height:70px;background:#0A0A0A;border-radius:18px;color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;font-weight:700;font-size:27px}
+.cta span{background:#fff;color:#0A0A0A;border-radius:10px;padding:3px 14px;font-family:OS;font-weight:600;letter-spacing:1px}
+.fade{transition:none}
+</style></head><body>
+<div class="top">
+ <h1>Onde o seu funil <i>trava?</i></h1>
+ <div class="sub">e onde só parece que anda.</div>
+</div>
+<div class="badge"><b>números de exemplo</b> · time comercial</div>
+<div class="panel">
+ <div class="ph">
+  <div class="logo"><i style="height:9px"></i><i style="height:15px"></i><i style="height:12px"></i></div>
+  <div><div class="t">Painel do funil da semana</div><div class="s">etapa por etapa · do lead ao fechamento</div></div>
+  <div class="live" id="live">AO VIVO</div><div class="clock" id="clock">Seg 08:00</div>
+ </div>
+ <div class="bar"><div class="f" id="bf"></div><div class="k" id="bk"></div></div>
+ <div class="days"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span></div>
+ <div class="kpis">
+  <div class="kpi" id="k0"><div class="l">LEADS</div><div class="v" id="v0">0</div><svg width="64" height="26" id="s0"></svg></div>
+  <div class="kpi" id="k1"><div class="l">REUNIÕES</div><div class="v" id="v1">0</div><svg width="64" height="26" id="s1"></svg></div>
+  <div class="kpi" id="k2"><div class="l">PROPOSTAS</div><div class="v" id="v2">0</div><svg width="64" height="26" id="s2"></svg></div>
+  <div class="kpi" id="k3"><div class="l">FECHADOS</div><div class="v" id="v3" style="color:var(--wine)">0</div><svg width="64" height="26" id="s3"></svg></div>
+ </div>
+ <div class="sec"><b>4 vendedores · 1 semana</b> · quanto passa de uma etapa para a outra</div>
+ <div class="mid">
+  <div class="box" id="funnel"></div>
+  <div class="box" id="vends"></div>
+ </div>
+ <div class="bottom">
+  <div class="chart"><div class="l">PROPOSTAS SEM RETORNO EM 48H</div><svg width="300" height="110" id="ch" style="position:absolute;left:14px;bottom:10px"></svg><div id="chv" style="position:absolute;right:16px;top:30px;font-family:OS;font-size:34px;color:var(--wine)">0</div></div>
+  <div class="verdict" id="ver" style="opacity:0">
+   <div class="l">ONDE AGIR PRIMEIRO</div>
+   <div class="big">Proposta <span style="font-family:UI;font-weight:400">→</span> <i>fechamento</i></div>
+   <div class="s">follow-up com dono e data<br>em até 48h</div>
+  </div>
+ </div>
+</div>
+<div class="cta">Comente <span>FUNIL</span> e veja funcionando</div>
+<script>
+const FIN=[320,96,58,14], ST=["Leads","Reuniões","Propostas","Fechados"];
+const V=[["A","Vendedor A","#3b3b3b",0.28],["B","Vendedor B","#A6192E",0.26],["C","Vendedor C","#6b6b6b",0.24],["D","Vendedor D","#9a9a9a",0.22]];
+const fn=document.getElementById('funnel'), vd=document.getElementById('vends');
+ST.forEach((s,i)=>{fn.insertAdjacentHTML('beforeend',`<div class="stage"><div class="n">${s}</div><div class="track"><div class="fill" id="f${i}"></div><div class="num" id="n${i}">0</div></div></div>`);
+ if(i<3) fn.insertAdjacentHTML('beforeend',`<div class="conv" id="c${i}"><span class="p" id="p${i}">–</span><span id="cl${i}">passam</span><span class="tag" id="tg${i}"></span></div>`)});
+V.forEach((v,i)=>vd.insertAdjacentHTML('beforeend',`<div class="vend" id="w${i}"><div class="av" style="background:${v[2]}">${v[0]}</div><div class="nm">${v[1]}<small>propostas abertas</small></div><div class="ct" id="wc${i}">0</div></div>`));
+const ease=x=>1-Math.pow(1-x,3), clamp=x=>Math.max(0,Math.min(1,x));
+function spark(id,t,col){const n=24,pts=[];for(let i=0;i<=n*t;i++){const x=i/n;pts.push([2+x*60,24-22*Math.pow(x,1.6)])}
+ document.getElementById(id).innerHTML=pts.length>1?`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linecap="round"/><circle cx="${pts.at(-1)[0]}" cy="${pts.at(-1)[1]}" r="3" fill="${col}"/>`:''}
+const days=["Seg","Ter","Qua","Qui","Sex"];
+window.render=function(f){ // f = quadro 0..119
+ const t=ease(clamp(f/78));            // semana passa em ~7,8 s, depois segura
+ const h=t*50, d=Math.min(4,Math.floor(h/10)), rem=h-d*10, hh=8+Math.floor(rem), mm=Math.floor((rem%1)*12)*5;
+ document.getElementById('clock').textContent=f>=78?"Sex 18:00":`${days[d]} ${String(Math.min(hh,18)).padStart(2,'0')}:${String(mm).padStart(2,'0')}`;
+ document.getElementById('live').style.setProperty('--blink',(f%10)<6?1:.25);
+ document.getElementById('bf').style.width=(t*100)+'%';document.getElementById('bk').style.left=(t*100)+'%';
+ // etapas entram em cascata (lead chega antes do fechamento)
+ const lag=[0,.08,.16,.26];
+ const vals=FIN.map((v,i)=>Math.round(v*ease(clamp((f/78-lag[i])/(1-lag[i])))));
+ vals.forEach((v,i)=>{document.getElementById('v'+i).textContent=v.toLocaleString('pt-BR');
+  spark('s'+i,clamp((f/78-lag[i])/(1-lag[i])),i==3?'#A6192E':'#111');
+  document.getElementById('f'+i).style.width=(14+86*v/FIN[0])+'%';document.getElementById('n'+i).textContent=v});
+ const showC=f>30;
+ for(let i=0;i<3;i++){const p=vals[i]?Math.round(100*vals[i+1]/vals[i]):0;
+  document.getElementById('p'+i).textContent=showC?p+'%':'–';
+  const bad=i==2&&f>=62; document.getElementById('c'+i).className='conv'+(bad?' bad':'');
+  document.getElementById('tg'+i).textContent=bad?'← GARGALO':''; document.getElementById('cl'+i).textContent=i==0?'viram reunião':i==1?'viram proposta':'fecham'}
+ document.getElementById('k3').className='kpi'+(f>=62?' hot':'');
+ const ab=vals[2]-vals[3]; V.forEach((v,i)=>{const c=Math.round(ab*v[3]); document.getElementById('wc'+i).textContent=c;
+  document.getElementById('w'+i).className='vend'+((f>=62&&i==1)?' late':'')});
+ // gráfico: propostas sem retorno crescendo
+ const n=40,k=Math.floor(n*clamp((f-10)/68)),pts=[];for(let i=0;i<=k;i++){const x=i/n;pts.push([4+x*290,104-90*Math.pow(x,1.5)])}
+ document.getElementById('ch').innerHTML=pts.length>1?`<path d="M4,104 L${pts.map(p=>p.join(',')).join(' L')} L${pts.at(-1)[0]},104 Z" fill="#A6192E" opacity=".08"/><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#A6192E" stroke-width="3" stroke-linecap="round"/><circle cx="${pts.at(-1)[0]}" cy="${pts.at(-1)[1]}" r="6" fill="#fff" stroke="#A6192E" stroke-width="3"/>`:'';
+ document.getElementById('chv').textContent=Math.round(31*clamp((f-10)/68));
+ document.getElementById('ver').style.opacity=clamp((f-80)/8);
+};
+render(119);
+</script></body></html>
