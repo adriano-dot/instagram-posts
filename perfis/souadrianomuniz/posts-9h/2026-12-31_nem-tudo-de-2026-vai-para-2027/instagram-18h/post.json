@@ -1,0 +1,118 @@
+{
+ "automacao": "post das 18h (série da reforma PAUSADA em 31/12 a pedido do Adriano)",
+ "data": "2026-12-31",
+ "formato": "carrossel 5 slides (capa A + internos A com blur/dark)",
+ "linha": "Motivação para 2027",
+ "tema": "O ano não muda sozinho. Muda quando eu mudo.",
+ "fotos": [
+  "ASSEMBLEIA_V4-1067 (1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E) — Adriano sorrindo de jaqueta vermelha V4 no gramado do estádio da Assembleia V4 (pasta 9h > Eventos e palestras, sessão ASSEMBLEIA_V4, nunca usada); versão _crop com o Adriano à direita (as outras pessoas da foto não são citadas)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E_crop.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.4,
+   "handle": true,
+   "dark": 0.45,
+   "text_width": 0.44,
+   "grad": 1.0,
+   "grad_reach": 0.85,
+   "lines": [
+    "O ano",
+    "não muda",
+    "sozinho.",
+    "---",
+    "Muda",
+    "quando",
+    "[eu mudo.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E_crop.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.4,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "Coragem",
+    "não é não",
+    "ter medo.",
+    "---",
+    "É ir",
+    "[com ele.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E_crop.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.4,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "Não preciso",
+    "ver a escada",
+    "inteira.",
+    "Só o próximo",
+    "*degrau.*~"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E_crop.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.4,
+   "blur": 18,
+   "dark": 0.62,
+   "text_width": 0.7,
+   "grad": 0.9,
+   "grad_reach": 0.9,
+   "top": 0.27,
+   "lines": [
+    "Quem eu quero",
+    "ser em dezembro",
+    "começa no que",
+    "eu faço em",
+    "[janeiro.]"
+   ]
+  },
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E_crop.jpg",
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.4,
+   "handle": true,
+   "dark": 0.45,
+   "text_width": 0.44,
+   "grad": 1.0,
+   "grad_reach": 0.85,
+   "lines": [
+    "Com coragem,",
+    "presença e",
+    "constância.",
+    "---",
+    "Que venha",
+    "[2027.]"
+   ]
+  }
+ ]
+}

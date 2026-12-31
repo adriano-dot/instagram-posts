@@ -1,0 +1,65 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2026-12-31",
+ "formato": "carrossel 6 slides (C_cover com foto + C_point + C_close)",
+ "linha": "Família/pessoal — retrospectiva do ano (31/12, pedido do Adriano: reflexivo, retrospectivo, pessoal, motivacional)",
+ "tema": "Nem tudo de 2026 vai comigo para 2027.",
+ "fotos": [
+  "viagem-porto-de-galinhas-001 (1tiQJsom1i-ipllKKAnATZVw5VLCXOvPG) — Adriano sorrindo de chapéu e óculos escuros em selfie com um amigo na viagem (pasta 9h > Família, sessão viagem-porto-de-galinhas, nunca usada; sem fotos novas na pasta em 31/12; ninguém identificado por nome)"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "C_cover",
+   "label": "RETROSPECTIVA 2026",
+   "counter": "01/06",
+   "title": [
+    "NEM TUDO DE 2026",
+    "VAI COMIGO",
+    "!PARA 2027."
+   ],
+   "subtitle": "O que eu escolho deixar no ano que termina.",
+   "photo": "../../../assets/fotos/1tiQJsom1i-ipllKKAnATZVw5VLCXOvPG.jpg",
+   "focus": 0.55,
+   "focus_x": 0.5,
+   "arrow": true
+  },
+  {
+   "t": "C_point",
+   "num": "01",
+   "counter": "02/06",
+   "title": "A PRESSA DE RESPONDER ANTES DE OUVIR.",
+   "text": "Quem ouve primeiro erra menos."
+  },
+  {
+   "t": "C_point",
+   "num": "02",
+   "counter": "03/06",
+   "title": "O “DEPOIS EU VEJO” COM QUEM EU AMO.",
+   "text": "Presença não pode ficar com a sobra da agenda."
+  },
+  {
+   "t": "C_point",
+   "num": "03",
+   "counter": "04/06",
+   "title": "A CULPA POR DESCANSAR.",
+   "text": "Descanso também faz parte do trabalho."
+  },
+  {
+   "t": "C_point",
+   "num": "04",
+   "counter": "05/06",
+   "title": "A IDEIA DE QUE EU PRECISO DAR CONTA DE TUDO SOZINHO.",
+   "text": "Pedir ajuda encurta o caminho."
+  },
+  {
+   "t": "C_close",
+   "counter": "06/06",
+   "align": "left",
+   "title": "O QUE VAI COMIGO: AS PESSOAS, O QUE EU APRENDI E A VONTADE DE FAZER MELHOR."
+  }
+ ]
+}

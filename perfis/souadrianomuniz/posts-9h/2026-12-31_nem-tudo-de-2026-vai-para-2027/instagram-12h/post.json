@@ -1,0 +1,38 @@
+{
+ "automacao": "post das 12h (série da reforma PAUSADA em 31/12 a pedido do Adriano)",
+ "data": "2026-12-31",
+ "formato": "imagem única (tipo A)",
+ "linha": "Gratidão às pessoas / o que fica de 2026",
+ "tema": "Ninguém fecha um ano sozinho. Obrigado a quem caminhou junto.",
+ "fotos": [
+  "equipe-v4-evento-01 (1FEVQihyfhg_zwF0P2ClTOhqwVrMRxwf5) — Adriano de blazer claro, sorrindo, em pé à direita na foto do time em evento V4, fundo vermelho (pasta 9h > Trabalho, sessão equipe-v4-evento, nunca usada); versão _crop com o Adriano à direita"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/1FEVQihyfhg_zwF0P2ClTOhqwVrMRxwf5_crop.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.5,
+   "focus": 0.2,
+   "dark": 0.4,
+   "text_width": 0.44,
+   "grad": 0.95,
+   "grad_reach": 0.75,
+   "lines": [
+    "Ninguém",
+    "fecha um ano",
+    "sozinho.",
+    "---",
+    "Obrigado",
+    "a quem",
+    "caminhou",
+    "[junto.]"
+   ]
+  }
+ ]
+}

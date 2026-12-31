@@ -1,0 +1,43 @@
+{
+ "canal": "LinkedIn",
+ "data": "2026-12-31",
+ "eixo": "Vendas e cliente (base de clientes / relacionamento)",
+ "formato": "imagem única (1 página) no layout de cartões",
+ "tema": "A primeira venda de 2027 pode estar na sua base.",
+ "fotos": [
+  "Unsplash Gvvtc1rfCI8 'Man talking on phone at desk with laptop' — Vitaly Gariev — https://unsplash.com/photos/man-talking-on-phone-at-desk-with-laptop-Gvvtc1rfCI8 (Unsplash License, não Unsplash+; página lida em 31/12)"
+ ],
+ "fontes": [],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "kicker": "Vendas · Cliente",
+   "title": [
+    "A primeira venda de 2027",
+    "pode estar na sua base."
+   ],
+   "subtitle": "Antes do cliente novo, fale com quem já comprou.",
+   "photo": "../../../assets/fotos/unsplash-Gvvtc1rfCI8.jpg",
+   "focus": 0.3,
+   "focus_x": 0.5,
+   "cards": [
+    {
+     "label": "Em vez de",
+     "text": "abrir janeiro só atrás de cliente novo"
+    },
+    {
+     "label": "Ligue",
+     "text": "para 10 clientes de 2026 e pergunte o que mudou no negócio deles"
+    },
+    {
+     "label": "E observe",
+     "text": "quem tem nova necessidade, indicação ou problema não resolvido"
+    }
+   ],
+   "conclusion": "Cliente atendido também é prospecção."
+  }
+ ]
+}
