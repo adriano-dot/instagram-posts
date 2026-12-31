@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kicker": "Véspera de 2027",
+      "title": [
+        "Que decisão você",
+        "!vai adiar de novo?"
+      ],
+      "body": "A do comercial que ficou para [depois] em 2026.",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_2.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "A pergunta",
+      "title": [
+        "O que você disse",
+        "que faria [em janeiro]?"
+      ],
+      "body": "Quase todo dono tem uma decisão comercial que passa de um ano para o outro."
+    },
+    {
+      "bg": "light",
+      "kicker": "As mais adiadas",
+      "title": [
+        "Talvez seja",
+        "uma destas:"
+      ],
+      "items": [
+        "Colocar o processo no [papel]",
+        "Sair do papel de [único vendedor]",
+        "Usar o CRM de [verdade]",
+        "Responder lead [na hora]"
+      ]
+    },
+    {
+      "bg": "dark",
+      "kicker": "A resposta",
+      "title": [
+        "Adiar também",
+        "!é uma decisão."
+      ],
+      "body": "Escolha [uma] e marque a data na primeira semana do ano."
+    },
+    {
+      "bg": "orange",
+      "kicker": "Diagnóstico Estratégico",
+      "title": [
+        "Qual é a",
+        "!sua de 2027?"
+      ],
+      "body": "Mande para o seu sócio\ne decidam [juntos] hoje."
+    }
+  ]
+}
