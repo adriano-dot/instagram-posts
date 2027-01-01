@@ -34,8 +34,8 @@ Regra prática: 12h mais "o que muda / como vai ser" (informar e ensinar); 18h m
 Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao estratégico).
 
 ## Formatos (variar todo dia; os dois posts da reforma no mesmo dia com formatos diferentes)
-- DESDE 01/01/2027 (Adriano, 31/12): o dia tem UM estático, UM carrossel e UM GIF entre 9h, 12h e 18h (ver DIARIO-9H.md,
-  "FORMATOS: ESTÁTICO ÚNICO, CARROSSEL E GIF"). GIF da reforma = linha do tempo, gráfico ou checklist animado, com fonte oficial no painel.
+- 01/01/2027 (Adriano): GIF é SÓ para o LinkedIn. No Instagram a série segue em imagem única e carrossel (os dois do dia com formatos
+  diferentes). Um LinkedIn de reforma em dia de GIF pode ser linha do tempo, gráfico ou checklist animado, com fonte oficial no painel.
 - Carrossel explicativo 5 a 7 slides (C_cover + C_point + C_close; com ou sem "photo").
 - Mito x verdade · Antes x depois (hoje x 2027) · Pergunta e resposta · Linha do tempo · Checklist ·
   Erro comum do dono · "3 perguntas para o seu contador" · Glossário rápido (CBS, IBS, IS, crédito).

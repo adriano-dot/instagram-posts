@@ -1,9 +1,14 @@
 {
  "automacao": "post do dia 9h",
  "data": "2027-01-01",
- "linha": "Gestão/rotina do dono (com família): sexta, feriado de Ano Novo",
- "formato": "GIF (painel animado 12 s, index.html + render_gif.js); no Instagram vai o painel.mp4",
+ "linha": "Gestão/rotina do dono, com família (sexta, feriado de Ano Novo)",
+ "formato": "imagem única (tipo A) — refeito a pedido do Adriano: GIF é só para o LinkedIn; o painel GIF do dia ficou em gif-linkedin/",
  "tema": "A semana do dono diz mais do que a meta do ano.",
- "fotos": [],
- "obs": "sem foto (dia de GIF); horas e jantares marcados como números de exemplo"
+ "fotos": ["1B8hAe-N2LKlji17yAoxcU4TV5FeIwdR3 (Eventos e palestras > evento-4blue-008, Adriano sorrindo de blazer preto, fundo azul de estúdio; nunca usada; versão _wide com margem desfocada à esquerda, sem o logo do rodapé)"],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "A", "photo": "../../../assets/fotos/1B8hAe-N2LKlji17yAoxcU4TV5FeIwdR3_wide.jpg", "handle": true,
+   "zoom": 1.0, "focus_x": 0.5, "focus": 0.3, "dark": 0.38, "grad": 0.9,
+   "lines": ["A semana", "do dono diz", "mais do que", "a meta do ano.", "---", "Olhe a sua", "[semana.]"]}
+ ]
 }

@@ -9,31 +9,27 @@ fontes e pauta em REFORMA-TRIBUTARIA.md (LEIA INTEIRO). Tom: informativo, didát
 Pastas: posts-9h/AAAA-MM-DD_slug/instagram/ (9h), reforma-12h/, reforma-18h/, linkedin/.
 Drive: subpasta do dia com "Instagram 9h", "Instagram 12h - Reforma", "Instagram 18h - Reforma" e "LinkedIn".
 
-## FORMATOS: ESTÁTICO ÚNICO, CARROSSEL E GIF (pedido do Adriano em 31/12/2026; vale a partir de 01/01/2027 e manda mais que as regras de formato abaixo)
-Palavras dele: "vamos alternar entre: estático único, carrosséis, GIF".
-- Instagram passa a rodar TRÊS formatos: imagem única (tipo A/B), carrossel (5 a 7 slides) e GIF (painel animado).
-- Enquanto houver 3 posts por dia (série da reforma, até 31/01/2027): cada dia tem UM de cada formato (9h, 12h e 18h),
-  girando o horário do GIF (ex.: dia 1 GIF às 9h, dia 2 às 12h, dia 3 às 18h). A partir de 01/02 (só o post das 9h):
-  alternar dia a dia estático → carrossel → GIF, sem repetir o formato do dia anterior.
-  Isto substitui "alternar imagem única e carrossel (no mínimo 2 carrosséis por semana)".
-- COMO FAZER O GIF (modelo: gif/painel-funil/index.html, entregue em 31/12): página HTML 800x1000 que expõe
-  window.render(quadro) e redesenha tudo a partir do número do quadro (0 a 119). Rode na raiz do repo
-  `node perfis/souadrianomuniz/gif/render_gif.js <pasta-do-gif>`: grava 120 quadros (10 fps, 12 s, loop) e gera
-  painel.gif (800x1000) e painel.mp4 (1080x1350). Pasta: posts-9h/AAAA-MM-DD_slug/<horário>-gif/ (index.html + legenda.txt;
-  GIF, MP4 e quadros não vão para o Git). OLHE 6 quadros numa folha de contato antes de entregar (números, relógio, nada cortado).
-- Roteiro do GIF: título fixo no topo (Playfair, palavra-chave em vinho) + chamada fixa embaixo; no meio um painel que
-  "acontece" (semana passando, números subindo em cascata, gráfico se desenhando, um destaque em vinho surgindo) e
-  os últimos ~3 s parados no resultado final para leitura. Visual: fundo claro #F2F0EC, preto, branco e vinho #A6192E,
-  Playfair + Open Sans/Oswald (pasta fonts/).
-- Regras do GIF: dados marcados "números de exemplo" (nunca como resultado real dele ou de cliente); sem fotos de pessoas
-  reais no painel (iniciais ou "Vendedor A"); na série da reforma, só datas/regras conferidas em fonte oficial no dia,
-  com a fonte escrita no painel. A chamada "Comente PALAVRA" só se houver algo real para mandar; senão use
-  "Salve para…"/"Mande para…".
-- Entrega: no Instagram vai o MP4 (o Instagram não roda GIF); suba no Drive painel.mp4, painel.gif e legenda.txt
-  (MP4: contentMimeType video/mp4; GIF: image/gif). No aviso, diga "GIF (postar o MP4 no Instagram)".
-- O post das 9h em formato GIF continua na linha do dia (família, motivação, gestão): ex.: semana do gestor, rotina,
-  hábitos, metas, funil. A foto real dele não é obrigatória no dia de GIF.
-- LinkedIn não mudou (layout de cartões); se um dia o GIF for de tema de empresa, ele pode ir também no LinkedIn (lá o GIF roda).
+## FORMATOS — GIF SÓ NO LINKEDIN (correção do Adriano em 01/01/2027; manda mais que o pedido de 31/12)
+Palavras dele (01/01/2027): "O formato de post de gif é somente para o LinkedIn, o Instagram mantém o mesmo".
+- INSTAGRAM (9h, 12h e 18h): NUNCA GIF. Continua como antes: imagem única (tipo A/B) e carrossel (5 a 7 slides), alternando;
+  no mínimo 2 carrosséis por semana no post das 9h; os dois posts da reforma do mesmo dia com formatos diferentes.
+  Post das 9h sempre com foto real do Adriano (regras de foto abaixo).
+- LINKEDIN: passa a girar TRÊS formatos, dia a dia, sem repetir o do dia anterior: imagem única (cartões) → carrossel em documento
+  (PDF) → GIF (painel animado). Confira no Registro o formato dos últimos LinkedIns antes de escolher. No dia de GIF, o LinkedIn
+  sobe o painel.gif (o LinkedIn roda GIF; mande também o painel.mp4 como alternativa) + texto.txt.
+- COMO FAZER O GIF (modelo: gif/painel-funil/index.html): página HTML 800x1000 que expõe window.render(quadro) e redesenha tudo a
+  partir do número do quadro (0 a 119). Pasta: posts-9h/AAAA-MM-DD_slug/linkedin/ (index.html; GIF, MP4 e quadros não vão para o Git).
+  Rode na raiz do repo `node perfis/souadrianomuniz/gif/render_gif.js <pasta>`: 120 quadros (10 fps, 12 s, loop), gera painel.gif
+  (800x1000) e painel.mp4 (1080x1350). OLHE 6 quadros numa folha de contato antes de entregar (números, relógio, nada cortado).
+- Roteiro do GIF: título fixo no topo (Playfair, palavra-chave em vinho) + chamada fixa embaixo; no meio um painel que "acontece"
+  (semana passando, números subindo em cascata, gráfico se desenhando, destaque em vinho surgindo) e os últimos ~3 s parados no
+  resultado final. Visual: fundo claro #F2F0EC, preto, branco e vinho #A6192E, Playfair + Open Sans/Oswald (pasta fonts/).
+  Tema de empresa, no eixo do LinkedIn do dia (gestão, processos, vendas, pessoas, IA, reforma…).
+- Regras do GIF: dados marcados "números de exemplo" (nunca como resultado real dele ou de cliente); sem fotos de pessoas reais
+  no painel (iniciais ou "Vendedor A"); reforma/legislação só com datas e regras conferidas em fonte oficial no dia, com a fonte
+  escrita no painel. "Comente PALAVRA" só se houver algo real para mandar; senão "Salve para…"/"Mande para…".
+- Exemplo pronto: posts-9h/2027-01-01_a-semana-do-dono-diz-mais-que-a-meta/gif-linkedin/ (semana do dono; feito em 01/01 para o
+  Instagram das 9h e trocado por imagem única a pedido do Adriano; fica como GIF extra opcional do LinkedIn).
 
 ## PEDIDO DO ADRIANO EM 30/12/2026 PARA 31/12/2026 (vale só para a execução de 31/12; manda mais que o resto deste arquivo nesse dia)
 Palavras dele: "Postagens de amanhã deixa mais reflexivo, mais retrospectivo, pessoal, motivacional. LinkedIn mantém como está."
@@ -271,5 +267,5 @@ Gancho de abertura do dia + 2 a 4 frases + pergunta para o seguidor + #adrianomu
 2026-12-31 (12h, série pausada) | imagem única (tipo A) | Gratidão às pessoas | Ninguém fecha um ano sozinho. Obrigado a quem caminhou junto. | 1FEVQihyfhg_zwF0P2ClTOhqwVrMRxwf5 (Trabalho > equipe-v4-evento-01, Adriano de blazer claro em pé à direita na foto do time; versão _crop) | 2026-12-31T11:56Z
 2026-12-31 (18h, série pausada) | carrossel 5 slides (capa A + internos A com blur/dark) | Motivação para 2027 | O ano não muda sozinho. Muda quando eu mudo. | 1vP0fR1Jt5IDDLLl1nV8-CxxEt7aHnp9E (Eventos e palestras > ASSEMBLEIA_V4-1067, Adriano de jaqueta vermelha V4 no gramado do estádio; versão _crop) | 2026-12-31T11:56Z
 2026-12-31 (LinkedIn) | imagem única (layout de cartões) | eixo Vendas e cliente (base de clientes) | A primeira venda de 2027 pode estar na sua base: ligar para 10 clientes de 2026 antes da lista fria | Unsplash Gvvtc1rfCI8 (Vitaly Gariev); Drive: pasta do dia 1YtTmxY1HclfdIvpzJyDHtskvh4lFEV79 | 2026-12-31T11:56Z
-2027-01-01 | GIF (painel animado 12 s; postar o MP4) | Gestão/rotina do dono, com família (sexta, feriado de Ano Novo) | A semana do dono diz mais do que a meta do ano. (horas por tipo de trabalho, semana que eu tive x semana que eu quero, jantares em casa; números de exemplo) | sem foto (dia de GIF; pasta das 9h não listada hoje) | formatos do dia: 9h GIF, 12h carrossel, 18h estático; Drive 1BcByg_2tfeCARh7mCQdVVbBYYGX0gcFg | 2027-01-01T12:05Z
+2027-01-01 | imagem única (tipo A) — REFEITO às ~22:20Z a pedido do Adriano ("GIF é somente para o LinkedIn"); o painel GIF da mesma ideia foi para a pasta do Drive "LinkedIn - GIF extra (opcional)" 1Wg2qVNe3vgpkMEi8OIxPyOM7dagugoMP | Gestão/rotina do dono, com família (sexta, feriado de Ano Novo) | A semana do dono diz mais do que a meta do ano. Olhe a sua semana. | 1B8hAe-N2LKlji17yAoxcU4TV5FeIwdR3 (Eventos e palestras > evento-4blue-008, Adriano sorrindo de blazer preto, fundo azul de estúdio; nunca usada; sem fotos novas; versão _wide sem o logo) | formatos do dia: 9h imagem única, 12h carrossel, 18h imagem única; Drive 1BcByg_2tfeCARh7mCQdVVbBYYGX0gcFg | 2027-01-01T12:05Z
 2027-01-01 (LinkedIn) | carrossel documento 5 páginas (layout de cartões) | eixo Processos · Organização · Gestão (caixa) | Caixa apertado não avisa. Previsão semanal avisa: saldo bom hoje não paga o dia 10, venda feita não é dinheiro no caixa, previsão da semana em 20 min | Unsplash 1gMIeDTl2u8, 7FPN2S533D8, OZnnv0FCA6Y; páginas 3 e 4 (flow) sem foto | 2027-01-01T12:05Z
