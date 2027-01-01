@@ -166,7 +166,7 @@ def make(W, H, out):
     if H > 1350:  # vertical: assinatura embaixo
         dd = ImageDraw.Draw(img)
         dd.text((W // 2, H - 250), "Um abraço,", font=font(FD / "DancingScript[wght].ttf", 60, "Regular"), fill=(255, 255, 255), anchor="mm")
-        dd.text((W // 2, H - 170), "Adriano", font=font(FD / "DancingScript[wght].ttf", 96, "Bold"), fill=(240, 20, 30), anchor="mm")
+        dd.text((W // 2, H - 170), "Adriano Muniz", font=font(FD / "DancingScript[wght].ttf", 96, "Bold"), fill=(240, 20, 30), anchor="mm")
     # confete dourado
     rnd = random.Random(21)
     cf = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -181,9 +181,7 @@ def make(W, H, out):
     img.paste(cf, (0, 0), cf)
     # título cursivo
     d = ImageDraw.Draw(img)
-    top = 95 + off
-    d.text((W // 2, top), "ADRIANO MUNIZ", font=font(FD / "OpenSans-Variable.ttf", 26, "Bold"), fill=(255, 255, 255), anchor="mm")
-    d.line([(W // 2 - 30, top + 26), (W // 2 + 30, top + 26)], fill=RED, width=3)
+    top = (40 if H == 1350 else 95) + off
     fz = font(FD / "DancingScript[wght].ttf", 150, "Bold")
     d.text((W // 2 - 20, top + 150), "Feliz", font=fz, fill=(255, 255, 255), anchor="mm")
     tm = Image.new("L", (W, H), 0)
@@ -206,8 +204,10 @@ def make(W, H, out):
             t = math.radians(ang) if a > 0 else math.radians(180 - ang)
             d.line([(bx + math.cos(t) * r0, top + 140 + math.sin(t) * r0 - 30), (bx + math.cos(t) * r1, top + 140 + math.sin(t) * r1 - 30)], fill=RED, width=5)
     msg = font(FD / "OpenSans-Variable.ttf", 36, "SemiBold")
-    d.text((W // 2, top + 460), "Obrigado por cada dia de 2026 ao meu lado.", font=msg, fill=(255, 255, 255), anchor="mm")
-    d.text((W // 2, top + 508), "Que 2027 venha com saúde, alegria e conquistas.", font=msg, fill=(255, 255, 255), anchor="mm")
+    d.text((W // 2, top + 460), "Que 2027 traga saúde, paz e muitas conquistas", font=msg, fill=(255, 255, 255), anchor="mm")
+    d.text((W // 2, top + 508), "para vocês e suas famílias.", font=msg, fill=(255, 255, 255), anchor="mm")
+    if H == 1350:  # no formato do grupo a assinatura vem logo abaixo da mensagem
+        d.text((W // 2, top + 575), "Um abraço, Adriano Muniz", font=font(FD / "DancingScript[wght].ttf", 50, "Bold"), fill=(240, 20, 30), anchor="mm")
     img.save(HERE / out)
     print(out)
 
