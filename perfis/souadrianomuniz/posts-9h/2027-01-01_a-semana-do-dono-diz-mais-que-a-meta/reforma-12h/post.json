@@ -1,0 +1,38 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2027-01-01",
+ "eixo": "O que vai mudar (glossário rápido)",
+ "formato": "glossário rápido, carrossel condensado C 7 slides, sem foto",
+ "tema": "Glossário da reforma para o dono: CBS, IBS, Imposto Seletivo, crédito e imposto por fora",
+ "fotos": [],
+ "fontes": [
+  "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/ (Cartilha CBS da Receita, atualização 16/12/2026: 'A CBS é federal e fica a cargo da Receita Federal'; 'ocupa o lugar do PIS e da Cofins, que deixam de existir'; 'Estados e municípios terão o seu próprio tributo, o IBS', que substitui aos poucos ICMS e ISS; IS existe 'para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente'; crédito = 'Tributo já pago nas compras da empresa, que ela desconta do que deve'; por fora = 'nem a CBS nem o IBS entram no próprio cálculo') — lida em 01/01/2027 (a data de início do IS na cartilha, 2 de fevereiro, está superada pelo comunicado de 23/12)",
+  "https://www.folhape.com.br/economia/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria/531878/ (Agência Brasil via Folha PE, 28/12/2026, pista de imprensa citando Receita/CGIBS: notas com CBS 10,4% e IBS 0,1% desde 01/01/2027; cobrança de CBS, IBS e IS em 01/03/2027) — lida em 01/01/2027; confere com o comunicado RFB/CGIBS de 23/12/2026 (atualizado 28/12) já registrado em Fatos conferidos",
+  "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria (comunicado RFB/CGIBS 23/12/2026: CBS, IBS e IS começam em 01/03/2027; notas em teste até 28/02) — conferido em 30/12/2026"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "REFORMA TRIBUTÁRIA", "counter": "01/07",
+   "title": ["5 PALAVRAS QUE", "VÃO APARECER NA", "!SUA NOTA"],
+   "subtitle": "Glossário rápido para o dono: sem juridiquês, para entender a conversa com o contador em 2027.",
+   "arrow": true},
+  {"t": "C_point", "label": "CBS", "counter": "02/07",
+   "title": "O IMPOSTO FEDERAL NOVO.",
+   "text": "Fica a cargo da Receita Federal e ocupa o lugar do PIS e da Cofins, que deixam de existir."},
+  {"t": "C_point", "label": "IBS", "counter": "03/07",
+   "title": "O IMPOSTO DE ESTADOS E MUNICÍPIOS.",
+   "text": "Vai substituir aos poucos o ICMS e o ISS. Em 2027, a alíquota é de 0,1%."},
+  {"t": "C_point", "label": "IMPOSTO SELETIVO", "counter": "04/07",
+   "title": "O IMPOSTO QUE QUER DESESTIMULAR CONSUMO.",
+   "text": "Vale para bens e serviços prejudiciais à saúde ou ao meio ambiente. Não gera crédito."},
+  {"t": "C_point", "label": "CRÉDITO", "counter": "05/07",
+   "title": "O IMPOSTO QUE JÁ VEIO NAS COMPRAS.",
+   "text": "É o tributo pago nas compras da empresa, que ela desconta do que deve. Por isso a nota do fornecedor importa."},
+  {"t": "C_point", "label": "POR FORA", "counter": "06/07",
+   "title": "O IMPOSTO QUE APARECE SEPARADO.",
+   "text": "Nem a CBS nem o IBS entram no próprio cálculo. Na nota, eles vêm em linhas separadas do preço."},
+  {"t": "C_close", "counter": "07/07", "align": "left",
+   "title": "ENTENDER A PALAVRA É O PRIMEIRO PASSO.",
+   "text": "Desde 1º de janeiro as notas já mostram CBS e IBS, em teste. A cobrança começa em 1º de março de 2027. Fontes: Cartilha CBS da Receita, 16/12/2026; Receita Federal e Comitê Gestor do IBS, 23/12/2026."}
+ ]
+}

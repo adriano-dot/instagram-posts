@@ -1,0 +1,132 @@
+{
+ "canal": "LinkedIn",
+ "data": "2027-01-01",
+ "eixo": "Processos · Organização · Gestão (caixa)",
+ "formato": "carrossel em documento (PDF 5 páginas) no layout de cartões",
+ "tema": "Caixa apertado não avisa. Previsão semanal avisa.",
+ "pdf": "Caixa apertado nao avisa - Adriano Muniz.pdf",
+ "fotos": [
+  "Unsplash 1gMIeDTl2u8 'Two businessmen in a meeting with laptop' — Vitaly Gariev (capa)",
+  "Unsplash 7FPN2S533D8 'Desk with glasses, coffee cup, and notebooks' — Aleksandra Dementeva (p. 2, recorte sem o texto do caderno)",
+  "Unsplash OZnnv0FCA6Y 'Two businessmen discussing charts on a laptop' — Vitaly Gariev (fecho)",
+  "todas: Unsplash License (não Unsplash+), páginas lidas em 01/01/2027; p. 3 (ponto) e p. 4 (flow) sem foto"
+ ],
+ "fontes": [],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "kicker": "Gestão · Caixa",
+   "title": [
+    "Caixa apertado",
+    "não avisa."
+   ],
+   "subtitle": "Previsão semanal avisa.",
+   "photo": "../../../assets/fotos/unsplash-1gMIeDTl2u8.jpg",
+   "focus": 0.35,
+   "focus_x": 0.4,
+   "cards": [
+    {
+     "label": "Em vez de",
+     "text": "decidir pelo saldo do banco de hoje"
+    },
+    {
+     "label": "Faça",
+     "text": "a previsão das próximas semanas, com datas"
+    },
+    {
+     "label": "E observe",
+     "text": "qual semana fica no vermelho antes de chegar"
+    }
+   ],
+   "conclusion": "Saldo mostra o passado. Previsão mostra a decisão."
+  },
+  {
+   "kicker": "Gestão · Caixa",
+   "title": [
+    "Saldo bom hoje",
+    "não paga o dia 10."
+   ],
+   "photo": "../../../assets/fotos/unsplash-7FPN2S533D8.jpg",
+   "focus": 0.6,
+   "focus_x": 0.15,
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "comemorar o saldo sem olhar folha, imposto e fornecedor que vencem"
+    },
+    {
+     "label": "Faça assim",
+     "text": "coloque cada saída com data, não só com valor"
+    },
+    {
+     "label": "Por quê",
+     "text": "o caixa quebra na data, não no mês"
+    }
+   ]
+  },
+  {
+   "kicker": "Gestão · Caixa",
+   "title": [
+    "Venda feita",
+    "não é dinheiro no caixa."
+   ],
+   "cards": [
+    {
+     "label": "Erro comum",
+     "text": "contar a venda do mês como se já tivesse entrado"
+    },
+    {
+     "label": "Faça assim",
+     "text": "separe vendido de recebido e anote o prazo de cada cliente"
+    },
+    {
+     "label": "Por quê",
+     "text": "prazo longo e atraso somem na conta do faturamento"
+    }
+   ]
+  },
+  {
+   "kicker": "Gestão · Caixa",
+   "title": [
+    "A previsão da semana",
+    "em 20 minutos."
+   ],
+   "flow": true,
+   "num": true,
+   "cards": [
+    {
+     "label": "Entradas",
+     "text": "O que os clientes pagam, com data."
+    },
+    {
+     "label": "Saídas",
+     "text": "Folha, impostos, fornecedores."
+    },
+    {
+     "label": "Saldo por semana",
+     "text": "Onde fica no vermelho primeiro."
+    },
+    {
+     "label": "Decisão",
+     "text": "Cobrar, negociar ou segurar gasto."
+    }
+   ],
+   "conclusion": "Toda semana, mesmo dia, mesmo dono."
+  },
+  {
+   "kicker": "Gestão · Caixa",
+   "title": [
+    "Quem olha o caixa",
+    "toda semana decide."
+   ],
+   "subtitle": "Quem olha só no fim do mês explica.",
+   "photo": "../../../assets/fotos/unsplash-OZnnv0FCA6Y.jpg",
+   "focus": 0.35,
+   "text": "Janeiro é um bom mês para começar: uma planilha simples, um dia fixo e alguém responsável por ela.",
+   "cta": "Salve para a primeira reunião de janeiro"
+  }
+ ]
+}

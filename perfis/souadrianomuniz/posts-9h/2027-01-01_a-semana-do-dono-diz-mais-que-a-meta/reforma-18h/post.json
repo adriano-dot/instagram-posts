@@ -1,0 +1,20 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2027-01-01",
+ "eixo": "Adaptação e estratégia (cadastro e sistema de nota)",
+ "formato": "imagem única tipo A com foto de banco Unsplash QyFMymchZDE + checklist na legenda, sem foto do Adriano",
+ "tema": "Nota certa não começa na emissão. Começa no cadastro: CST e classificação tributária de CBS/IBS, conferir com contador e sistema em jan–fev",
+ "fotos": [
+  "Unsplash QyFMymchZDE 'Man scanning product in warehouse' — Cova Software — https://unsplash.com/photos/man-scanning-product-in-warehouse-QyFMymchZDE (Unsplash License, não Unsplash+; página lida em 01/01/2027)"
+ ],
+ "fontes": [
+  "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/curso/material-de-apoio/5o-modulo-cfc-rfb-obrigacoes-acessorias-documentos-fiscais-marco-duran.pdf (curso CFC/Receita Federal, módulo 5, jun/2026: CST 'Define objetivamente a regra primordial: se há tributação, isenção, redução, crédito ou regime específico'; cClassTrib 'Determinam o preenchimento prático dos grupos de IBS/CBS nos documentos fiscais'; 'Documento fiscal passa a ser confissão do valor devido') — lido em 01/01/2027",
+  "https://www.folhape.com.br/economia/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria/531878/ (Agência Brasil via Folha PE, 28/12/2026: notas com CBS 10,4% e IBS 0,1% desde 01/01/2027, em teste; sem punição por erros ou omissões até 28/02; cobrança em 01/03/2027) — lida em 01/01/2027; confere com o comunicado RFB/CGIBS de 23/12/2026 (conferido em 30/12)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "A", "photo": "../../../assets/fotos/unsplash-QyFMymchZDE.jpg", "handle": true,
+   "zoom": 1.0, "focus_x": 0.25, "focus": 0.45, "dark": 0.5, "text_width": 0.5, "grad": 0.95, "grad_reach": 0.95,
+   "lines": ["Nota certa", "não começa", "na emissão.", "---", "Começa no", "[cadastro.]"]}
+ ]
+}

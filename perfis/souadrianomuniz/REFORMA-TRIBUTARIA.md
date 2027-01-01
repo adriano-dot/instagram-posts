@@ -176,6 +176,18 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   Divergência a lembrar: a Cartilha CBS ainda diz IS em 02/02/2027; o comunicado diz destaque do IS só a partir de 01/03/2027 (vale o comunicado).
   Obs.: o leitor só abriu páginas que apareceram na busca do dia; URLs copiadas deste arquivo foram recusadas (permissão não respondida).
 
+- 01/01/2027, Cartilha CBS (atualização 16/12/2026, lida hoje): "A CBS é federal e fica a cargo da Receita Federal"; "ocupa o lugar do PIS e da Cofins,
+  que deixam de existir"; IBS de estados e municípios, substitui aos poucos ICMS e ISS, 0,1% em 2027 e 2028; IS "para desestimular o consumo de bens e
+  serviços prejudiciais à saúde ou ao meio ambiente" (a cartilha ainda diz "2 de fevereiro": vale o comunicado de 23/12, março); crédito = "Tributo já
+  pago nas compras da empresa, que ela desconta do que deve"; por fora = "nem a CBS nem o IBS entram no próprio cálculo".
+  https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/
+  Curso CFC/Receita, módulo 5 (jun/2026): CST "define objetivamente a regra primordial: se há tributação, isenção, redução, crédito ou regime específico";
+  cClassTrib "determinam o preenchimento prático dos grupos de IBS/CBS nos documentos fiscais"; os 3 primeiros dígitos da classificação = o CST;
+  "Documento fiscal passa a ser confissão do valor devido". (Não diz nada sobre cadastro/ERP: isso ficou como conceito.)
+  https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/curso/material-de-apoio/5o-modulo-cfc-rfb-obrigacoes-acessorias-documentos-fiscais-marco-duran.pdf
+  Agência Brasil via Folha PE (28/12/2026, imprensa, cita Receita/CGIBS): notas com CBS 10,4% e IBS 0,1% desde 01/01/2027; sem punição por erros ou omissões
+  até 28/02; cobrança de CBS, IBS e IS em 01/03/2027 — confere com o comunicado de 23/12. Nada novo do STF encontrado hoje.
+
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
 |---|---|---|
@@ -214,3 +226,5 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-30 | 12h | Como vai ser (antes x depois) | antes x depois, carrossel serifado 6 slides (capa A + B com foto de banco Unsplash qlLIFT8cceo desfocada + fecho B sobre preto), sem foto dele | Comprar e vender na reforma: preço (embutido x por fora), nota (teste jan–fev, vale a partir de 01/03/2027), compra (crédito), cadeia (fim do efeito cascata) | comunicado RFB/CGIBS 23/12/2026; Cartilha CBS RFB 16/12/2026; PGFN 23/12/2026 (atualizada 29/12)
 2026-12-30 | 18h | Adaptação e estratégia (erros do dono) | erro comum do dono, carrossel condensado C 6 slides, sem foto | 4 erros na virada: adiado não é cancelado, não somar o imposto novo ao preço, nota do fornecedor, testar já (Programa de Conformidade até 28/02) | comunicado RFB/CGIBS 23/12/2026; Fazenda 18/12/2026; Cartilha CBS RFB 16/12/2026; PGFN 23/12/2026
 2026-12-31 | — | 31/12: série pausada a pedido do Adriano (12h e 18h no tom da virada: gratidão às pessoas e motivação para 2027; ver DIARIO-9H.md); volta em 01/01/2027 | — | — | —
+2027-01-01 | 12h | O que vai mudar (glossário rápido) | glossário, carrossel condensado C 7 slides, sem foto | 5 palavras que vão aparecer na sua nota: CBS, IBS, Imposto Seletivo, crédito, por fora | Cartilha CBS RFB 16/12/2026; comunicado RFB/CGIBS 23/12/2026; Agência Brasil/Folha PE 28/12/2026 (pista)
+2027-01-01 | 18h | Adaptação e estratégia (cadastro e sistema de nota) | imagem única tipo A com foto de banco Unsplash QyFMymchZDE + checklist na legenda, sem foto dele | Nota certa não começa na emissão. Começa no cadastro (CST e classificação tributária; revisar com contador e sistema em jan–fev) | Curso CFC/Receita módulo 5 (jun/2026); Agência Brasil/Folha PE 28/12/2026 (pista); comunicado RFB/CGIBS 23/12/2026

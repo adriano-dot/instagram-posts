@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:UI;src:url(../../../fonts/OpenSans-Variable.ttf);font-weight:300 800}
+@font-face{font-family:PF;src:url(../../../fonts/PlayfairDisplay.ttf);font-weight:400 900}
+@font-face{font-family:PF;font-style:italic;src:url(../../../fonts/PlayfairDisplay-Italic.ttf);font-weight:400 900}
+@font-face{font-family:OS;src:url(../../../fonts/Oswald.ttf);font-weight:200 700}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--wine:#A6192E;--ink:#111;--grey:#8a8a8a;--line:#e6e3df}
+body{width:800px;height:1000px;background:#F2F0EC;font-family:UI;color:var(--ink);overflow:hidden;position:relative}
+.top{padding:30px 34px 0}
+h1{font-family:PF;font-weight:700;font-size:44px;line-height:1.04;letter-spacing:-.5px}
+h1 i{font-weight:600;color:var(--wine)}
+.sub{font-family:PF;font-style:italic;font-size:27px;color:#7d7d7d;margin-top:6px}
+.badge{position:absolute;right:34px;top:150px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:5px 13px;font-size:12.5px;color:#666}
+.badge b{color:var(--ink)}
+.panel{position:absolute;left:24px;right:24px;top:192px;height:700px;background:#fff;border-radius:22px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.06);padding:20px 22px}
+.ph{display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.logo svg{display:block}
+.ph .t{font-weight:700;font-size:18px}.ph .s{font-size:12.5px;color:var(--grey)}
+.live{margin-left:auto;font-family:OS;font-weight:500;letter-spacing:1.5px;font-size:14px;color:var(--wine);display:flex;align-items:center;gap:7px}
+.live:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--wine);opacity:var(--blink,1)}
+.clock{font-family:OS;font-size:20px;margin-left:18px;min-width:112px;text-align:right}
+.bar{margin:14px 0 4px;height:5px;background:#eee;border-radius:3px;position:relative}
+.bar .f{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:3px}
+.bar .k{position:absolute;top:50%;width:15px;height:15px;border:3px solid var(--ink);background:#fff;border-radius:50%;transform:translate(-50%,-50%)}
+.days{display:flex;justify-content:space-between;font-size:12px;color:var(--grey);padding:0 2px}
+.sec{margin-top:16px;font-size:12.5px;color:#666;display:flex;justify-content:space-between}
+.sec b{color:var(--ink)}
+.rows{margin-top:8px;background:#F7F6F3;border-radius:16px;padding:10px 14px}
+.row{display:flex;align-items:center;gap:12px;height:52px}
+.row .n{width:168px;font-size:13.5px;font-weight:600;line-height:1.15}
+.row .n small{display:block;font-weight:400;color:var(--grey);font-size:11px}
+.row .track{flex:1;height:26px;background:#ebe8e3;border-radius:7px;position:relative}
+.row .fill{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:7px}
+.row.hot .fill{background:var(--wine)}
+.row .goal{position:absolute;top:-5px;bottom:-5px;width:0;border-left:3px dashed var(--wine);opacity:0}
+.row .h{width:58px;text-align:right;font-family:OS;font-size:20px}
+.row.hot .h{color:var(--wine)}
+.row .q{width:64px;text-align:right;font-family:OS;font-size:15px;color:var(--wine);opacity:0}
+.legend{display:flex;gap:18px;justify-content:flex-end;font-size:11.5px;color:#777;margin-top:6px;opacity:0}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:16px;height:0;border-top:3px dashed var(--wine)}
+.legend em{display:inline-block;width:14px;height:10px;background:var(--ink);border-radius:3px}
+.bottom{display:grid;grid-template-columns:1fr 1.15fr;gap:14px;margin-top:14px}
+.home{border:1px solid var(--line);border-radius:16px;padding:13px 15px;height:158px}
+.home .l{font-size:11px;letter-spacing:1.4px;color:#777;font-weight:600}
+.dots{display:flex;gap:9px;margin-top:14px}
+.dot{width:40px;height:40px;border-radius:50%;border:2px solid #d8d4ce;display:flex;align-items:center;justify-content:center;font-size:11px;color:#999;font-weight:600}
+.dot.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.dot.goal{border-color:var(--wine);color:var(--wine);border-style:dashed}
+.home .v{font-family:OS;font-size:16px;margin-top:12px;color:#444}
+.home .v b{font-size:24px;color:var(--ink);font-weight:500}
+.verdict{border-radius:16px;background:#fbf3f4;border:1px solid #efd3d8;padding:12px 16px;text-align:center;height:158px;display:flex;flex-direction:column;justify-content:center}
+.verdict .l{font-size:11px;letter-spacing:1.6px;color:var(--wine);font-weight:700}
+.verdict .big{font-family:PF;font-weight:700;font-size:26px;line-height:1.12;margin:6px 0 5px}
+.verdict .big i{color:var(--wine)}
+.verdict .s{font-size:12.5px;color:#555;line-height:1.35}
+.cta{position:absolute;left:24px;right:24px;bottom:22px;height:70px;background:#0A0A0A;border-radius:18px;color:#fff;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:700;font-size:25px}
+.cta span{background:#fff;color:#0A0A0A;border-radius:10px;padding:3px 14px;font-family:OS;font-weight:600;letter-spacing:1px}
+</style></head><body>
+<div class="top">
+ <h1>A <i>semana</i> do dono diz mais<br>do que a meta do ano.</h1>
+ <div class="sub">para onde foram as minhas horas?</div>
+</div>
+<div class="badge"><b>números de exemplo</b> · agenda do dono</div>
+<div class="panel">
+ <div class="ph">
+  <div class="logo"><svg width="22" height="22" viewBox="0 0 22 22"><circle cx="11" cy="11" r="9" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M11 5.5V11l3.8 2.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+  <div><div class="t">Painel da semana do dono</div><div class="s">onde o tempo foi · segunda a sexta</div></div>
+  <div class="live" id="live">AO VIVO</div><div class="clock" id="clock">Seg 08:00</div>
+ </div>
+ <div class="bar"><div class="f" id="bf"></div><div class="k" id="bk"></div></div>
+ <div class="days"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span></div>
+ <div class="sec"><span><b>Horas da semana</b> · por tipo de trabalho</span><span id="tot">0 h</span></div>
+ <div class="rows" id="rows"></div>
+ <div class="legend" id="leg"><span><em></em>a semana que eu tive</span><span><i></i>a semana que eu quero</span></div>
+ <div class="bottom">
+  <div class="home">
+   <div class="l">JANTARES EM CASA NA SEMANA</div>
+   <div class="dots" id="dots"></div>
+   <div class="v" id="hv"><b>0</b> de 5</div>
+  </div>
+  <div class="verdict" id="ver" style="opacity:0">
+   <div class="l">O QUE MUDA PRIMEIRO</div>
+   <div class="big">Incêndio que se repete<br><i>vira processo.</i></div>
+   <div class="s">O tempo que sobra vai para o time,<br>para o cliente e para casa.</div>
+  </div>
+ </div>
+</div>
+<div class="cta">Salve e olhe <span>A SUA SEMANA</span></div>
+<script>
+// horas de exemplo: [nome, detalhe, horas na semana, horas que eu quero, destaque]
+const R=[["Apagar incêndio","urgência que volta toda semana",17,7,1],["Reuniões internas","status, alinhamento",11,7,0],["Clientes","visita, proposta, negociação",8,11,0],["Time","1:1, feedback, treinamento",5,9,0],["Pensar o negócio","números, plano, decisão",3,8,0],["Resolver pelo time","tarefa que era de outro",6,2,1]];
+const MAXH=20, HOME=[1,0,0,1,0]; // jantares em casa: seg e qui
+const rows=document.getElementById('rows');
+R.forEach((r,i)=>rows.insertAdjacentHTML('beforeend',`<div class="row" id="r${i}"><div class="n">${r[0]}<small>${r[1]}</small></div><div class="track"><div class="fill" id="f${i}"></div><div class="goal" id="g${i}" style="left:${100*r[3]/MAXH}%"></div></div><div class="h" id="h${i}">0 h</div><div class="q" id="q${i}">→ ${r[3]} h</div></div>`));
+const dots=document.getElementById('dots');["S","T","Q","Q","S"].forEach((d,i)=>dots.insertAdjacentHTML('beforeend',`<div class="dot" id="d${i}">${d}</div>`));
+const ease=x=>1-Math.pow(1-x,3), clamp=x=>Math.max(0,Math.min(1,x));
+const days=["Seg","Ter","Qua","Qui","Sex"];
+window.render=function(f){
+ const t=ease(clamp(f/72));
+ const h=t*50, d=Math.min(4,Math.floor(h/10)), rem=h-d*10, hh=8+Math.floor(rem), mm=Math.floor((rem%1)*12)*5;
+ document.getElementById('clock').textContent=f>=72?"Sex 18:00":`${days[d]} ${String(Math.min(hh,18)).padStart(2,'0')}:${String(mm).padStart(2,'0')}`;
+ document.getElementById('live').style.setProperty('--blink',(f%10)<6?1:.25);
+ document.getElementById('bf').style.width=(t*100)+'%';document.getElementById('bk').style.left=(t*100)+'%';
+ let tot=0;
+ R.forEach((r,i)=>{const lag=i*.04, p=ease(clamp((f/72-lag)/(1-lag)));const v=Math.round(r[2]*p);tot+=v;
+  document.getElementById('f'+i).style.width=(100*r[2]*p/MAXH)+'%';
+  document.getElementById('h'+i).textContent=v+' h';
+  document.getElementById('r'+i).className='row'+(r[4]&&f>=60?' hot':'');
+  const g=clamp((f-70-i*2)/6);document.getElementById('g'+i).style.opacity=g;document.getElementById('q'+i).style.opacity=g});
+ document.getElementById('tot').textContent=tot+' h';
+ document.getElementById('leg').style.opacity=clamp((f-70)/6);
+ // jantares: acendem no dia em que acontecem; depois aparece a meta
+ let n=0;HOME.forEach((on,i)=>{const passed=h>=i*10+9.5;const el=document.getElementById('d'+i);
+  if(on&&passed){el.className='dot on';n++}else if(f>=82&&(i==1||i==2)){el.className='dot goal'}else{el.className='dot'}});
+ document.getElementById('hv').innerHTML=f>=82?`<b>${n}</b> de 5 · <span style="color:#A6192E">quero 4</span>`:`<b>${n}</b> de 5`;
+ document.getElementById('ver').style.opacity=clamp((f-84)/6);
+};
+render(119);
+</script></body></html>
