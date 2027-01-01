@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kicker": "Começo de ano",
+      "title": [
+        "Ano novo,",
+        "!funil novo?"
+      ],
+      "body": "2 mitos sobre começar o ano [vendendo].",
+      "photo": "../../assets/fotos/banco/whiteboard-strategy_3.jpg",
+      "style": "condensed"
+    },
+    {
+      "bg": "dark",
+      "kicker": "Mito 1",
+      "title": [
+        "\"Janeiro é",
+        "[mês parado]\""
+      ],
+      "body": "Verdade: parado fica quem volta sem lista, sem cadência e sem meta da semana."
+    },
+    {
+      "bg": "light",
+      "kicker": "Mito 2",
+      "title": [
+        "\"Preciso de um",
+        "[funil novo]\""
+      ],
+      "body": "Verdade: quase sempre o funil que você já tem só precisa de etapas claras e de número."
+    },
+    {
+      "bg": "dark",
+      "kicker": "A verdade",
+      "title": [
+        "Antes da 1ª",
+        "reunião do ano:"
+      ],
+      "items": [
+        "Etapas do funil [escritas]",
+        "Meta da [semana], não só do ano",
+        "Clientes antigos para [reativar]",
+        "Quem responde o lead [e em quanto tempo]"
+      ]
+    },
+    {
+      "bg": "orange",
+      "kicker": "Diagnóstico Estratégico",
+      "title": [
+        "Salve para a",
+        "!1ª reunião do ano"
+      ],
+      "body": "E mande para o seu time antes da [segunda-feira]."
+    }
+  ]
+}
