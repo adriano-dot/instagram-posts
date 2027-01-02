@@ -1,0 +1,11 @@
+{
+ "automacao": "LinkedIn do dia",
+ "data": "2027-01-02",
+ "eixo": "Cultura · Contratação · Gestão de pessoas (onboarding)",
+ "formato": "GIF (painel animado 800x1000, 12 s, loop) + MP4 1080x1350; index.html com window.render(quadro), render_gif.js",
+ "tema": "Contratou bem. Agora não perca na primeira semana: roteiro de 5 dias do novo vendedor (sem roteiro x com roteiro, dono e data)",
+ "painel": "semana passando Seg→Sex; a cada dia entra um item nas colunas 'sem roteiro' e 'com roteiro'; medidor de clareza (ilustrativo) sobe; nos últimos ~3 s: 'Primeira semana com dono, agenda e feedback.'",
+ "dados": "exemplo ilustrativo, sem números reais; sem fotos de pessoas",
+ "fotos": [],
+ "fontes": []
+}

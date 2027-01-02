@@ -1,0 +1,33 @@
+{
+ "automacao": "post do dia 9h",
+ "data": "2027-01-02",
+ "formato": "carrossel 6 slides (C_cover com foto + C_point + C_close)",
+ "linha": "Família (sábado, primeiro fim de semana do ano)",
+ "tema": "O que entra primeiro na agenda de 2027 não é reunião.",
+ "fotos": [
+  "fotos-social-media-023 (11k7WZWFHLTtbppMANlUJfeyeeDza3W1-) — foto de família em cenário de Natal, todos de vermelho (pasta 9h > Família, sessão fotos-social-media, nunca usada; sem fotos novas em 02/01 — 714 imagens listadas; ninguém identificado por nome)"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "C_cover", "label": "AGENDA 2027", "counter": "01/06",
+   "title": ["O QUE ENTRA", "PRIMEIRO NA MINHA", "AGENDA NÃO É", "!REUNIÃO."],
+   "subtitle": "Antes de encher 2027, eu separo o que não pode ficar com a sobra.",
+   "photo": "../../../assets/fotos/11k7WZWFHLTtbppMANlUJfeyeeDza3W1-.jpg",
+   "focus": 0.35, "focus_x": 0.6, "arrow": true},
+  {"t": "C_point", "num": "01", "counter": "02/06",
+   "title": "AS DATAS QUE SÓ ACONTECEM UMA VEZ.",
+   "text": "Aniversário, apresentação, viagem junto. Reunião tem outra data. Esses dias, não."},
+  {"t": "C_point", "num": "02", "counter": "03/06",
+   "title": "A MESA SEM CELULAR.",
+   "text": "Não precisa ser todo dia. Precisa ser combinado e cumprido."},
+  {"t": "C_point", "num": "03", "counter": "04/06",
+   "title": "O FIM DE SEMANA QUE NÃO SE NEGOCIA.",
+   "text": "Quando tudo é urgente, a família vira a primeira coisa a ser remarcada."},
+  {"t": "C_point", "num": "04", "counter": "05/06",
+   "title": "O TEMPO DE SÓ ESTAR.",
+   "text": "Sem programa, sem foto, sem pressa. Só estar junto."},
+  {"t": "C_close", "counter": "06/06", "align": "left",
+   "title": "REUNIÃO SE REMARCA. A INFÂNCIA DELES, NÃO.",
+   "text": "Primeiro sábado do ano. Começo por aqui."}
+ ]
+}

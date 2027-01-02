@@ -1,0 +1,102 @@
+{
+ "automacao": "série reforma tributária — 12h",
+ "data": "2027-01-02",
+ "eixo": "Como vai ser (princípio do destino)",
+ "formato": "explicativo, carrossel serifado 6 slides (capa A com foto desfocada de banco Unsplash Kd27X69pYyo + internos B com a mesma foto escurecida/desfocada + fecho B sobre preto), sem foto do Adriano",
+ "tema": "O imposto muda de endereço: IBS e CBS cobrados no local do consumo (princípio do destino) e a troca gradual de ICMS/ISS por IBS em 2029–2032",
+ "fotos": [
+  "Unsplash Kd27X69pYyo 'Couple signing for a package delivery at the door' — Vitaly Gariev — https://unsplash.com/photos/couple-signing-for-a-package-delivery-at-the-door-Kd27X69pYyo (Unsplash License, não Unsplash+; página lida em 02/01/2027)"
+ ],
+ "fontes": [
+  "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda (Receita Federal, 'Entenda a Reforma Tributária do Consumo', atualizado em 16/10/2026: 'Princípio do destino com alíquotas uniformes: A tributação ocorre no local do consumo, promovendo justiça fiscal entre estados e municípios.'; 'IBS — de competência compartilhada entre estados e municípios'; '2029: 10% IBS e 90% ICMS e ISS' … '2032: 40% IBS e 60% ICMS e ISS'; 2033 'Extinção do ICMS e do ISS') — lida em 02/01/2027",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs (comunicado RFB/CGIBS, publicado 24/12/2026: cobrança de CBS, IBS e IS a partir de 01/03/2027; notas com CBS 10,4% e IBS 0,1% em teste até 28/02/2027) — lida em 02/01/2027"
+ ],
+ "size": [
+  1080,
+  1350
+ ],
+ "slides": [
+  {
+   "t": "A",
+   "photo": "../../../assets/fotos/unsplash-Kd27X69pYyo.jpg",
+   "handle": true,
+   "zoom": 1.0,
+   "focus_x": 0.62,
+   "focus": 0.4,
+   "dark": 0.5,
+   "grad": 0.95,
+   "text_width": 0.56,
+   "lines": [
+    "O imposto",
+    "vai mudar",
+    "de endereço.",
+    "---",
+    "Ele vai para",
+    "onde está o",
+    "[consumo.]"
+   ],
+   "blur": 7
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-Kd27X69pYyo.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "lines": [
+    "PRINCÍPIO DO DESTINO:",
+    "O IBS E A CBS",
+    "FICAM NO LOCAL",
+    "!DO CONSUMO."
+   ],
+   "secondary": "É onde está quem compra, e não só de onde a venda sai."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-Kd27X69pYyo.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "lines": [
+    "POR QUÊ?",
+    "PARA EQUILIBRAR",
+    "A ARRECADAÇÃO",
+    "!ENTRE OS LUGARES."
+   ],
+   "secondary": "A Receita fala em justiça fiscal entre estados e municípios."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-Kd27X69pYyo.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "lines": [
+    "QUANDO?",
+    "AOS POUCOS,",
+    "!DE 2029 A 2032."
+   ],
+   "secondary": "O IBS sobe 10% por ano e o ICMS e o ISS caem na mesma medida. Em 2033, só o modelo novo."
+  },
+  {
+   "t": "B",
+   "photo": "../../../assets/fotos/unsplash-Kd27X69pYyo.jpg",
+   "blur": 18,
+   "dark": 0.72,
+   "lines": [
+    "PARA O DONO:",
+    "SABER ONDE ESTÁ",
+    "O CLIENTE",
+    "!PASSA A PESAR."
+   ],
+   "secondary": "Cadastro com endereço certo e nota bem preenchida. Vende para outras cidades ou estados? Vale sentar com seu contador."
+  },
+  {
+   "t": "B",
+   "lines": [
+    "ENTENDER O DESTINO",
+    "AJUDA A LER",
+    "A NOTA E O",
+    "!PREÇO."
+   ],
+   "secondary": "A cobrança de CBS e IBS começa em 1º de março de 2027. Fontes: Receita Federal (Entenda a Reforma, 16/10/2026) e comunicado Receita/Comitê Gestor do IBS, 24/12/2026."
+  }
+ ]
+}

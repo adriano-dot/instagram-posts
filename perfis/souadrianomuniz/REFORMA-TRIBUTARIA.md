@@ -187,6 +187,18 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
   https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/curso/material-de-apoio/5o-modulo-cfc-rfb-obrigacoes-acessorias-documentos-fiscais-marco-duran.pdf
   Agência Brasil via Folha PE (28/12/2026, imprensa, cita Receita/CGIBS): notas com CBS 10,4% e IBS 0,1% desde 01/01/2027; sem punição por erros ou omissões
   até 28/02; cobrança de CBS, IBS e IS em 01/03/2027 — confere com o comunicado de 23/12. Nada novo do STF encontrado hoje.
+- 02/01/2027, Receita "Entenda a Reforma Tributária do Consumo" (atualizado 16/10/2026, texto verbatim lido hoje): "Princípio do destino com alíquotas
+  uniformes: A tributação ocorre no local do consumo, promovendo justiça fiscal entre estados e municípios."; IBS "de competência compartilhada entre
+  estados e municípios"; transição "2029: 10% IBS e 90% ICMS e ISS" … "2032: 40% IBS e 60% ICMS e ISS"; 2033 "Extinção do ICMS e do ISS". A página NÃO
+  diz qual alíquota de IBS vale (origem/destino) nem regra de local de serviço: não usar sem ler a LC 214 (art. 11).
+  https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda
+  Receita (30/12/2026), Resolução CGSN nº 200/2026 (aprovada 28/12): no Simples, jan–fev/2027 seguem com as tabelas e a sistemática de 2026; ficam para
+  01/03/2027 a cobrança de IBS/CBS e regras de crédito, receita bruta ampliada, novas regras de segregação e alterações de IPI/PIS/Cofins; a opção pelo
+  regime regular já feita continua válida, com efeitos a partir de 01/03/2027; NÃO adiados: fim do regime de caixa e sublimite único de R$ 3,6 mi para
+  ICMS/ISS (resumo do leitor; reconferir verbatim antes de usar números). Bom tema para depois de 06/01 (Simples foi assunto em 27/12).
+  https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027
+  Comunicado RFB/CGIBS (Receita, publicado 24/12/2026, lido hoje): cobrança de CBS, IBS e IS em 01/03/2027; até 28/02 PIS/Cofins, IPI e IOF-Seguros;
+  CBS 10,4% e IBS 0,1% destacados em teste até 28/02; Programa de Conformidade até 28/02/2027. Nada novo do STF encontrado hoje.
 
 ## Pauta inicial (rascunho; ajustar conforme fontes)
 | Data | 12h | 18h |
@@ -228,3 +240,5 @@ Não repetir o mesmo assunto em 10 dias; avançar como uma série (do básico ao
 2026-12-31 | — | 31/12: série pausada a pedido do Adriano (12h e 18h no tom da virada: gratidão às pessoas e motivação para 2027; ver DIARIO-9H.md); volta em 01/01/2027 | — | — | —
 2027-01-01 | 12h | O que vai mudar (glossário rápido) | glossário, carrossel condensado C 7 slides, sem foto | 5 palavras que vão aparecer na sua nota: CBS, IBS, Imposto Seletivo, crédito, por fora | Cartilha CBS RFB 16/12/2026; comunicado RFB/CGIBS 23/12/2026; Agência Brasil/Folha PE 28/12/2026 (pista)
 2027-01-01 | 18h | Adaptação e estratégia (cadastro e sistema de nota) | imagem única tipo A com foto de banco Unsplash QyFMymchZDE + checklist na legenda, sem foto dele | Nota certa não começa na emissão. Começa no cadastro (CST e classificação tributária; revisar com contador e sistema em jan–fev) | Curso CFC/Receita módulo 5 (jun/2026); Agência Brasil/Folha PE 28/12/2026 (pista); comunicado RFB/CGIBS 23/12/2026
+2027-01-02 | 12h | Como vai ser (princípio do destino) | explicativo, carrossel serifado 6 slides (capa A com foto de banco Unsplash Kd27X69pYyo desfocada + B com a mesma foto + fecho B sobre preto), sem foto dele | O imposto vai mudar de endereço: IBS e CBS no local do consumo, por que (justiça fiscal entre estados e municípios), transição 2029–2032, cadastro e nota para quem vende para fora | Receita "Entenda a Reforma" (16/10/2026); comunicado RFB/CGIBS 24/12/2026
+2027-01-02 | 18h | Adaptação e estratégia (perguntas ao contador em janeiro) | imagem única tipo A com foto do Adriano (Pessoal > fotos-social-media-047) + 3 perguntas na legenda | Em março começa a cobrança. Janeiro é para perguntar (notas de teste, o que muda em março, preço e propostas com imposto por fora) | comunicado RFB/CGIBS 24/12/2026; Receita 30/12/2026 (Resolução CGSN nº 200/2026)

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:UI;src:url(../../../fonts/OpenSans-Variable.ttf);font-weight:300 800}
+@font-face{font-family:PF;src:url(../../../fonts/PlayfairDisplay.ttf);font-weight:400 900}
+@font-face{font-family:PF;font-style:italic;src:url(../../../fonts/PlayfairDisplay-Italic.ttf);font-weight:400 900}
+@font-face{font-family:OS;src:url(../../../fonts/Oswald.ttf);font-weight:200 700}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--wine:#A6192E;--ink:#111;--grey:#8a8a8a;--line:#e6e3df;--ok:#1f7a4d}
+body{width:800px;height:1000px;background:#F2F0EC;font-family:UI;color:var(--ink);overflow:hidden;position:relative}
+.top{padding:30px 34px 0}
+h1{font-family:PF;font-weight:700;font-size:44px;line-height:1.04;letter-spacing:-.5px}
+h1 i{font-weight:600;color:var(--wine)}
+.sub{font-family:PF;font-style:italic;font-size:24px;color:#7d7d7d;margin-top:4px}
+.badge{position:absolute;right:34px;top:158px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;color:#666}
+.badge b{color:var(--ink)}
+.panel{position:absolute;left:24px;right:24px;top:200px;height:688px;background:#fff;border-radius:22px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.06);padding:20px 22px}
+.ph{display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:OS;font-size:17px}
+.ph .t{font-weight:700;font-size:18px}.ph .s{font-size:12.5px;color:var(--grey)}
+.clock{margin-left:auto;font-family:OS;font-size:20px;min-width:130px;text-align:right}
+.bar{margin:14px 0 4px;height:5px;background:#eee;border-radius:3px;position:relative}
+.bar .f{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:3px}
+.bar .k{position:absolute;top:50%;width:15px;height:15px;border:3px solid var(--ink);background:#fff;border-radius:50%;transform:translate(-50%,-50%)}
+.days{display:flex;justify-content:space-between;font-size:12px;color:var(--grey);padding:0 2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.col{border-radius:16px;padding:12px 14px;height:372px}
+.col.bad{background:#F7F6F3}
+.col.good{background:#fff;border:1.5px solid var(--ink)}
+.ch{font-size:11px;letter-spacing:1.6px;font-weight:700;color:#777;margin-bottom:6px}
+.col.good .ch{color:var(--ink)}
+.it{display:flex;gap:9px;align-items:flex-start;height:66px;border-bottom:1px solid #ebe8e3;opacity:0;transform:translateY(8px)}
+.it:last-child{border:0}
+.ic{flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;margin-top:6px}
+.bad .ic{background:#efe9e3;color:#9a9a9a}
+.good .ic{background:var(--ink);color:#fff}
+.it .d{font-family:OS;font-size:12px;letter-spacing:1px;color:var(--grey);margin-top:6px}
+.it .x{font-size:14.5px;line-height:1.25;font-weight:600}
+.bad .it .x{color:#777;font-weight:500}
+.meters{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.m{border:1px solid var(--line);border-radius:14px;padding:10px 14px;height:96px}
+.m .l{font-size:11px;letter-spacing:1.4px;color:#777;font-weight:600}
+.m .row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.m .tr{flex:1;height:14px;background:#ebe8e3;border-radius:7px;position:relative;overflow:hidden}
+.m .fl{position:absolute;left:0;top:0;bottom:0;border-radius:7px}
+.m .v{font-family:OS;font-size:16px;min-width:96px;text-align:right}
+.m .n{font-size:11.5px;color:var(--grey);margin-top:6px}
+.verdict{position:absolute;left:22px;right:22px;bottom:18px;height:72px;border-radius:16px;background:#fbf3f4;border:1px solid #efd3d8;display:flex;align-items:center;justify-content:center;gap:12px;opacity:0}
+.verdict .l{font-size:11px;letter-spacing:1.6px;color:var(--wine);font-weight:700}
+.verdict .big{font-family:PF;font-weight:700;font-size:24px}
+.verdict .big i{color:var(--wine)}
+.cta{position:absolute;left:24px;right:24px;bottom:22px;height:70px;background:#0A0A0A;border-radius:18px;color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;font-weight:700;font-size:25px}
+.cta span{background:#fff;color:#0A0A0A;border-radius:10px;padding:3px 14px;font-family:OS;font-weight:600;letter-spacing:1px}
+</style></head><body>
+<div class="top">
+ <h1>Contratou bem. Agora não perca<br>na <i>primeira semana.</i></h1>
+ <div class="sub">o novo contratado aprende mais com ela do que com o manual.</div>
+</div>
+<div class="badge"><b>exemplo ilustrativo</b> · onboarding</div>
+<div class="panel">
+ <div class="ph">
+  <div class="logo">1ª</div>
+  <div><div class="t">Primeira semana do novo vendedor</div><div class="s">sem roteiro x com roteiro · dia a dia</div></div>
+  <div class="clock" id="clock">Seg 08:00</div>
+ </div>
+ <div class="bar"><div class="f" id="bf"></div><div class="k" id="bk"></div></div>
+ <div class="days"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span></div>
+ <div class="cols">
+  <div class="col bad" id="cb"><div class="ch">SEM ROTEIRO</div></div>
+  <div class="col good" id="cg"><div class="ch">COM ROTEIRO · DONO E DATA</div></div>
+ </div>
+ <div class="meters">
+  <div class="m"><div class="l">CLAREZA · SEM ROTEIRO</div><div class="row"><div class="tr"><div class="fl" id="m0" style="background:#b9b3ad"></div></div><div class="v" id="mv0">–</div></div><div class="n">"ainda não sei o que esperam de mim"</div></div>
+  <div class="m"><div class="l">CLAREZA · COM ROTEIRO</div><div class="row"><div class="tr"><div class="fl" id="m1" style="background:var(--wine)"></div></div><div class="v" id="mv1" style="color:var(--wine)">–</div></div><div class="n">"sei o que fazer na segunda que vem"</div></div>
+ </div>
+ <div class="verdict" id="ver"><div class="l">O QUE MUDA</div><div class="big">Primeira semana com <i>dono, agenda e feedback.</i></div></div>
+</div>
+<div class="cta">Salve para o <span>PRÓXIMO CONTRATADO</span></div>
+<script>
+const BAD=[["SEG","Espera acesso e computador"],["TER","Ninguém apresenta o time"],["QUA","Aprende só olhando"],["QUI","Dúvida guardada para não incomodar"],["SEX","Primeiro feedback fica para o mês"]];
+const GOOD=[["SEG","Recebido pelo gestor, acessos prontos"],["TER","Acompanha 3 atendimentos reais"],["QUA","Faz 1 atendimento, com o gestor junto"],["QUI","Feedback de 15 min: 1 acerto, 1 ajuste"],["SEX","Combina a meta da semana 2"]];
+const cb=document.getElementById('cb'), cg=document.getElementById('cg');
+BAD.forEach((b,i)=>cb.insertAdjacentHTML('beforeend',`<div class="it" id="b${i}"><div class="ic">–</div><div><div class="d">${b[0]}</div><div class="x">${b[1]}</div></div></div>`));
+GOOD.forEach((g,i)=>cg.insertAdjacentHTML('beforeend',`<div class="it" id="g${i}"><div class="ic">✓</div><div><div class="d">${g[0]}</div><div class="x">${g[1]}</div></div></div>`));
+const ease=x=>1-Math.pow(1-x,3), clamp=x=>Math.max(0,Math.min(1,x));
+const days=["Seg","Ter","Qua","Qui","Sex"];
+window.render=function(f){
+ const t=clamp(f/80);
+ const h=t*50, d=Math.min(4,Math.floor(h/10)), rem=h-d*10, hh=8+Math.floor(rem), mm=Math.floor((rem%1)*12)*5;
+ document.getElementById('clock').textContent=f>=80?"Sex 18:00":`${days[d]} ${String(Math.min(hh,18)).padStart(2,'0')}:${String(mm).padStart(2,'0')}`;
+ document.getElementById('bf').style.width=(t*100)+'%';document.getElementById('bk').style.left=(t*100)+'%';
+ for(let i=0;i<5;i++){const a=ease(clamp((f-2-i*16)/7));
+  ['b','g'].forEach(k=>{const e=document.getElementById(k+i);e.style.opacity=a;e.style.transform=`translateY(${8*(1-a)}px)`})}
+ let k=0;for(let i=0;i<5;i++)k+=ease(clamp((f-2-i*16)/7));const c0=Math.round(10+3*k), c1=Math.round(10+15*k);
+ document.getElementById('m0').style.width=c0+'%';document.getElementById('m1').style.width=c1+'%';
+ document.getElementById('mv0').textContent=f<4?'–':(c0<20?'baixa':'baixa');
+ document.getElementById('mv1').textContent=f<4?'–':(c1<40?'baixa':c1<70?'média':'alta');
+ const v=clamp((f-84)/8); const ve=document.getElementById('ver'); ve.style.opacity=v;
+};
+render(119);
+</script></body></html>

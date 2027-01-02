@@ -1,0 +1,20 @@
+{
+ "automacao": "série reforma tributária — 18h",
+ "data": "2027-01-02",
+ "eixo": "Adaptação e estratégia (perguntas para o contador em janeiro)",
+ "formato": "imagem única tipo A com foto do Adriano + 3 perguntas para o contador na legenda",
+ "tema": "Em março começa a cobrança. Janeiro é para perguntar: 3 perguntas para o contador (notas de teste, Simples em março, preço e propostas)",
+ "fotos": [
+  "1C68QRvd06050WA4Fy8Ci7xPQmL8I6e0m (Pessoal > fotos-social-media-047, Adriano sorrindo de camiseta preta com crachá de evento, parede clara; nunca usada; diferente da foto das 9h; versão _wide com margem desfocada à esquerda)"
+ ],
+ "fontes": [
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs (comunicado RFB/CGIBS, publicado 24/12/2026: cobrança de CBS, IBS e IS a partir de 01/03/2027; até 28/02 seguem PIS/Cofins, IPI e IOF-Seguros; destaque de CBS 10,4% e IBS 0,1% como teste até 28/02/2027; Programa de Conformidade até 28/02/2027) — lida em 02/01/2027",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027 (Receita, 30/12/2026, Resolução CGSN nº 200/2026: Simples segue com a sistemática atual em janeiro e fevereiro de 2027; mudanças do Simples decorrentes da reforma passam para 1º de março de 2027) — lida em 02/01/2027"
+ ],
+ "size": [1080, 1350],
+ "slides": [
+  {"t": "A", "photo": "../../../assets/fotos/1C68QRvd06050WA4Fy8Ci7xPQmL8I6e0m_wide.jpg", "handle": true,
+   "zoom": 1.0, "focus_x": 0.5, "focus": 0.3, "dark": 0.38, "grad": 0.9,
+   "lines": ["Em março", "começa a", "cobrança.", "---", "Janeiro é", "para", "[perguntar.]"]}
+ ]
+}
